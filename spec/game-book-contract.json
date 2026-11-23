@@ -1,0 +1,2205 @@
+{
+  "description": "Audited player-choice contracts derived from the book. Passage numbers are internal test metadata only.",
+  "scenarios": [
+    {
+      "id": "psi-opening-decision",
+      "screen": "decision",
+      "state": {"power": "psi", "clues": ["tigerIntel", "brainChild"]},
+      "sourcePassages": [1],
+      "choices": [
+        {"action": "psi-crowd-entry", "bookTarget": 263},
+        {"action": "psi-park-arrive", "bookTarget": 289},
+        {"action": "newspaper", "bookTarget": 228},
+        {"action": "psi-office-arrive", "bookTarget": 341}
+      ]
+    },
+    {
+      "id": "psi-crowd-entry",
+      "screen": "psi-crowd-entry",
+      "state": {"power": "psi"},
+      "sourcePassages": [263],
+      "choices": [
+        {"action": "psi-crowd-civilian", "bookTarget": 99},
+        {"action": "psi-crowd-powergate", "bookTarget": 191}
+      ]
+    },
+    {
+      "id": "psi-crowd-civilian",
+      "screen": "psi-crowd-civilian",
+      "state": {"power": "psi"},
+      "sourcePassages": [99],
+      "choices": [
+        {"action": "psi-crowd-home", "bookTarget": 63},
+        {"action": "psi-crowd-police", "bookTarget": 305}
+      ]
+    },
+    {
+      "id": "psi-crowd-police",
+      "screen": "psi-crowd-police",
+      "state": {"power": "psi"},
+      "sourcePassages": [305],
+      "choices": [
+        {"action": "psi-park-late", "bookTarget": 165},
+        {"action": "newspaper", "bookTarget": 228},
+        {"action": "psi-office-arrive", "bookTarget": 341}
+      ]
+    },
+    {
+      "id": "psi-after-crowd",
+      "screen": "psi-crowd",
+      "state": {"power": "psi", "clues": ["tigerIntel", "brainChild", "watch"]},
+      "sourcePassages": [9],
+      "choices": [
+        {"action": "psi-park-late", "bookTarget": 165},
+        {"action": "newspaper", "bookTarget": 228},
+        {"action": "psi-office-arrive", "bookTarget": 341}
+      ]
+    },
+    {
+      "id": "psi-park-arrival",
+      "screen": "psi-park-arrive",
+      "state": {"power": "psi"},
+      "sourcePassages": [289],
+      "choices": [
+        {"action": "psi-park-glimpse", "bookTarget": 434},
+        {"action": "psi-park-costume", "bookTarget": 104}
+      ]
+    },
+    {
+      "id": "psi-costumed-park-search",
+      "screen": "psi-park-costume",
+      "state": {"power": "psi"},
+      "sourcePassages": [104],
+      "choices": [
+        {"action": "psi-park-body", "bookTarget": 318},
+        {"action": "psi-park-briefcase", "bookTarget": 211},
+        {"action": "park-search", "bookTarget": 54}
+      ]
+    },
+    {
+      "id": "psi-late-park-search",
+      "screen": "psi-park-late",
+      "state": {"power": "psi"},
+      "sourcePassages": [165],
+      "choices": [
+        {"action": "psi-park-officer", "bookTarget": 36},
+        {"action": "park-search", "bookTarget": 54},
+        {"action": "psi-next-alert", "bookTarget": 181}
+      ]
+    },
+    {
+      "id": "psi-post-park-alerts",
+      "screen": "psi-next-alert",
+      "state": {"power": "psi"},
+      "sourcePassages": [181],
+      "choices": [
+        {"action": "psi-peter-labs", "bookTarget": 284},
+        {"action": "airport", "bookTarget": 410}
+      ]
+    },
+    {
+      "id": "newspaper",
+      "screen": "newspaper",
+      "state": {"power": "psi"},
+      "sourcePassages": [228],
+      "choices": [
+        {"action": "bank", "bookTarget": 112},
+        {"action": "personals", "bookTarget": 386}
+      ]
+    },
+    {
+      "id": "personal-column",
+      "screen": "personals",
+      "state": {"power": "psi"},
+      "sourcePassages": [386],
+      "choices": [
+        {"action": "bank", "bookTarget": 112},
+        {"action": "psi-office-arrive", "bookTarget": 341}
+      ]
+    },
+    {
+      "id": "cleveland-bank",
+      "screen": "bank",
+      "state": {"power": "psi"},
+      "sourcePassages": [112],
+      "choices": [
+        {"action": "bank-manager", "bookTarget": 420},
+        {"action": "bank-detective", "bookTarget": 323},
+        {"action": "bank-guard", "bookTarget": 259}
+      ]
+    },
+    {
+      "id": "psi-office-arrival",
+      "screen": "psi-office-arrive",
+      "state": {"power": "psi"},
+      "sourcePassages": [341],
+      "choices": [
+        {"action": "psi-office-street", "bookTarget": 102},
+        {"action": "psi-office-costume", "bookTarget": 23},
+        {"action": "psi-office-ignore", "bookTarget": 167}
+      ]
+    },
+    {
+      "id": "psi-costumed-limousine",
+      "screen": "psi-office-costume",
+      "state": {"power": "psi"},
+      "sourcePassages": [23],
+      "choices": [
+        {"action": "psi-office-rescue", "bookTarget": 366},
+        {"action": "psi-office-costume-fail", "bookTarget": 244}
+      ]
+    },
+    {
+      "id": "psi-work-lunch",
+      "screen": "psi-work-lunch",
+      "state": {"power": "psi"},
+      "sourcePassages": [398],
+      "choices": [
+        {"action": "psi-shop-side", "bookTarget": 256},
+        {"action": "psi-lab-side", "bookTarget": 144}
+      ]
+    },
+    {
+      "id": "ets-second-morning",
+      "screen": "nextday",
+      "state": {"power": "tech"},
+      "sourcePassages": [18],
+      "choices": [
+        {"action": "pickpocket-chase", "bookTarget": 185},
+        {"action": "cowfield-dairy", "bookTarget": 369}
+      ]
+    },
+    {
+      "id": "cowfield-dairy-gate",
+      "screen": "cowfield-dairy",
+      "state": {"power": "tech"},
+      "sourcePassages": [369],
+      "choices": [
+        {"action": "fight-bronski", "bookTarget": 3},
+        {"action": "cowfield-tiger", "bookTarget": 278}
+      ]
+    },
+    {
+      "id": "psi-laboratory-aftermath",
+      "screen": "psi-dogs-aftermath",
+      "state": {"power": "psi"},
+      "sourcePassages": [350],
+      "choices": [
+        {"action": "nextday-cowfield-rain", "bookTarget": 293},
+        {"action": "psi-shop-side", "bookTarget": 397}
+      ]
+    },
+    {
+      "id": "psi-sweet-shop-entry",
+      "screen": "psi-shop-side",
+      "state": {"power": "psi"},
+      "sourcePassages": [256],
+      "choices": [
+        {"action": "psi-shop-yard", "bookTarget": 24},
+        {"action": "psi-shop-cover", "bookTarget": 101}
+      ]
+    },
+    {
+      "id": "psi-sweet-shop-yard",
+      "screen": "psi-shop-yard",
+      "state": {"power": "psi"},
+      "sourcePassages": [24],
+      "choices": [
+        {"action": "psi-shop-subdue", "bookTarget": 209},
+        {"action": "psi-shop-grab", "bookTarget": 232}
+      ]
+    },
+    {
+      "id": "psi-sweet-shop-consequence",
+      "screen": "psi-shop-reprimand",
+      "state": {"power": "psi"},
+      "sourcePassages": [316],
+      "choices": [
+        {"action": "nextday-radd", "bookTarget": 438},
+        {"action": "psi-shopkeeper-clue", "bookTarget": 64}
+      ]
+    },
+    {
+      "id": "psi-radd-morning",
+      "screen": "nextday-radd",
+      "state": {"power": "psi"},
+      "sourcePassages": [438],
+      "choices": [
+        {"action": "radd-square", "bookTarget": 201},
+        {"action": "cowfield-dairy", "bookTarget": 369}
+      ]
+    },
+    {
+      "id": "psi-radd-crowd",
+      "screen": "radd-crowd",
+      "state": {"power": "psi"},
+      "sourcePassages": [71],
+      "choices": [
+        {"action": "radd-informer", "bookTarget": 126},
+        {"action": "radd-autographs", "bookTarget": 393}
+      ]
+    },
+    {
+      "id": "psi-suspension-after-radd",
+      "screen": "work-suspended-shopping",
+      "state": {"power": "psi"},
+      "sourcePassages": [435],
+      "choices": [
+        {"action": "psi-wisneyland", "bookTarget": 15},
+        {"action": "psi-downtown", "bookTarget": 202}
+      ]
+    },
+    {
+      "id": "psi-tiger-thought",
+      "screen": "psi-tiger-win",
+      "state": {"power": "psi"},
+      "sourcePassages": [217],
+      "choices": [
+        {"action": "finish-tiger", "bookTarget": 124}
+      ]
+    },
+    {
+      "id": "psi-tiger-police-reward",
+      "screen": "psi-tiger-police",
+      "state": {"power": "psi"},
+      "sourcePassages": [124],
+      "choices": [
+        {"action": "rainy-work", "bookTarget": 67}
+      ]
+    },
+    {
+      "id": "psi-return-to-work",
+      "screen": "rainy-work",
+      "state": {"power": "psi"},
+      "sourcePassages": [111],
+      "choices": [
+        {"action": "boss-gift", "bookTarget": 429},
+        {"action": "work-suspended", "bookTarget": 301}
+      ]
+    },
+    {
+      "id": "psi-suspension-after-cowfield",
+      "screen": "work-suspended",
+      "state": {"power": "psi"},
+      "sourcePassages": [301],
+      "choices": [
+        {"action": "psi-wisneyland", "bookTarget": 15},
+        {"action": "psi-home-evening", "bookTarget": 218}
+      ]
+    },
+    {
+      "id": "psi-evening-choice",
+      "screen": "psi-home-evening",
+      "state": {"power": "psi"},
+      "sourcePassages": [218],
+      "choices": [
+        {"action": "psi-quiet-night", "bookTarget": 337},
+        {"action": "psi-rats-evening", "bookTarget": 43}
+      ]
+    },
+    {
+      "id": "psi-downtown-kidnapping",
+      "screen": "downtown-disappearance",
+      "state": {"power": "psi"},
+      "sourcePassages": [202],
+      "choices": [
+        {"action": "psi-van-lost", "bookTarget": 151},
+        {"action": "psi-bakery", "bookTarget": 41},
+        {"action": "psi-shopping-resume", "bookTarget": 428}
+      ]
+    },
+    {
+      "id": "psi-bakery-questioning",
+      "screen": "psi-bakery",
+      "state": {"power": "psi"},
+      "sourcePassages": [41],
+      "choices": [
+        {"action": "psi-read-bakery", "bookTarget": 246}
+      ]
+    },
+    {
+      "id": "psi-delivery-boy-reading",
+      "screen": "psi-bakery-read",
+      "state": {"power": "psi"},
+      "sourcePassages": [246],
+      "choices": [
+        {"action": "psi-shopping-resume", "bookTarget": 428},
+        {"action": "psi-bakery-outside", "bookTarget": 331}
+      ]
+    },
+    {
+      "id": "psi-mantrapper-clue-gate",
+      "screen": "psi-bakery-outside",
+      "state": {"power": "psi", "clues": ["mantrapper"]},
+      "sourcePassages": [331],
+      "choices": [
+        {"action": "mantrapper-warehouse", "bookTarget": 391},
+        {"action": "psi-shopping-resume", "bookTarget": 428}
+      ]
+    },
+    {
+      "id": "psi-daddy-rich-fight",
+      "screen": "daddy-rich",
+      "state": {"power": "psi"},
+      "sourcePassages": [171],
+      "choices": [
+        {"action": "fight-daddy", "bookTarget": 139}
+      ]
+    },
+    {
+      "id": "psi-brain-child-reward",
+      "screen": "psi-brain-child",
+      "state": {"power": "psi", "clues": ["brainChild"]},
+      "sourcePassages": [238],
+      "choices": [
+        {"action": "psi-brain-child-finish", "bookTarget": 71}
+      ]
+    },
+    {
+      "id": "psi-mantrapper-warehouse",
+      "screen": "mantrapper-warehouse",
+      "state": {"power": "psi"},
+      "sourcePassages": [391],
+      "choices": [
+        {"action": "mantrapper-death", "bookTarget": 277},
+        {"action": "fight-mantrapper", "bookTarget": 396}
+      ]
+    },
+    {
+      "id": "psi-murdock-search-with-clue",
+      "screen": "murdock-knox-threat",
+      "state": {"power": "psi", "clues": ["knox"]},
+      "sourcePassages": [215],
+      "choices": [
+        {"action": "psi-knox-shortcut", "bookTarget": 175},
+        {"action": "psi-murdock-reactor", "bookTarget": 343},
+        {"action": "psi-murdock-tests", "bookTarget": 377}
+      ]
+    },
+    {
+      "id": "psi-murdock-test-labs",
+      "screen": "psi-murdock-tests",
+      "state": {"power": "psi"},
+      "sourcePassages": [377],
+      "choices": [
+        {"action": "psi-knox-car-lost", "bookTarget": 254},
+        {"action": "psi-murdock-reactor", "bookTarget": 343}
+      ]
+    },
+    {
+      "id": "psi-knox-mental-combat",
+      "screen": "combat",
+      "state": {"power": "psi"},
+      "setupAction": "fight-knox",
+      "sourcePassages": [419],
+      "choices": [
+        {"action": "attack", "bookTarget": 358},
+        {"action": "break-knox", "bookTarget": 33}
+      ]
+    },
+    {
+      "id": "psi-post-murdock-choice",
+      "screen": "psi-post-murdock",
+      "state": {"power": "psi"},
+      "sourcePassages": [125],
+      "choices": [
+        {"action": "psi-poisoner-briefing", "bookTarget": 412},
+        {"action": "psi-stanley-pool", "bookTarget": 97}
+      ]
+    },
+    {
+      "id": "psi-poisoner-search",
+      "screen": "psi-poisoner-briefing",
+      "state": {"power": "psi"},
+      "sourcePassages": [412],
+      "choices": [
+        {"action": "psi-poisoner-dairy", "bookTarget": 361},
+        {"action": "psi-poisoner-drugstore", "bookTarget": 268}
+      ]
+    },
+    {
+      "id": "psi-after-poisoner",
+      "screen": "psi-after-poisoner",
+      "state": {"power": "psi"},
+      "sourcePassages": [107],
+      "choices": [
+        {"action": "psi-stanley-pool", "bookTarget": 97},
+        {"action": "psi-army-base", "bookTarget": 342}
+      ]
+    },
+    {
+      "id": "psi-pool-aftermath",
+      "screen": "psi-pool-after",
+      "state": {"power": "psi"},
+      "sourcePassages": [389],
+      "choices": [
+        {"action": "psi-pool-heating", "bookTarget": 347},
+        {"action": "psi-after-pool", "bookTarget": 362}
+      ]
+    },
+    {
+      "id": "psi-after-pool",
+      "screen": "psi-after-pool",
+      "state": {"power": "psi"},
+      "sourcePassages": [362],
+      "choices": [
+        {"action": "psi-football-entry", "bookTarget": 114},
+        {"action": "psi-army-base", "bookTarget": 342}
+      ]
+    },
+    {
+      "id": "psi-army-base-dilemma",
+      "screen": "psi-army-base",
+      "state": {"power": "psi"},
+      "sourcePassages": [58],
+      "choices": [
+        {"action": "psi-council-false-alarm", "bookTarget": 154},
+        {"action": "psi-macrobrain-defeat", "bookTarget": 208}
+      ]
+    },
+    {
+      "id": "psi-meeting-day",
+      "screen": "psi-meetingday",
+      "state": {"power": "psi"},
+      "sourcePassages": [311],
+      "choices": [
+        {"action": "psi-meeting-airport", "bookTarget": 349},
+        {"action": "psi-meeting-town", "bookTarget": 70},
+        {"action": "psi-meeting-waterfront", "bookTarget": 290}
+      ]
+    },
+    {
+      "id": "psi-airport-hangars",
+      "screen": "psi-meeting-airport",
+      "state": {"power": "psi"},
+      "sourcePassages": [349],
+      "choices": [
+        {"action": "psi-airport-xavier", "bookTarget": 394},
+        {"action": "psi-airport-summers", "bookTarget": 46},
+        {"action": "psi-airport-mccoy", "bookTarget": 115}
+      ]
+    },
+    {
+      "id": "psi-town-with-avenue-clue",
+      "screen": "psi-meeting-town",
+      "state": {"power": "psi", "clues": ["fifth"]},
+      "sourcePassages": [70],
+      "choices": [
+        {"action": "psi-building-puzzle", "bookTarget": 30},
+        {"action": "psi-location", "bookTarget": 50},
+        {"action": "meeting-failure", "bookTarget": 368}
+      ]
+    },
+    {
+      "id": "psi-airport-xavier-wait",
+      "screen": "psi-airport-xavier",
+      "state": {"power": "psi"},
+      "sourcePassages": [394],
+      "choices": [
+        {"action": "psi-airport-wait", "bookTarget": 220}
+      ]
+    },
+    {
+      "id": "psi-airport-summers-wait",
+      "screen": "psi-airport-summers",
+      "state": {"power": "psi"},
+      "sourcePassages": [46],
+      "choices": [
+        {"action": "psi-airport-wait", "bookTarget": 220}
+      ]
+    },
+    {
+      "id": "psi-airport-mccoy-wait",
+      "screen": "psi-airport-mccoy",
+      "state": {"power": "psi"},
+      "sourcePassages": [115],
+      "choices": [
+        {"action": "psi-airport-wait", "bookTarget": 220}
+      ]
+    },
+    {
+      "id": "psi-airport-wait-ending",
+      "screen": "psi-airport-wait",
+      "state": {"power": "psi"},
+      "sourcePassages": [220],
+      "choices": [
+        {"action": "psi-world-ending", "bookTarget": 292}
+      ]
+    },
+    {
+      "id": "psi-third-avenue-building-puzzle",
+      "screen": "psi-building-puzzle",
+      "state": {"power": "psi"},
+      "sourcePassages": [30],
+      "choices": [
+        {"action": "meeting-failure", "bookTarget": 368}
+      ]
+    },
+    {
+      "id": "psi-missed-meeting-broadcast",
+      "screen": "meeting-failure",
+      "state": {"power": "psi"},
+      "sourcePassages": [368],
+      "choices": [
+        {"action": "psi-world-ending", "bookTarget": 292}
+      ]
+    },
+    {
+      "id": "psi-junction",
+      "screen": "psi-location",
+      "state": {"power": "psi", "clues": ["fifth", "street209", "watch"]},
+      "sourcePassages": [214],
+      "choices": [
+        {"action": "psi-diner-decoy", "bookTarget": 351},
+        {"action": "psi-pawnbroker-read", "bookTarget": 147}
+      ]
+    },
+    {
+      "id": "psi-meeting-with-jammer",
+      "screen": "meeting",
+      "state": {"power": "psi", "gear": ["jammer"]},
+      "sourcePassages": [298],
+      "choices": [
+        {"action": "jam", "bookTarget": 159}
+      ]
+    },
+    {
+      "id": "psi-meeting-without-jammer",
+      "screen": "meeting",
+      "state": {"power": "psi", "gear": []},
+      "sourcePassages": [298],
+      "choices": [
+        {"action": "fight-cyborg-full", "bookTarget": 136}
+      ]
+    },
+    {
+      "id": "ordinary-combat-has-no-invented-gadget",
+      "screen": "combat",
+      "state": {"power": "tech"},
+      "setupAction": "fight-tiger",
+      "choices": [
+        {"action": "attack"}
+      ]
+    },
+    {
+      "id": "strength-opening-decision",
+      "screen": "decision",
+      "state": {"power": "strength", "clues": ["scarletResidence", "presidentRumor"]},
+      "sourcePassages": [1],
+      "choices": [
+        {"action": "strength-crowd", "bookTarget": 263},
+        {"action": "strength-park-arrive", "bookTarget": 289},
+        {"action": "strength-newspaper", "bookTarget": 228},
+        {"action": "strength-office", "bookTarget": 341}
+      ]
+    },
+    {
+      "id": "energy-crowd-entry",
+      "screen": "energy-crowd",
+      "state": {"power": "energy"},
+      "sourcePassages": [263],
+      "choices": [
+        {"action": "energy-crowd-civilian", "bookTarget": 99},
+        {"action": "energy-crowd-costume", "bookTarget": 191}
+      ]
+    },
+    {
+      "id": "energy-crowd-civilian",
+      "screen": "energy-crowd-civilian",
+      "state": {"power": "energy"},
+      "sourcePassages": [99],
+      "choices": [
+        {"action": "energy-crowd-home", "bookTarget": 63},
+        {"action": "energy-crowd-police", "bookTarget": 305}
+      ]
+    },
+    {
+      "id": "energy-crowd-police",
+      "screen": "energy-crowd-police",
+      "state": {"power": "energy"},
+      "sourcePassages": [305],
+      "choices": [
+        {"action": "energy-park-late", "bookTarget": 165},
+        {"action": "newspaper", "bookTarget": 228},
+        {"action": "energy-office", "bookTarget": 341}
+      ]
+    },
+    {
+      "id": "energy-crowd-costume",
+      "screen": "energy-crowd-costume",
+      "state": {"power": "energy"},
+      "sourcePassages": [149],
+      "choices": [
+        {"action": "energy-office", "bookTarget": 341},
+        {"action": "newspaper", "bookTarget": 228}
+      ]
+    },
+    {
+      "id": "strength-crowd-identity",
+      "screen": "strength-crowd",
+      "state": {"power": "strength"},
+      "sourcePassages": [263],
+      "choices": [
+        {"action": "strength-crowd-civilian", "bookTarget": 99},
+        {"action": "strength-crowd-costume", "bookTarget": 191}
+      ]
+    },
+    {
+      "id": "strength-costumed-crowd",
+      "screen": "strength-crowd-costume",
+      "state": {"power": "strength"},
+      "sourcePassages": [149],
+      "choices": [
+        {"action": "strength-office", "bookTarget": 341},
+        {"action": "strength-newspaper", "bookTarget": 228}
+      ]
+    },
+    {
+      "id": "strength-office-crash",
+      "screen": "strength-office",
+      "state": {"power": "strength"},
+      "sourcePassages": [341],
+      "choices": [
+        {"action": "strength-office-civilian", "bookTarget": 102},
+        {"action": "strength-office-costume", "bookTarget": 23},
+        {"action": "strength-smoke-clue", "bookTarget": 167}
+      ]
+    },
+    {
+      "id": "strength-costumed-limousine",
+      "screen": "strength-office-costume",
+      "state": {"power": "strength"},
+      "sourcePassages": [23],
+      "choices": [
+        {"action": "strength-office-rescue", "bookTarget": 366},
+        {"action": "strength-office-wait", "bookTarget": 244}
+      ]
+    },
+    {
+      "id": "strength-second-morning",
+      "screen": "strength-nextday",
+      "state": {"power": "strength"},
+      "sourcePassages": [10],
+      "choices": [
+        {"action": "strength-pickpocket", "bookTarget": 185},
+        {"action": "strength-radd", "bookTarget": 201}
+      ]
+    },
+    {
+      "id": "strength-wisneyland-rides",
+      "screen": "strength-wisneyland",
+      "state": {"power": "strength"},
+      "sourcePassages": [15],
+      "choices": [
+        {"action": "strength-big-dipper", "bookTarget": 187},
+        {"action": "strength-funhouse", "bookTarget": 174},
+        {"action": "strength-dodgems", "bookTarget": 357}
+      ]
+    },
+    {
+      "id": "strength-scarlet-prankster-evidence",
+      "screen": "strength-scarlet-win",
+      "state": {"power": "strength"},
+      "sourcePassages": [333],
+      "choices": [
+        {"action": "wisneyland-depart", "bookTarget": 103}
+      ]
+    },
+    {
+      "id": "wisneyland-departure",
+      "screen": "wisneyland-depart",
+      "state": {"power": "strength"},
+      "sourcePassages": [103],
+      "choices": [
+        {"action": "strength-downtown", "bookTarget": 202},
+        {"action": "strength-home-rest", "bookTarget": 327},
+        {"action": "strength-theatre", "bookTarget": 43}
+      ]
+    },
+    {
+      "id": "strength-meeting-day",
+      "screen": "strength-meetingday",
+      "state": {"power": "strength"},
+      "sourcePassages": [311],
+      "choices": [
+        {"action": "strength-meeting-airport", "bookTarget": 349},
+        {"action": "strength-meeting-town", "bookTarget": 70},
+        {"action": "strength-meeting-waterfront", "bookTarget": 290}
+      ]
+    },
+    {
+      "id": "strength-airport-hangars",
+      "screen": "strength-meeting-airport",
+      "state": {"power": "strength"},
+      "sourcePassages": [349],
+      "choices": [
+        {"action": "strength-xavier", "bookTarget": 394},
+        {"action": "strength-wrong-hangar", "bookTarget": 46},
+        {"action": "strength-wrong-hangar", "bookTarget": 115}
+      ]
+    },
+    {
+      "id": "strength-xavier-complete-clues",
+      "screen": "strength-xavier",
+      "state": {"power": "strength", "clues": ["meetingDate27", "meetingTime9"]},
+      "sourcePassages": [394],
+      "choices": [
+        {"action": "strength-xavier-wait", "bookTarget": 430}
+      ]
+    },
+    {
+      "id": "strength-jet-with-jammer",
+      "screen": "strength-jet",
+      "state": {"power": "strength", "gear": ["jammer"]},
+      "sourcePassages": [87],
+      "choices": [
+        {"action": "strength-jam", "bookTarget": 411}
+      ]
+    },
+    {
+      "id": "strength-jet-without-jammer",
+      "screen": "strength-jet",
+      "state": {"power": "strength", "gear": []},
+      "sourcePassages": [87],
+      "choices": [
+        {"action": "fight-cyborg-full", "bookTarget": 136}
+      ]
+    },
+    {
+      "id": "energy-opening-decision",
+      "screen": "decision",
+      "state": {"power": "energy", "clues": ["alchemistTarget", "presidentRumor"]},
+      "sourcePassages": [1],
+      "choices": [
+        {"action": "energy-crowd", "bookTarget": 263},
+        {"action": "energy-park-arrive", "bookTarget": 289},
+        {"action": "newspaper", "bookTarget": 228},
+        {"action": "energy-office", "bookTarget": 341}
+      ]
+    },
+    {
+      "id": "energy-park-arrival",
+      "screen": "energy-park-arrive",
+      "state": {"power": "energy"},
+      "sourcePassages": [289],
+      "choices": [
+        {"action": "energy-park-glimpse", "bookTarget": 434},
+        {"action": "energy-park-costume", "bookTarget": 104}
+      ]
+    },
+    {
+      "id": "energy-costumed-park",
+      "screen": "energy-park-costume",
+      "state": {"power": "energy"},
+      "sourcePassages": [104],
+      "choices": [
+        {"action": "energy-park-body", "bookTarget": 318},
+        {"action": "energy-park-briefcase", "bookTarget": 211},
+        {"action": "energy-park-bushes", "bookTarget": 54}
+      ]
+    },
+    {
+      "id": "energy-park-body",
+      "screen": "energy-park-body",
+      "state": {"power": "energy"},
+      "sourcePassages": [318],
+      "choices": [
+        {"action": "energy-wayne-office", "bookTarget": 233},
+        {"action": "energy-wayne-home", "bookTarget": 195},
+        {"action": "energy-first-alert", "bookTarget": 73}
+      ]
+    },
+    {
+      "id": "energy-park-briefcase",
+      "screen": "energy-park-briefcase",
+      "state": {"power": "energy"},
+      "sourcePassages": [211],
+      "choices": [
+        {"action": "energy-wayne-home", "bookTarget": 195},
+        {"action": "energy-wayne-office", "bookTarget": 233},
+        {"action": "energy-first-alert", "bookTarget": 73}
+      ]
+    },
+    {
+      "id": "energy-late-park",
+      "screen": "energy-park-late",
+      "state": {"power": "energy"},
+      "sourcePassages": [165],
+      "choices": [
+        {"action": "energy-park-officer", "bookTarget": 36},
+        {"action": "energy-park-bushes", "bookTarget": 54},
+        {"action": "energy-first-alert", "bookTarget": 181}
+      ]
+    },
+    {
+      "id": "energy-first-alert",
+      "screen": "energy-first-alert",
+      "state": {"power": "energy"},
+      "sourcePassages": [181],
+      "choices": [
+        {"action": "energy-peter-labs", "bookTarget": 284},
+        {"action": "airport", "bookTarget": 410}
+      ]
+    },
+    {
+      "id": "energy-office-crash",
+      "screen": "energy-office",
+      "state": {"power": "energy"},
+      "sourcePassages": [341],
+      "choices": [
+        {"action": "energy-office-civilian", "bookTarget": 102},
+        {"action": "energy-office-costume", "bookTarget": 23},
+        {"action": "energy-office-ignore", "bookTarget": 167}
+      ]
+    },
+    {
+      "id": "energy-civilian-limousine",
+      "screen": "energy-office-civilian",
+      "state": {"power": "energy"},
+      "sourcePassages": [102],
+      "choices": [
+        {"action": "energy-office-costume", "bookTarget": 23},
+        {"action": "energy-office-wait-civilian", "bookTarget": 229}
+      ]
+    },
+    {
+      "id": "energy-costumed-limousine",
+      "screen": "energy-office-costume",
+      "state": {"power": "energy"},
+      "sourcePassages": [23],
+      "choices": [
+        {"action": "energy-office-rescue", "bookTarget": 366},
+        {"action": "energy-office-wait-costume", "bookTarget": 244}
+      ]
+    },
+    {
+      "id": "energy-lunch-dilemma",
+      "screen": "energy-work-lunch",
+      "state": {"power": "energy"},
+      "sourcePassages": [398],
+      "choices": [
+        {"action": "energy-shop-side", "bookTarget": 256},
+        {"action": "energy-lab-side", "bookTarget": 144}
+      ]
+    },
+    {
+      "id": "energy-sweet-shop",
+      "screen": "energy-shop-side",
+      "state": {"power": "energy"},
+      "sourcePassages": [256],
+      "choices": [
+        {"action": "energy-shop-yard", "bookTarget": 24},
+        {"action": "energy-shop-cover", "bookTarget": 101}
+      ]
+    },
+    {
+      "id": "energy-shop-bolt",
+      "screen": "energy-shop-yard",
+      "state": {"power": "energy"},
+      "sourcePassages": [24],
+      "choices": [
+        {"action": "energy-shop-blast-action", "bookTarget": 344}
+      ]
+    },
+    {
+      "id": "energy-shop-aftermath",
+      "screen": "energy-shop-aftermath",
+      "state": {"power": "energy"},
+      "sourcePassages": [316],
+      "choices": [
+        {"action": "nextday-radd", "bookTarget": 438},
+        {"action": "energy-shopkeeper-clue", "bookTarget": 64}
+      ]
+    },
+    {
+      "id": "energy-laboratory-choice",
+      "screen": "energy-lab-choice",
+      "state": {"power": "energy"},
+      "sourcePassages": [339],
+      "choices": [
+        {"action": "energy-lab-throw", "bookTarget": 269},
+        {"action": "energy-lab-smother", "bookTarget": 426},
+        {"action": "energy-lab-extinguisher", "bookTarget": 89}
+      ]
+    },
+    {
+      "id": "energy-laboratory-burned",
+      "screen": "energy-lab-burned",
+      "state": {"power": "energy"},
+      "sourcePassages": [426],
+      "choices": [
+        {"action": "energy-lab-throw-burned", "bookTarget": 269},
+        {"action": "energy-lab-extinguisher", "bookTarget": 89}
+      ]
+    },
+    {
+      "id": "energy-fire-warrior-power-branch",
+      "screen": "energy-games-department",
+      "state": {"power": "energy"},
+      "sourcePassages": [355],
+      "choices": [
+        {"action": "energy-fire-warriors", "bookTarget": 283}
+      ]
+    },
+    {
+      "id": "energy-last-fire-warrior",
+      "screen": "energy-fire-last",
+      "state": {"power": "energy"},
+      "sourcePassages": [53],
+      "choices": [
+        {"action": "energy-fire-chase", "bookTarget": 13},
+        {"action": "energy-fire-secure", "bookTarget": 380}
+      ]
+    },
+    {
+      "id": "energy-fire-warrior-first-bolt",
+      "screen": "energy-fire-warriors",
+      "state": {"power": "energy"},
+      "sourcePassages": [283],
+      "choices": [
+        {"action": "energy-fire-blast-1", "bookTarget": null}
+      ]
+    },
+    {
+      "id": "energy-fire-warrior-follow-up-bolts",
+      "screen": "energy-fire-second",
+      "state": {"power": "energy"},
+      "sourcePassages": [261],
+      "choices": [
+        {"action": "energy-fire-blast-2", "bookTarget": null}
+      ]
+    },
+    {
+      "id": "energy-fire-warrior-miss",
+      "screen": "energy-fire-miss",
+      "state": {"power": "energy"},
+      "sourcePassages": [200],
+      "choices": [
+        {"action": "energy-suspended", "bookTarget": 301}
+      ]
+    },
+    {
+      "id": "energy-fire-warrior-jacket",
+      "screen": "energy-fire-chase",
+      "state": {"power": "energy"},
+      "sourcePassages": [13],
+      "choices": [
+        {"action": "energy-fire-captured", "bookTarget": 380}
+      ]
+    },
+    {
+      "id": "energy-after-fire-warriors",
+      "screen": "energy-after-fire",
+      "state": {"power": "energy"},
+      "sourcePassages": [380],
+      "choices": [
+        {"action": "energy-suspended", "bookTarget": 301},
+        {"action": "energy-subway", "bookTarget": 409}
+      ]
+    },
+    {
+      "id": "energy-suspended-afternoon",
+      "screen": "energy-suspended",
+      "state": {"power": "energy"},
+      "sourcePassages": [301],
+      "choices": [
+        {"action": "energy-wisneyland", "bookTarget": 15},
+        {"action": "energy-home-evening", "bookTarget": 218}
+      ]
+    },
+    {
+      "id": "energy-subway-pickpocket",
+      "screen": "energy-subway",
+      "state": {"power": "energy"},
+      "sourcePassages": [409],
+      "choices": [
+        {"action": "pickpocket-chase", "bookTarget": 185},
+        {"action": "energy-suspended", "bookTarget": 301}
+      ]
+    },
+    {
+      "id": "energy-downtown-kidnapping",
+      "screen": "downtown-disappearance",
+      "state": {"power": "energy"},
+      "sourcePassages": [202],
+      "choices": [
+        {"action": "energy-van-lost", "bookTarget": 151},
+        {"action": "energy-bakery", "bookTarget": 41},
+        {"action": "energy-shopping", "bookTarget": 428}
+      ]
+    },
+    {
+      "id": "energy-van-lost-shopping",
+      "screen": "energy-van-lost",
+      "state": {"power": "energy"},
+      "sourcePassages": [151],
+      "choices": [
+        {"action": "energy-shopping", "bookTarget": 428}
+      ]
+    },
+    {
+      "id": "energy-bakery-investigation",
+      "screen": "energy-bakery",
+      "state": {"power": "energy"},
+      "sourcePassages": [41],
+      "choices": [
+        {"action": "energy-bakery-clue", "bookTarget": 331}
+      ]
+    },
+    {
+      "id": "energy-bakery-clue",
+      "screen": "energy-bakery-clue",
+      "state": {"power": "energy"},
+      "sourcePassages": [331],
+      "choices": [
+        {"action": "energy-shopping", "bookTarget": 428}
+      ]
+    },
+    {
+      "id": "energy-downtown-shopping",
+      "screen": "energy-shopping",
+      "state": {"power": "energy"},
+      "sourcePassages": [428],
+      "choices": [
+        {"action": "energy-record-shop", "bookTarget": 189},
+        {"action": "energy-jeweller-window", "bookTarget": 300}
+      ]
+    },
+    {
+      "id": "energy-mall-shops",
+      "screen": "energy-mall",
+      "state": {"power": "energy"},
+      "sourcePassages": [94],
+      "choices": [
+        {"action": "energy-macabre", "bookTarget": 313},
+        {"action": "energy-market", "bookTarget": 160},
+        {"action": "energy-computer", "bookTarget": 264}
+      ]
+    },
+    {
+      "id": "energy-dr-macabre",
+      "screen": "energy-macabre",
+      "state": {"power": "energy"},
+      "sourcePassages": [313],
+      "choices": [
+        {"action": "energy-macabre-blast", "bookTarget": 142}
+      ]
+    },
+    {
+      "id": "energy-after-macabre",
+      "screen": "energy-after-macabre",
+      "state": {"power": "energy"},
+      "sourcePassages": [226],
+      "choices": [
+        {"action": "energy-aunt", "bookTarget": 134},
+        {"action": "energy-concert-cancelled", "bookTarget": 122}
+      ]
+    },
+    {
+      "id": "energy-cancelled-concert",
+      "screen": "energy-concert-cancelled",
+      "state": {"power": "energy"},
+      "sourcePassages": [122],
+      "choices": [
+        {"action": "energy-president", "bookTarget": 21},
+        {"action": "energy-whirls-court", "bookTarget": 425}
+      ]
+    },
+    {
+      "id": "energy-whirls-court",
+      "screen": "energy-whirls-court",
+      "state": {"power": "energy"},
+      "sourcePassages": [425],
+      "choices": [
+        {"action": "energy-utoshski-escape", "bookTarget": 387},
+        {"action": "energy-android", "bookTarget": 62}
+      ]
+    },
+    {
+      "id": "energy-supermarket-choice", "screen": "energy-market", "state": {"power": "energy"}, "sourcePassages": [160],
+      "choices": [{"action": "energy-market-ignore", "bookTarget": 424}, {"action": "energy-market-thief", "bookTarget": 8}]
+    },
+    {
+      "id": "energy-supermarket-shopping", "screen": "energy-market-ignore", "state": {"power": "energy"}, "sourcePassages": [424],
+      "choices": [{"action": "energy-after-macabre", "bookTarget": 226}]
+    },
+    {
+      "id": "energy-after-murdock-calls", "screen": "energy-post-murdock", "state": {"power": "energy"}, "sourcePassages": [125],
+      "choices": [{"action": "energy-poisoner-briefing", "bookTarget": 412}, {"action": "energy-pool", "bookTarget": 97}]
+    },
+    {
+      "id": "energy-poisoner-searches", "screen": "energy-poisoner-briefing", "state": {"power": "energy", "clues": []}, "sourcePassages": [412],
+      "choices": [{"action": "energy-poisoner-dairy", "bookTarget": 361}, {"action": "energy-poisoner-drugstore", "bookTarget": 268}]
+    },
+    {
+      "id": "energy-poisoner-clue-route", "screen": "energy-poisoner-briefing", "state": {"power": "energy", "clues": ["poison"]}, "sourcePassages": [412],
+      "choices": [{"action": "energy-poisoner-reservoir", "bookTarget": 382}, {"action": "energy-poisoner-dairy", "bookTarget": 361}, {"action": "energy-poisoner-drugstore", "bookTarget": 268}]
+    },
+    {
+      "id": "energy-poisoner-dairy-dead-end", "screen": "energy-poisoner-dairy", "state": {"power": "energy"}, "sourcePassages": [361],
+      "choices": [{"action": "energy-after-poisoner", "bookTarget": 107}]
+    },
+    {
+      "id": "energy-poisoner-drugstore-dead-end", "screen": "energy-poisoner-drugstore", "state": {"power": "energy"}, "sourcePassages": [268],
+      "choices": [{"action": "energy-after-poisoner", "bookTarget": 107}]
+    },
+    {
+      "id": "energy-poisoner-reservoir", "screen": "energy-poisoner-reservoir", "state": {"power": "energy"}, "sourcePassages": [382],
+      "choices": [{"action": "energy-poisoner-risk", "bookTarget": 320}]
+    },
+    {
+      "id": "energy-poisoner-bolt-risk", "screen": "energy-poisoner-risk", "state": {"power": "energy"}, "sourcePassages": [320],
+      "choices": [{"action": "energy-poisoner-bolt", "bookTarget": 150}, {"action": "energy-poisoner-clerk", "bookTarget": 25}]
+    },
+    {
+      "id": "energy-poisoner-direct-hit", "screen": "energy-poisoner-hit", "state": {"power": "energy"}, "sourcePassages": [150],
+      "choices": [{"action": "energy-poisoner-captured", "bookTarget": 227}]
+    },
+    {
+      "id": "energy-poisoner-captured", "screen": "energy-poisoner-captured", "state": {"power": "energy"}, "sourcePassages": [227],
+      "choices": [{"action": "energy-after-poisoner", "bookTarget": 107}]
+    },
+    {
+      "id": "energy-poisoner-clerk-shot", "screen": "energy-poisoner-clerk", "state": {"power": "energy"}, "sourcePassages": [25],
+      "choices": [{"action": "energy-after-poisoner", "bookTarget": 107}]
+    },
+    {
+      "id": "energy-after-poisoner", "screen": "energy-after-poisoner", "state": {"power": "energy"}, "sourcePassages": [107],
+      "choices": [{"action": "energy-army-base", "bookTarget": 342}, {"action": "energy-pool", "bookTarget": 97}]
+    },
+    {
+      "id": "energy-stanley-pool", "screen": "energy-pool", "state": {"power": "energy"}, "sourcePassages": [97],
+      "choices": [{"action": "energy-pool-choice", "bookTarget": 307}]
+    },
+    {
+      "id": "energy-pool-rescue-choice", "screen": "energy-pool-choice", "state": {"power": "energy"}, "sourcePassages": [307],
+      "choices": [{"action": "energy-pool-rescue", "bookTarget": 362}, {"action": "energy-pool-refuse", "bookTarget": 362}]
+    },
+    {
+      "id": "energy-after-pool", "screen": "energy-after-pool", "state": {"power": "energy"}, "sourcePassages": [362],
+      "choices": [{"action": "energy-football", "bookTarget": 114}, {"action": "energy-army-base", "bookTarget": 342}]
+    },
+    {
+      "id": "energy-army-base", "screen": "energy-army-base", "state": {"power": "energy"}, "sourcePassages": [342],
+      "choices": [{"action": "energy-army-raid", "bookTarget": 58}]
+    },
+    {
+      "id": "energy-army-raid", "screen": "energy-army-raid", "state": {"power": "energy"}, "sourcePassages": [58],
+      "choices": [{"action": "energy-council-false-alarm", "bookTarget": 154}, {"action": "energy-macro-brain", "bookTarget": 208}]
+    },
+    {
+      "id": "energy-council-false-alarm", "screen": "energy-council-false-alarm", "state": {"power": "energy"}, "sourcePassages": [154],
+      "choices": [{"action": "energy-meetingday", "bookTarget": 311}]
+    },
+    {
+      "id": "energy-macro-brain", "screen": "energy-macro-brain", "state": {"power": "energy"}, "sourcePassages": [208],
+      "choices": [{"action": "energy-macro-brain-death", "bookTarget": 392}]
+    },
+    {
+      "id": "energy-utoshski-alley", "screen": "energy-utoshski-escape", "state": {"power": "energy"}, "sourcePassages": [387],
+      "choices": [{"action": "energy-utoshski-left", "bookTarget": 356}, {"action": "energy-utoshski-right", "bookTarget": 324}]
+    },
+    {
+      "id": "energy-utoshski-left", "screen": "energy-utoshski-left", "state": {"power": "energy"}, "sourcePassages": [356],
+      "choices": [{"action": "energy-after-android", "bookTarget": 75}]
+    },
+    {
+      "id": "energy-utoshski-right", "screen": "energy-utoshski-right", "state": {"power": "energy"}, "sourcePassages": [324],
+      "choices": [{"action": "energy-after-android", "bookTarget": 75}]
+    },
+    {
+      "id": "energy-android-power-gate", "screen": "energy-android", "state": {"power": "energy"}, "sourcePassages": [62],
+      "choices": [{"action": "energy-android-stop", "bookTarget": 304}]
+    },
+    {
+      "id": "energy-android-jammer", "screen": "energy-android-stop", "state": {"power": "energy"}, "sourcePassages": [304],
+      "choices": [{"action": "energy-after-android", "bookTarget": 75}]
+    },
+    {
+      "id": "energy-after-android",
+      "screen": "energy-after-android",
+      "state": {"power": "energy"},
+      "sourcePassages": [75],
+      "choices": [
+        {"action": "energy-president", "bookTarget": 21},
+        {"action": "energy-football", "bookTarget": 114}
+      ]
+    },
+    {
+      "id": "energy-creature-of-carnage",
+      "screen": "energy-football",
+      "state": {"power": "energy"},
+      "sourcePassages": [114],
+      "choices": [
+        {"action": "energy-karpov-blast", "bookTarget": 22}
+      ]
+    },
+    {
+      "id": "energy-karpov-combat", "screen": "energy-karpov", "state": {"power": "energy"}, "sourcePassages": [22],
+      "choices": [{"action": "fight-karpov", "bookTarget": 364}]
+    },
+    {
+      "id": "energy-karpov-evidence", "screen": "energy-karpov-win", "state": {"power": "energy", "clues": ["meetingTime11"]}, "sourcePassages": [364],
+      "choices": [{"action": "energy-after-karpov", "bookTarget": 40}]
+    },
+    {
+      "id": "energy-after-karpov",
+      "screen": "energy-after-karpov",
+      "state": {"power": "energy", "clues": ["meetingTime11"]},
+      "sourcePassages": [40],
+      "choices": [
+        {"action": "energy-president", "bookTarget": 21},
+        {"action": "energy-meetingday", "bookTarget": 311}
+      ]
+    },
+    {
+      "id": "energy-president-unwarned", "screen": "energy-president", "state": {"power": "energy", "clues": []}, "sourcePassages": [21],
+      "choices": [{"action": "energy-president-coffee", "bookTarget": 100}, {"action": "energy-president-crowd", "bookTarget": 7}]
+    },
+    {
+      "id": "energy-president-warned", "screen": "energy-president", "state": {"power": "energy", "clues": ["presidentPlot"]}, "sourcePassages": [21],
+      "choices": [{"action": "energy-president-roof", "bookTarget": 121}]
+    },
+    {
+      "id": "energy-president-coffee", "screen": "energy-president-coffee", "state": {"power": "energy"}, "sourcePassages": [100],
+      "choices": [{"action": "energy-president-too-late", "bookTarget": 157}]
+    },
+    {
+      "id": "energy-president-too-late", "screen": "energy-president-too-late", "state": {"power": "energy"}, "sourcePassages": [157],
+      "choices": [{"action": "energy-meetingday", "bookTarget": 311}]
+    },
+    {
+      "id": "energy-president-crowd", "screen": "energy-president-crowd", "state": {"power": "energy"}, "sourcePassages": [7],
+      "choices": [{"action": "fight-energy-decoy", "bookTarget": 359}]
+    },
+    {
+      "id": "energy-president-decoy-shot", "screen": "energy-president-decoy-shot", "state": {"power": "energy"}, "sourcePassages": [359],
+      "choices": [{"action": "resume-energy-decoy", "bookTarget": 374}]
+    },
+    {
+      "id": "energy-president-decoy-caught", "screen": "energy-president-decoy-caught", "state": {"power": "energy"}, "sourcePassages": [374],
+      "choices": [{"action": "energy-meetingday", "bookTarget": 311}]
+    },
+    {
+      "id": "energy-president-roof", "screen": "energy-president-roof", "state": {"power": "energy"}, "sourcePassages": [121],
+      "choices": [{"action": "energy-president-roof-choice", "bookTarget": 57}]
+    },
+    {
+      "id": "energy-president-roof-choice", "screen": "energy-president-roof-choice", "state": {"power": "energy"}, "sourcePassages": [57],
+      "choices": [{"action": "energy-president-bolt", "bookTarget": 400}, {"action": "fight-energy-assassin", "bookTarget": 258}]
+    },
+    {
+      "id": "energy-president-bolt-hit", "screen": "energy-president-bolt-hit", "state": {"power": "energy"}, "sourcePassages": [400],
+      "choices": [{"action": "energy-president-bolt-finish", "bookTarget": 311}]
+    },
+    {
+      "id": "energy-president-assassin-caught", "screen": "energy-president-assassin-caught", "state": {"power": "energy"}, "sourcePassages": [258],
+      "choices": [{"action": "energy-meetingday", "bookTarget": 311}]
+    },
+    {
+      "id": "psi-home-rest-investigations",
+      "screen": "psi-home-rest",
+      "state": {"power": "psi"},
+      "sourcePassages": [327],
+      "choices": [
+        {"action": "psi-natural-museum", "bookTarget": 365},
+        {"action": "psi-zoo", "bookTarget": 408},
+        {"action": "psi-circus", "bookTarget": 4}
+      ]
+    },
+    {
+      "id": "psi-natural-museum-sections",
+      "screen": "psi-natural-museum",
+      "state": {"power": "psi"},
+      "sourcePassages": [365],
+      "choices": [
+        {"action": "psi-dinosaurs", "bookTarget": 345},
+        {"action": "psi-mammals", "bookTarget": 253}
+      ]
+    },
+    {
+      "id": "psi-dinosaur-aftermath",
+      "screen": "psi-dinosaurs",
+      "state": {"power": "psi"},
+      "sourcePassages": [345],
+      "choices": [
+        {"action": "psi-zoo", "bookTarget": 408},
+        {"action": "psi-egypt-or-grass", "bookTarget": 148}
+      ]
+    },
+    {
+      "id": "psi-mammal-investigation",
+      "screen": "psi-mammals",
+      "state": {"power": "psi"},
+      "sourcePassages": [253],
+      "choices": [
+        {"action": "psi-mammal-evidence", "bookTarget": 161},
+        {"action": "psi-dinosaurs", "bookTarget": 345}
+      ]
+    },
+    {
+      "id": "psi-mammal-dead-end",
+      "screen": "psi-mammal-evidence",
+      "state": {"power": "psi"},
+      "sourcePassages": [161],
+      "choices": [
+        {"action": "psi-zoo", "bookTarget": 408},
+        {"action": "psi-egypt-or-grass", "bookTarget": 148}
+      ]
+    },
+    {
+      "id": "psi-zoo-interruption",
+      "screen": "psi-zoo",
+      "state": {"power": "psi"},
+      "sourcePassages": [408],
+      "choices": [
+        {"action": "psi-zoo-director", "bookTarget": 26},
+        {"action": "psi-egyptian-museum", "bookTarget": 158}
+      ]
+    },
+    {
+      "id": "psi-zoo-director-aftermath",
+      "screen": "psi-zoo-director",
+      "state": {"power": "psi"},
+      "sourcePassages": [26],
+      "choices": [
+        {"action": "psi-egyptian-museum", "bookTarget": 158},
+        {"action": "psi-home-spy", "bookTarget": 113}
+      ]
+    },
+    {
+      "id": "psi-circus-entry",
+      "screen": "psi-circus",
+      "state": {"power": "psi"},
+      "sourcePassages": [4],
+      "choices": [
+        {"action": "psi-circus-dwarf", "bookTarget": 399},
+        {"action": "psi-lion-cage", "bookTarget": 310},
+        {"action": "psi-circus-caravan", "bookTarget": 223}
+      ]
+    },
+    {
+      "id": "psi-circus-clerk",
+      "screen": "psi-circus-dwarf",
+      "state": {"power": "psi"},
+      "sourcePassages": [399],
+      "choices": [
+        {"action": "psi-circus-caravan", "bookTarget": 223},
+        {"action": "psi-circus-animals", "bookTarget": 291}
+      ]
+    },
+    {
+      "id": "psi-circus-caravan-exits",
+      "screen": "psi-circus-caravan",
+      "state": {"power": "psi"},
+      "sourcePassages": [223],
+      "choices": [
+        {"action": "psi-zoo", "bookTarget": 408},
+        {"action": "psi-natural-museum", "bookTarget": 365}
+      ]
+    },
+    {
+      "id": "psi-circus-animal-check",
+      "screen": "psi-circus-animals",
+      "state": {"power": "psi"},
+      "sourcePassages": [291],
+      "choices": [
+        {"action": "psi-zoo", "bookTarget": 408},
+        {"action": "psi-natural-museum", "bookTarget": 365}
+      ]
+    },
+    {
+      "id": "psi-lion-cage-power-gate",
+      "screen": "psi-lion-cage",
+      "state": {"power": "psi"},
+      "sourcePassages": [310],
+      "choices": [
+        {"action": "psi-lion-read", "bookTarget": 321}
+      ]
+    },
+    {
+      "id": "psi-lion-thoughts",
+      "screen": "psi-lion-thoughts",
+      "state": {"power": "psi"},
+      "sourcePassages": [321],
+      "choices": [
+        {"action": "psi-lion-arrest", "bookTarget": 383},
+        {"action": "psi-egypt-or-grass", "bookTarget": 148}
+      ]
+    },
+    {
+      "id": "psi-egypt-or-informant",
+      "screen": "psi-egypt-or-grass",
+      "state": {"power": "psi"},
+      "sourcePassages": [148],
+      "choices": [
+        {"action": "psi-egyptian-museum", "bookTarget": 158},
+        {"action": "psi-gerry-knox", "bookTarget": 38}
+      ]
+    },
+    {
+      "id": "psi-egyptian-museum",
+      "screen": "psi-egyptian-museum",
+      "state": {"power": "psi"},
+      "sourcePassages": [158],
+      "choices": [
+        {"action": "psi-egypt-check", "bookTarget": 416},
+        {"action": "psi-egypt-tour", "bookTarget": 135}
+      ]
+    },
+    {
+      "id": "psi-egypt-screens",
+      "screen": "psi-egypt-check",
+      "state": {"power": "psi"},
+      "sourcePassages": [416],
+      "choices": [
+        {"action": "psi-figurehead", "bookTarget": 385},
+        {"action": "psi-sarcophagus", "bookTarget": 240}
+      ]
+    },
+    {
+      "id": "psi-library-or-informant",
+      "screen": "psi-library-or-grass",
+      "state": {"power": "psi"},
+      "sourcePassages": [276],
+      "choices": [
+        {"action": "psi-library", "bookTarget": 242},
+        {"action": "psi-gerry-knox", "bookTarget": 38}
+      ]
+    },
+    {
+      "id": "psi-library-devastator",
+      "screen": "library-devastator",
+      "state": {"power": "psi"},
+      "sourcePassages": [242],
+      "choices": [
+        {"action": "psi-devastator-read", "bookTarget": 192},
+        {"action": "psi-devastator-withdraw", "bookTarget": 319}
+      ]
+    },
+    {
+      "id": "psi-devastator-choice",
+      "screen": "psi-devastator-choice",
+      "state": {"power": "psi"},
+      "sourcePassages": [192],
+      "choices": [
+        {"action": "fight-psi-devastator", "bookTarget": 262},
+        {"action": "psi-devastator-withdraw", "bookTarget": 319}
+      ]
+    },
+    {
+      "id": "psi-after-library",
+      "screen": "psi-devastator-withdraw",
+      "state": {"power": "psi"},
+      "sourcePassages": [319],
+      "choices": [
+        {"action": "psi-aunt", "bookTarget": 134},
+        {"action": "psi-police-hq", "bookTarget": 245}
+      ]
+    },
+    {
+      "id": "psi-smoke-rain-clue",
+      "screen": "psi-rain",
+      "state": {"power": "psi", "clues": ["smokeRiddle"]},
+      "sourcePassages": [67],
+      "choices": [
+        {"action": "psi-smoke-lead", "bookTarget": 47},
+        {"action": "rainy-work", "bookTarget": 111}
+      ]
+    },
+    {
+      "id": "psi-smoke-crayfish-options",
+      "screen": "psi-crayfish",
+      "state": {"power": "psi"},
+      "sourcePassages": [34],
+      "choices": [
+        {"action": "psi-crayfish-wake", "bookTarget": 66},
+        {"action": "psi-crayfish-study", "bookTarget": 403},
+        {"action": "psi-crayfish-wait", "bookTarget": 257}
+      ]
+    },
+    {
+      "id": "psi-smoke-cloud-power-gate",
+      "screen": "psi-smoke-cloud",
+      "state": {"power": "psi"},
+      "sourcePassages": [29],
+      "choices": [
+        {"action": "psi-smoke-power", "bookTarget": 28}
+      ]
+    },
+    {
+      "id": "psi-smoke-loss-aftermath",
+      "screen": "psi-smoke-loss",
+      "state": {"power": "psi"},
+      "sourcePassages": [28],
+      "choices": [
+        {"action": "psi-smoke-consequence", "bookTarget": 372}
+      ]
+    },
+    {
+      "id": "psi-radiation-dog-power-gate",
+      "screen": "psi-peter-labs",
+      "state": {"power": "psi"},
+      "sourcePassages": [284],
+      "choices": [
+        {"action": "psi-subdue-dogs", "bookTarget": 105}
+      ]
+    },
+    {
+      "id": "psi-radiation-dog-lucky",
+      "screen": "psi-dogs-one",
+      "state": {"power": "psi", "dogStage": "crowd", "dogsRemaining": 1, "dogsLab": 3},
+      "sourcePassages": [401],
+      "choices": [
+        {"action": "fight-psi-dog", "bookTarget": 247}
+      ]
+    },
+    {
+      "id": "psi-radiation-dogs-unlucky",
+      "screen": "psi-dogs-crowd",
+      "state": {"power": "psi", "dogStage": "crowd", "dogsRemaining": 2, "dogsLab": 2},
+      "sourcePassages": [213],
+      "choices": [
+        {"action": "fight-psi-dog", "bookTarget": 247}
+      ]
+    },
+    {
+      "id": "psi-radiation-dogs-return",
+      "screen": "psi-dogs-return",
+      "state": {"power": "psi", "dogStage": "crowd", "dogsRemaining": 0, "dogsLab": 3},
+      "sourcePassages": [247],
+      "choices": [
+        {"action": "psi-dogs-enter-lab", "bookTarget": 120}
+      ]
+    },
+    {
+      "id": "psi-radiation-dogs-aftermath",
+      "screen": "psi-dogs-aftermath",
+      "state": {"power": "psi"},
+      "sourcePassages": [350],
+      "choices": [
+        {"action": "nextday-cowfield-rain", "bookTarget": 293},
+        {"action": "psi-shop-side", "bookTarget": 397}
+      ]
+    },
+    {
+      "id": "psi-airport-power-gate",
+      "screen": "airport",
+      "state": {"power": "psi", "clues": []},
+      "sourcePassages": [410],
+      "choices": [
+        {"action": "psi-airport-vision", "bookTarget": 216}
+      ]
+    },
+    {
+      "id": "psi-airport-vision-options",
+      "screen": "psi-airport-vision",
+      "state": {"power": "psi"},
+      "sourcePassages": [216],
+      "choices": [
+        {"action": "psi-airport-passenger", "bookTarget": 308},
+        {"action": "airport-reason", "bookTarget": 176}
+      ]
+    },
+    {
+      "id": "psi-airport-passenger-failure",
+      "screen": "psi-airport-passenger",
+      "state": {"power": "psi"},
+      "sourcePassages": [308],
+      "choices": [
+        {"action": "psi-airport-nextday", "bookTarget": 10}
+      ]
+    },
+    {
+      "id": "psi-shark-power-gate",
+      "screen": "beach",
+      "state": {"power": "psi"},
+      "sourcePassages": [72],
+      "choices": [
+        {"action": "psi-shark-power", "bookTarget": 146}
+      ]
+    },
+    {
+      "id": "psi-shark-fight",
+      "screen": "psi-shark-power",
+      "state": {"power": "psi"},
+      "sourcePassages": [146],
+      "choices": [
+        {"action": "fight-shark", "bookTarget": 294}
+      ]
+    },
+    {
+      "id": "psi-radd-power-gate",
+      "screen": "radd-square",
+      "state": {"power": "psi"},
+      "sourcePassages": [201],
+      "choices": [
+        {"action": "psi-radd-power", "bookTarget": 326}
+      ]
+    },
+    {
+      "id": "psi-radd-fight",
+      "screen": "psi-radd-power",
+      "state": {"power": "psi"},
+      "sourcePassages": [326],
+      "choices": [
+        {"action": "fight-fountain", "bookTarget": 65}
+      ]
+    },
+    {
+      "id": "psi-ice-queen-power-gate",
+      "screen": "psi-icequeen",
+      "state": {"power": "psi"},
+      "sourcePassages": [129],
+      "choices": [
+        {"action": "psi-icequeen-react", "bookTarget": 52}
+      ]
+    },
+    {
+      "id": "psi-ice-queen-fight",
+      "screen": "psi-icequeen-react",
+      "state": {"power": "psi"},
+      "sourcePassages": [52],
+      "choices": [
+        {"action": "fight-icequeen", "bookTarget": 436}
+      ]
+    },
+    {
+      "id": "psi-supermarket-choice",
+      "screen": "psi-supermarket",
+      "state": {"power": "psi", "clues": ["fifth", "street209"]},
+      "sourcePassages": [160],
+      "choices": [
+        {"action": "psi-supermarket-finish", "bookTarget": 424},
+        {"action": "psi-supermarket-death", "bookTarget": 8}
+      ]
+    },
+    {
+      "id": "psi-supermarket-junction-puzzle",
+      "screen": "psi-supermarket-junction",
+      "state": {"power": "psi", "clues": ["fifth", "street209"]},
+      "sourcePassages": [50],
+      "choices": [
+        {"action": "psi-location", "bookTarget": 214},
+        {"action": "meeting-failure", "bookTarget": 368},
+        {"action": "meeting-failure", "bookTarget": 368}
+      ]
+    },
+    {
+      "id": "psi-president-coffee-delay",
+      "screen": "psi-president-coffee",
+      "state": {"power": "psi"},
+      "sourcePassages": [100],
+      "choices": [
+        {"action": "psi-president-too-late", "bookTarget": 157}
+      ]
+    },
+    {
+      "id": "psi-president-crowd",
+      "screen": "psi-president-crowd",
+      "state": {"power": "psi"},
+      "sourcePassages": [7],
+      "choices": [
+        {"action": "fight-psi-decoy", "bookTarget": 359}
+      ]
+    },
+    {
+      "id": "psi-president-roof-power-gate",
+      "screen": "psi-president-roof",
+      "state": {"power": "psi"},
+      "sourcePassages": [121],
+      "choices": [
+        {"action": "psi-president-assassin", "bookTarget": 177}
+      ]
+    },
+    {
+      "id": "psi-president-assassin",
+      "screen": "psi-president-assassin",
+      "state": {"power": "psi"},
+      "sourcePassages": [177],
+      "choices": [
+        {"action": "fight-psi-assassin", "bookTarget": 258}
+      ]
+    },
+    {
+      "id": "psi-president-decoy-second-phase",
+      "screen": "psi-president-decoy-shot",
+      "state": {"power": "psi", "combat": {"name": "Decoy Assassin", "skill": 7, "enemy": 4, "maxEnemy": 6, "hero": 20, "maxHero": 20, "round": 3, "last": "The shot rings out.", "win": "decoypsi", "art": "clark-street-opening.png", "mental": false, "limit": 2, "limitScreen": "psi-president-decoy-shot"}},
+      "sourcePassages": [359],
+      "choices": [
+        {"action": "resume-psi-decoy", "bookTarget": 374}
+      ]
+    },
+    {
+      "id": "energy-meeting-day",
+      "screen": "energy-meetingday",
+      "state": {"power": "energy"},
+      "sourcePassages": [311],
+      "choices": [
+        {"action": "energy-meeting-airport", "bookTarget": 349},
+        {"action": "energy-meeting-town", "bookTarget": 70},
+        {"action": "energy-waterfront", "bookTarget": 290}
+      ]
+    },
+    {
+      "id": "energy-airport-hangars", "screen": "energy-meeting-airport", "state": {"power": "energy"}, "sourcePassages": [349],
+      "choices": [{"action": "energy-airport-xavier", "bookTarget": 394}, {"action": "energy-airport-summers", "bookTarget": 46}, {"action": "energy-airport-mccoy", "bookTarget": 115}]
+    },
+    {
+      "id": "energy-airport-xavier-fails", "screen": "energy-airport-xavier", "state": {"power": "energy"}, "sourcePassages": [394],
+      "choices": [{"action": "energy-airport-empty", "bookTarget": 220}]
+    },
+    {
+      "id": "energy-airport-summers-fails", "screen": "energy-airport-summers", "state": {"power": "energy"}, "sourcePassages": [46],
+      "choices": [{"action": "energy-airport-empty", "bookTarget": 220}]
+    },
+    {
+      "id": "energy-airport-mccoy-fails", "screen": "energy-airport-mccoy", "state": {"power": "energy"}, "sourcePassages": [115],
+      "choices": [{"action": "energy-airport-empty", "bookTarget": 220}]
+    },
+    {
+      "id": "energy-airport-empty", "screen": "energy-airport-empty", "state": {"power": "energy"}, "sourcePassages": [220],
+      "choices": [{"action": "meeting-failure", "bookTarget": 292}]
+    },
+    {
+      "id": "energy-town-avenue-puzzle", "screen": "energy-meeting-town", "state": {"power": "energy"}, "sourcePassages": [70],
+      "choices": [{"action": "energy-town-building", "bookTarget": 30}, {"action": "energy-town-street", "bookTarget": 50}, {"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-town-building-puzzle", "screen": "energy-town-building", "state": {"power": "energy"}, "sourcePassages": [30],
+      "choices": [{"action": "energy-town-address", "bookTarget": 179}, {"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-town-address", "screen": "energy-town-address", "state": {"power": "energy"}, "sourcePassages": [179],
+      "choices": [{"action": "energy-town-laundry", "bookTarget": 266}, {"action": "energy-town-chomsky", "bookTarget": 44}]
+    },
+    {
+      "id": "energy-town-laundry", "screen": "energy-town-laundry", "state": {"power": "energy"}, "sourcePassages": [266],
+      "choices": [{"action": "energy-town-laundry-search", "bookTarget": 334}, {"action": "energy-town-password", "bookTarget": 206}]
+    },
+    {
+      "id": "energy-town-laundry-search", "screen": "energy-town-laundry-search", "state": {"power": "energy"}, "sourcePassages": [334],
+      "choices": [{"action": "energy-town-chomsky", "bookTarget": 44}, {"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-town-password", "screen": "energy-town-password", "state": {"power": "energy"}, "sourcePassages": [206],
+      "choices": [{"action": "energy-town-duck", "bookTarget": 381}, {"action": "trapdoor", "bookTarget": 130}]
+    },
+    {
+      "id": "energy-town-duck", "screen": "energy-town-duck", "state": {"power": "energy"}, "sourcePassages": [381],
+      "choices": [{"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-town-chomsky", "screen": "energy-town-chomsky", "state": {"power": "energy"}, "sourcePassages": [44],
+      "choices": [{"action": "energy-town-chomsky-search", "bookTarget": 199}, {"action": "energy-town-chomsky-password", "bookTarget": 110}]
+    },
+    {
+      "id": "energy-town-chomsky-password", "screen": "energy-town-chomsky-password", "state": {"power": "energy"}, "sourcePassages": [110],
+      "choices": [{"action": "energy-town-chomsky-search", "bookTarget": 199}]
+    },
+    {
+      "id": "energy-town-chomsky-search", "screen": "energy-town-chomsky-search", "state": {"power": "energy"}, "sourcePassages": [199],
+      "choices": [{"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-town-street-puzzle", "screen": "energy-town-street", "state": {"power": "energy"}, "sourcePassages": [50],
+      "choices": [{"action": "energy-town-junction", "bookTarget": 214}, {"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-town-junction", "screen": "energy-town-junction", "state": {"power": "energy"}, "sourcePassages": [214],
+      "choices": [{"action": "energy-town-diner", "bookTarget": 351}, {"action": "energy-town-pawnbroker", "bookTarget": 147}]
+    },
+    {
+      "id": "energy-town-diner", "screen": "energy-town-diner", "state": {"power": "energy"}, "sourcePassages": [351],
+      "choices": [{"action": "energy-town-diner-fail", "bookTarget": 302}]
+    },
+    {
+      "id": "energy-town-diner-fail", "screen": "energy-town-diner-fail", "state": {"power": "energy"}, "sourcePassages": [302],
+      "choices": [{"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-town-pawnbroker", "screen": "energy-town-pawnbroker", "state": {"power": "energy"}, "sourcePassages": [147],
+      "choices": [{"action": "energy-town-pawnbroker-search", "bookTarget": 14}]
+    },
+    {
+      "id": "energy-town-pawnbroker-search", "screen": "energy-town-pawnbroker-search", "state": {"power": "energy"}, "sourcePassages": [14],
+      "choices": [{"action": "energy-town-diner", "bookTarget": 351}, {"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-waterfront-incomplete-clues", "screen": "energy-waterfront", "state": {"power": "energy", "clues": ["meetingDate28"]}, "sourcePassages": [290],
+      "choices": [{"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-waterfront-complete-clues",
+      "screen": "energy-waterfront",
+      "state": {"power": "energy", "clues": ["meetingDate28", "meetingTime11"]},
+      "sourcePassages": [290],
+      "choices": [
+        {"action": "energy-waterfront-choice", "bookTarget": 39}
+      ]
+    },
+    {
+      "id": "energy-waterfront-destination",
+      "screen": "energy-waterfront-choice",
+      "state": {"power": "energy"},
+      "sourcePassages": [39],
+      "choices": [
+        {"action": "energy-marina", "bookTarget": 370},
+        {"action": "energy-dockyard", "bookTarget": 317}
+      ]
+    },
+    {
+      "id": "energy-marina", "screen": "energy-marina", "state": {"power": "energy"}, "sourcePassages": [370],
+      "choices": [{"action": "energy-marina-fisherman", "bookTarget": 221}, {"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-marina-fisherman", "screen": "energy-marina-fisherman", "state": {"power": "energy"}, "sourcePassages": [221],
+      "choices": [{"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-dockyard-vessels",
+      "screen": "energy-dockyard",
+      "state": {"power": "energy"},
+      "sourcePassages": [317],
+      "choices": [
+        {"action": "energy-patrol-boat", "bookTarget": 417},
+        {"action": "energy-submarine", "bookTarget": 252},
+        {"action": "energy-battleship", "bookTarget": 96}
+      ]
+    },
+    {
+      "id": "energy-patrol-boat", "screen": "energy-patrol-boat", "state": {"power": "energy"}, "sourcePassages": [417],
+      "choices": [{"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-battleship", "screen": "energy-battleship", "state": {"power": "energy"}, "sourcePassages": [96],
+      "choices": [{"action": "energy-battleship-engine", "bookTarget": 27}, {"action": "energy-battleship-cabin", "bookTarget": 164}]
+    },
+    {
+      "id": "energy-battleship-engine", "screen": "energy-battleship-engine", "state": {"power": "energy"}, "sourcePassages": [27],
+      "choices": [{"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-battleship-cabin", "screen": "energy-battleship-cabin", "state": {"power": "energy"}, "sourcePassages": [164],
+      "choices": [{"action": "meeting-failure", "bookTarget": 368}]
+    },
+    {
+      "id": "energy-submarine-power-branch",
+      "screen": "energy-submarine",
+      "state": {"power": "energy"},
+      "sourcePassages": [252],
+      "choices": [
+        {"action": "energy-submarine-blast", "bookTarget": 6}
+      ]
+    },
+    {
+      "id": "energy-submarine-to-meeting",
+      "screen": "energy-submarine-free",
+      "state": {"power": "energy"},
+      "sourcePassages": [6],
+      "choices": [
+        {"action": "meeting", "bookTarget": 298}
+      ]
+    },
+    {
+      "id": "energy-meeting-failure-broadcast", "screen": "meeting-failure", "state": {"power": "energy"}, "sourcePassages": [368],
+      "choices": [{"action": "energy-world-ending", "bookTarget": 292}]
+    },
+    {
+      "id": "energy-next-morning-investigations", "screen": "energy-home-rest", "state": {"power": "energy"}, "sourcePassages": [327],
+      "choices": [
+        {"action": "energy-natural-museum", "bookTarget": 365},
+        {"action": "energy-zoo", "bookTarget": 408},
+        {"action": "energy-circus", "bookTarget": 4}
+      ]
+    },
+    {
+      "id": "energy-natural-history-sections", "screen": "energy-natural-museum", "state": {"power": "energy"}, "sourcePassages": [365],
+      "choices": [{"action": "energy-dinosaurs", "bookTarget": 345}, {"action": "energy-mammals", "bookTarget": 253}]
+    },
+    {
+      "id": "energy-dinosaur-dead-end", "screen": "energy-dinosaurs", "state": {"power": "energy"}, "sourcePassages": [345],
+      "choices": [{"action": "energy-zoo", "bookTarget": 408}, {"action": "energy-crimewatch-museum", "bookTarget": 148}]
+    },
+    {
+      "id": "energy-large-mammals", "screen": "energy-mammals", "state": {"power": "energy"}, "sourcePassages": [253],
+      "choices": [{"action": "energy-mammal-evidence", "bookTarget": 161}, {"action": "energy-dinosaurs", "bookTarget": 345}]
+    },
+    {
+      "id": "energy-mammal-dead-end", "screen": "energy-mammal-evidence", "state": {"power": "energy"}, "sourcePassages": [161],
+      "choices": [{"action": "energy-zoo", "bookTarget": 408}, {"action": "energy-crimewatch-museum", "bookTarget": 148}]
+    },
+    {
+      "id": "energy-zoo-interruption", "screen": "energy-zoo", "state": {"power": "energy"}, "sourcePassages": [408],
+      "choices": [{"action": "energy-zoo-director", "bookTarget": 26}, {"action": "energy-egyptian-museum", "bookTarget": 158}]
+    },
+    {
+      "id": "energy-aardvark", "screen": "energy-zoo-director", "state": {"power": "energy"}, "sourcePassages": [26],
+      "choices": [{"action": "energy-egyptian-museum", "bookTarget": 158}, {"action": "energy-home-spy", "bookTarget": 113}]
+    },
+    {
+      "id": "energy-home-spy", "screen": "energy-home-spy", "state": {"power": "energy"}, "sourcePassages": [113],
+      "choices": [{"action": "energy-home-spy-finish", "bookTarget": 215}]
+    },
+    {
+      "id": "energy-circus-entry", "screen": "energy-circus", "state": {"power": "energy"}, "sourcePassages": [4],
+      "choices": [{"action": "energy-circus-dwarf", "bookTarget": 399}, {"action": "energy-lion-cage", "bookTarget": 310}, {"action": "energy-circus-caravan", "bookTarget": 223}]
+    },
+    {
+      "id": "energy-circus-dwarf", "screen": "energy-circus-dwarf", "state": {"power": "energy"}, "sourcePassages": [399],
+      "choices": [{"action": "energy-circus-caravan", "bookTarget": 223}, {"action": "energy-circus-animals", "bookTarget": 291}]
+    },
+    {
+      "id": "energy-circus-caravan", "screen": "energy-circus-caravan", "state": {"power": "energy"}, "sourcePassages": [223],
+      "choices": [{"action": "energy-zoo", "bookTarget": 408}, {"action": "energy-natural-museum", "bookTarget": 365}]
+    },
+    {
+      "id": "energy-circus-animals", "screen": "energy-circus-animals", "state": {"power": "energy"}, "sourcePassages": [291],
+      "choices": [{"action": "energy-zoo", "bookTarget": 408}, {"action": "energy-natural-museum", "bookTarget": 365}]
+    },
+    {
+      "id": "energy-lion-cage", "screen": "energy-lion-cage", "state": {"power": "energy"}, "sourcePassages": [310],
+      "choices": [{"action": "energy-lion-arrest", "bookTarget": 383}, {"action": "energy-lion-evidence", "bookTarget": 45}]
+    },
+    {
+      "id": "energy-lion-evidence", "screen": "energy-lion-evidence", "state": {"power": "energy"}, "sourcePassages": [45],
+      "choices": [{"action": "energy-crimewatch-museum", "bookTarget": 148}]
+    },
+    {
+      "id": "energy-wrongful-arrest", "screen": "energy-lion-arrest", "state": {"power": "energy"}, "sourcePassages": [383],
+      "choices": [{"action": "energy-lion-release", "bookTarget": 148}]
+    },
+    {
+      "id": "energy-museum-or-gerry", "screen": "energy-crimewatch-museum", "state": {"power": "energy"}, "sourcePassages": [148],
+      "choices": [{"action": "energy-egyptian-museum", "bookTarget": 158}, {"action": "energy-gerry-knox", "bookTarget": 38}]
+    },
+    {
+      "id": "energy-gerry-knox", "screen": "energy-gerry-knox", "state": {"power": "energy"}, "sourcePassages": [38],
+      "choices": [{"action": "energy-gerry-finish", "bookTarget": 215}]
+    },
+    {
+      "id": "energy-egyptian-museum", "screen": "energy-egyptian-museum", "state": {"power": "energy"}, "sourcePassages": [158],
+      "choices": [{"action": "energy-egypt-check", "bookTarget": 416}, {"action": "energy-egypt-tour", "bookTarget": 135}]
+    },
+    {
+      "id": "energy-egypt-security", "screen": "energy-egypt-check", "state": {"power": "energy"}, "sourcePassages": [416],
+      "choices": [{"action": "energy-figurehead", "bookTarget": 385}, {"action": "energy-sarcophagus", "bookTarget": 240}]
+    },
+    {
+      "id": "energy-egypt-tour", "screen": "energy-egypt-tour", "state": {"power": "energy"}, "sourcePassages": [135],
+      "choices": [{"action": "energy-sarcophagus", "bookTarget": 240}]
+    },
+    {
+      "id": "energy-figurehead-false-alarm", "screen": "energy-figurehead", "state": {"power": "energy"}, "sourcePassages": [385],
+      "choices": [{"action": "energy-library-or-grass", "bookTarget": 276}]
+    },
+    {
+      "id": "energy-sarcophagus-clear", "screen": "energy-sarcophagus", "state": {"power": "energy"}, "sourcePassages": [240],
+      "choices": [{"action": "energy-library-or-grass", "bookTarget": 276}]
+    },
+    {
+      "id": "energy-library-or-informant", "screen": "energy-library-or-grass", "state": {"power": "energy"}, "sourcePassages": [276],
+      "choices": [{"action": "energy-library", "bookTarget": 242}, {"action": "energy-gerry-knox", "bookTarget": 38}]
+    },
+    {
+      "id": "energy-devastator-choice", "screen": "library-devastator", "state": {"power": "energy"}, "sourcePassages": [242],
+      "choices": [{"action": "energy-devastator-blast", "bookTarget": 363}, {"action": "energy-devastator-withdraw", "bookTarget": 319}]
+    },
+    {
+      "id": "energy-devastator-bolt", "screen": "energy-devastator-blast", "state": {"power": "energy"}, "sourcePassages": [363],
+      "choices": [{"action": "energy-devastator-fire", "bookTarget": 48}]
+    },
+    {
+      "id": "energy-after-devastator", "screen": "energy-devastator-withdraw", "state": {"power": "energy"}, "sourcePassages": [319],
+      "choices": [{"action": "energy-aunt", "bookTarget": 134}, {"action": "energy-police-hq", "bookTarget": 245}]
+    },
+    {
+      "id": "energy-police-leads", "screen": "energy-police-hq", "state": {"power": "energy"}, "sourcePassages": [245],
+      "choices": [{"action": "energy-hospital", "bookTarget": 190}, {"action": "energy-mall", "bookTarget": 94}, {"action": "energy-aunt", "bookTarget": 134}]
+    },
+    {
+      "id": "energy-hospital", "screen": "energy-hospital", "state": {"power": "energy"}, "sourcePassages": [190],
+      "choices": [{"action": "energy-aunt", "bookTarget": 134}, {"action": "energy-morgue", "bookTarget": 395}]
+    },
+    {
+      "id": "energy-empty-morgue", "screen": "energy-morgue", "state": {"power": "energy"}, "sourcePassages": [395],
+      "choices": [{"action": "energy-after-macabre", "bookTarget": 226}]
+    },
+    {
+      "id": "energy-aunt-route", "screen": "energy-aunt", "state": {"power": "energy"}, "sourcePassages": [134],
+      "choices": [{"action": "energy-aunt-stroll", "bookTarget": 219}, {"action": "energy-cemetery", "bookTarget": 85}]
+    },
+    {
+      "id": "energy-mugging", "screen": "energy-aunt-stroll", "state": {"power": "energy"}, "sourcePassages": [219],
+      "choices": [{"action": "energy-identity-exposed", "bookTarget": 230}, {"action": "energy-aunt-robbed", "bookTarget": 279}]
+    },
+    {
+      "id": "energy-mugging-loss", "screen": "energy-aunt-robbed", "state": {"power": "energy"}, "sourcePassages": [279],
+      "choices": [{"action": "energy-aunt-after-robbery", "bookTarget": 76}]
+    },
+    {
+      "id": "energy-cemetery-power", "screen": "energy-cemetery", "state": {"power": "energy"}, "sourcePassages": [85],
+      "choices": [{"action": "energy-reincarnation", "bookTarget": 352}]
+    },
+    {
+      "id": "energy-reincarnation-choice", "screen": "energy-reincarnation", "state": {"power": "energy"}, "sourcePassages": [352],
+      "choices": [{"action": "energy-reincarnation-bolts", "bookTarget": 239}, {"action": "fight-energy-reincarnation", "bookTarget": 373}]
+    },
+    {
+      "id": "energy-after-reincarnation", "screen": "energy-reincarnation-win", "state": {"power": "energy"}, "sourcePassages": [239],
+      "choices": [{"action": "energy-aunt-arrive", "bookTarget": 76}]
+    },
+    {
+      "id": "energy-after-aunt", "screen": "energy-aunt-arrive", "state": {"power": "energy"}, "sourcePassages": [76],
+      "choices": [{"action": "energy-whirls-court", "bookTarget": 425}, {"action": "energy-president", "bookTarget": 21}, {"action": "energy-football", "bookTarget": 114}]
+    },
+    {
+      "id": "energy-murdock-search", "screen": "murdock-knox-threat", "state": {"power": "energy"}, "sourcePassages": [215],
+      "choices": [{"action": "energy-knox-shortcut", "bookTarget": null}, {"action": "energy-murdock-reactor", "bookTarget": 343}, {"action": "energy-murdock-labs", "bookTarget": 377}]
+    },
+    {
+      "id": "energy-knox-shortcut", "screen": "energy-knox-shortcut", "state": {"power": "energy"}, "sourcePassages": [175],
+      "choices": [{"action": "energy-knox-shortcut-finish", "bookTarget": 125}]
+    },
+    {
+      "id": "energy-knox-reactor", "screen": "energy-murdock-reactor", "state": {"power": "energy"}, "sourcePassages": [343],
+      "choices": [{"action": "energy-knox-reflected", "bookTarget": 204}]
+    },
+    {
+      "id": "energy-knox-reflection", "screen": "energy-knox-reflected", "state": {"power": "energy"}, "sourcePassages": [204],
+      "choices": [{"action": "fight-energy-knox", "bookTarget": 33}, {"action": "energy-post-murdock", "bookTarget": 125}]
+    },
+    {
+      "id": "energy-test-laboratories", "screen": "energy-murdock-labs", "state": {"power": "energy"}, "sourcePassages": [377],
+      "choices": [{"action": "energy-knox-town", "bookTarget": 254}, {"action": "energy-murdock-reactor", "bookTarget": 343}]
+    },
+    {
+      "id": "energy-knox-town", "screen": "energy-knox-town", "state": {"power": "energy"}, "sourcePassages": [254],
+      "choices": [{"action": "energy-post-murdock", "bookTarget": 125}]
+    },
+    {
+      "id": "energy-knox-aftermath", "screen": "energy-knox-aftermath", "state": {"power": "energy"}, "sourcePassages": [140],
+      "choices": [{"action": "energy-post-murdock", "bookTarget": 125}]
+    },
+    {
+      "id": "energy-quiet-night", "screen": "energy-quiet-evening", "state": {"power": "energy"}, "sourcePassages": [337],
+      "choices": [{"action": "energy-after-quiet", "bookTarget": 79}]
+    },
+    {
+      "id": "energy-after-quiet-day", "screen": "energy-after-quiet", "state": {"power": "energy"}, "sourcePassages": [79],
+      "choices": [{"action": "energy-police-hq", "bookTarget": 245}, {"action": "energy-aunt", "bookTarget": 134}]
+    },
+    {
+      "id": "energy-theatre-opening", "screen": "energy-theatre", "state": {"power": "energy"}, "sourcePassages": [43],
+      "choices": [{"action": "energy-theatre-wait", "bookTarget": 407}, {"action": "energy-theatre-backstage", "bookTarget": 169}, {"action": "energy-after-quiet", "bookTarget": 79}]
+    },
+    {
+      "id": "energy-theatre-wait", "screen": "energy-theatre-wait", "state": {"power": "energy"}, "sourcePassages": [407],
+      "choices": [{"action": "energy-theatre-luck", "bookTarget": null}]
+    },
+    {
+      "id": "energy-theatre-wait-fail", "screen": "energy-theatre-wait-fail", "state": {"power": "energy"}, "sourcePassages": [56],
+      "choices": [{"action": "energy-after-quiet", "bookTarget": 79}]
+    },
+    {
+      "id": "energy-theatre-backstage", "screen": "energy-theatre-backstage", "state": {"power": "energy"}, "sourcePassages": [169],
+      "choices": [{"action": "energy-theatre-room-one", "bookTarget": 322}, {"action": "energy-theatre-room-two", "bookTarget": 288}, {"action": "energy-theatre-room-three-fight", "bookTarget": 250}]
+    },
+    {
+      "id": "energy-theatre-room-one", "screen": "energy-theatre-room-one", "state": {"power": "energy"}, "sourcePassages": [322],
+      "choices": [{"action": "energy-theatre-room-two", "bookTarget": 288}, {"action": "energy-theatre-room-three-empty", "bookTarget": 117}]
+    },
+    {
+      "id": "energy-theatre-room-two", "screen": "energy-theatre-room-two", "state": {"power": "energy"}, "sourcePassages": [288],
+      "choices": [{"action": "energy-theatre-room-one", "bookTarget": 322}, {"action": "energy-theatre-room-three-empty", "bookTarget": 117}]
+    },
+    {
+      "id": "energy-theatre-room-three-empty", "screen": "energy-theatre-room-three-empty", "state": {"power": "energy"}, "sourcePassages": [117],
+      "choices": [{"action": "energy-after-quiet", "bookTarget": 79}]
+    },
+    {
+      "id": "energy-theatre-room-three-fight", "screen": "energy-theatre-room-three-fight", "state": {"power": "energy"}, "sourcePassages": [250],
+      "choices": [{"action": "fight-energy-serpent", "bookTarget": 432}]
+    },
+    {
+      "id": "energy-serpent-fight", "screen": "energy-serpent-fight", "state": {"power": "energy"}, "sourcePassages": [196],
+      "choices": [{"action": "fight-energy-serpent", "bookTarget": 432}]
+    },
+    {
+      "id": "energy-serpent-win", "screen": "energy-serpent-win", "state": {"power": "energy"}, "sourcePassages": [432],
+      "choices": [{"action": "energy-after-quiet", "bookTarget": 79}]
+    },
+    {
+      "id": "energy-smoke-gate", "screen": "energy-smoke-cloud", "state": {"power": "energy"}, "sourcePassages": [29, 153, 203],
+      "choices": [{"action": "energy-smoke-bolt", "bookTarget": null}]
+    },
+    {
+      "id": "psi-poisoner-reservoir", "screen": "psi-poisoner-reservoir", "state": {"power": "psi"}, "sourcePassages": [382],
+      "choices": [{"action": "psi-poisoner-control", "bookTarget": 81}]
+    },
+    {
+      "id": "psi-poisoner-control", "screen": "psi-poisoner-control", "state": {"power": "psi"}, "sourcePassages": [81],
+      "choices": [{"action": "psi-poisoner-captured", "bookTarget": 227}]
+    },
+    {
+      "id": "energy-suspended-shopping", "screen": "work-suspended-shopping", "state": {"power": "energy"}, "sourcePassages": [86],
+      "choices": [{"action": "energy-wisneyland", "bookTarget": 15}, {"action": "energy-downtown", "bookTarget": 202}]
+    },
+    {
+      "id": "energy-alchemist-raid", "screen": "energy-alchemists-raid", "state": {"power": "energy"}, "sourcePassages": [118, 243, 309, 437],
+      "choices": [{"action": "fight-energy-alchemist-leader", "bookTarget": 437}, {"action": "energy-alchemist-wait", "bookTarget": 309}]
+    },
+    {
+      "id": "energy-ringmaster-lions", "screen": "energy-ring-lion-attack", "state": {"power": "energy"}, "sourcePassages": [207, 297, 433],
+      "choices": [{"action": "fight-energy-ring-lion-one", "bookTarget": null}]
+    },
+    {
+      "id": "energy-mummy-barrage", "screen": "energy-mummy-choice", "state": {"power": "energy", "stats": {"stamina": 20}}, "sourcePassages": [170, 270, 431],
+      "choices": [{"action": "energy-mummy-barrage", "bookTarget": 431}, {"action": "energy-mummy-retreat", "bookTarget": 314}]
+    },
+    {
+      "id": "strength-park-luck-test", "screen": "strength-park-bushes", "state": {"power": "strength"}, "sourcePassages": [54],
+      "choices": [{"action": "strength-park-search", "bookTarget": null}]
+    },
+    {
+      "id": "strength-park-medallion", "screen": "strength-park-medallion", "state": {"power": "strength"}, "sourcePassages": [405],
+      "choices": [{"action": "strength-medallion-police", "bookTarget": 251}, {"action": "strength-medallion-jeweller", "bookTarget": 17}]
+    },
+    {
+      "id": "strength-park-miss", "screen": "strength-park-miss", "state": {"power": "strength"}, "sourcePassages": [91],
+      "choices": [{"action": "strength-park-miss-leave", "bookTarget": 73}]
+    },
+    {
+      "id": "strength-peter-laboratories", "screen": "strength-peter-labs", "state": {"power": "strength"}, "sourcePassages": [284],
+      "choices": [{"action": "strength-dogs-door", "bookTarget": 237}]
+    },
+    {
+      "id": "strength-radiation-dog-roll", "screen": "strength-dogs-door", "state": {"power": "strength"}, "sourcePassages": [237],
+      "choices": [{"action": "strength-dogs-roll", "bookTarget": null}]
+    },
+    {
+      "id": "strength-radiation-dogs-crowd", "screen": "strength-dogs-crowd", "state": {"power": "strength"}, "sourcePassages": [132],
+      "choices": [{"action": "strength-dogs-crowd-fight", "bookTarget": 82}]
+    },
+    {
+      "id": "strength-radiation-dogs-aftermath", "screen": "strength-dogs-safe", "state": {"power": "strength"}, "sourcePassages": [350],
+      "choices": [{"action": "strength-dogs-home", "bookTarget": 293}, {"action": "strength-dogs-autographs", "bookTarget": 397}]
+    },
+    {
+      "id": "strength-radiation-dogs-home", "screen": "strength-dogs-home", "state": {"power": "strength"}, "sourcePassages": [293],
+      "choices": [{"action": "strength-cowfield", "bookTarget": 369}]
+    },
+    {
+      "id": "strength-radiation-dogs-autographs", "screen": "strength-dogs-autographs", "state": {"power": "strength"}, "sourcePassages": [397],
+      "choices": [{"action": "strength-shop-thief", "bookTarget": 256}]
+    },
+    {
+      "id": "strength-airport-no-susan", "screen": "strength-airport", "state": {"power": "strength", "clues": []}, "sourcePassages": [410],
+      "choices": [{"action": "strength-airport-flight", "bookTarget": 84}]
+    },
+    {
+      "id": "strength-airport-board", "screen": "strength-airport-flight", "state": {"power": "strength"}, "sourcePassages": [84],
+      "choices": [{"action": "fight-strength-tormentor", "bookTarget": null}]
+    }
+  ]
+}

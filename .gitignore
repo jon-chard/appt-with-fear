@@ -1,0 +1,10 @@
+.DS_Store
+*.zip
+*.pdf
+node_modules/
+tmp/
+spec/ocr/
+spec/check-*.png
+spec/repair-*.png
+spec/*-draft.json
+

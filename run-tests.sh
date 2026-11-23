@@ -1,0 +1,22 @@
+#!/bin/sh
+set -eu
+
+node --check app/assets/js/game.js
+node tests/wisneyland-parity-test.cjs
+node tests/narrative-expansion-test.cjs
+node tests/tech-book-contract-test.cjs
+node tests/tech-source-edge-test.cjs
+node tests/tech-source-edge-test.cjs strength
+node tests/tech-special-mechanics-test.cjs
+node tests/psi-full-plan-test.cjs
+node tests/strength-full-plan-test.cjs
+node tests/energy-full-plan-test.cjs
+node tests/book-route-contract-test.cjs
+node tests/remaining-powers-reachability-audit.cjs
+node tests/strength-reachability-audit.cjs --gate
+python3 tests/tech-parity-closure-test.py
+python3 tests/psi-parity-closure-test.py
+python3 tests/energy-parity-closure-test.py
+node tests/book-contract-coverage-test.cjs
+
+echo "PASS: complete four-power release gate."

@@ -1,0 +1,690 @@
+source,target,type,status,raw,context,requires_clues,pdf_page
+1,228,explicit,image-checked,Checked against PDF image,,,15
+1,263,explicit,image-checked,Checked against PDF image,,,15
+1,289,explicit,image-checked,Checked against PDF image,,,15
+1,341,explicit,image-checked,Checked against PDF image,,,15
+2,276,explicit,ocr-draft,tum to z76,,,16
+3,93,explicit,image-checked,Checked against PDF image,,,16
+4,223,explicit,ocr-draft,turn to zz3,,,17
+4,399,explicit,ocr-draft,turn to 399,,,17
+5,60,explicit,ocr-draft,Iumnowto6o,,,17
+6,298,explicit,image-checked,Checked against PDF image,,,17
+7,359,explicit,ocr-draft,tum to359,,,18
+9,165,explicit,ocr-draft,Turn to165,,,19
+9,228,explicit,ocr-draft,Turnlo228,,,19
+9,341,explicit,ocr-draft,Tum to341,,,19
+10,185,explicit,ocr-draft,tum to185,,,19
+10,201,explicit,ocr-draft,turn to 201,,,19
+11,162,explicit,ocr-draft,Turn to 162,,,20
+12,436,explicit,ocr-draft,Tum to436,,,20
+13,350,explicit,image-checked,Checked against PDF image,,,20
+14,351,explicit,ocr-draft,turn lo 351,,,20
+14,368,explicit,ocr-draft,turn t0368,,,20
+15,174,explicit,ocr-draft,Tum to174,,,21
+15,187,explicit,ocr-draft,lurnto187,,,21
+15,357,explicit,ocr-draft,Turn to357,,,21
+16,428,explicit,ocr-draft,turn to428,,,22
+17,181,explicit,ocr-draft,Turm to 181,,,22
+18,185,explicit,ocr-draft,turn toi85,,,22
+18,369,explicit,ocr-draft,turn to 369,,,22
+19,440,explicit,ocr-draft,T'urnto440,,,23
+20,6,explicit,ocr-draft,Turm to6,,,23
+21,7,explicit,ocr-draft,tum to 7,,,23
+21,100,explicit,ocr-draft,tum to1oo,,,23
+21,121,computed,rule-derived; destination OCR checked,current reference + 100,,,23
+22,364,explicit,ocr-draft,turn to364,,,23
+23,244,explicit,ocr-draft,tum to 244,,,24
+23,366,explicit,ocr-draft,turn to366,,,24
+24,209,explicit,ocr-draft,turn to 2og,,,24
+24,232,explicit,ocr-draft,turn to z32,,,24
+24,344,explicit,ocr-draft,turn to344,,,24
+24,402,explicit,ocr-draft,turn to 4oz,,,24
+25,107,explicit,image-checked,Checked against PDF image,,,24
+26,113,explicit,ocr-draft,turn to ii3,,,25
+26,158,explicit,ocr-draft,turn to 158,,,25
+27,368,explicit,ocr-draft,Tum to368,,,25
+28,372,explicit,ocr-draft,Turnnowto372,,,25
+29,11,explicit,ocr-draft,turn to i1,,,26
+29,28,explicit,ocr-draft,tum to 28,,,26
+29,153,explicit,ocr-draft,tumto153,,,26
+29,203,explicit,ocr-draft,turn to 203,,,26
+30,179,computed,formula-image-checked,building number + avenue number,,,26
+30,368,explicit,image-checked,Checked against PDF image,,,26
+33,140,explicit,ocr-draft,turnto i4o,,,27
+34,66,explicit,ocr-draft,turn to 66,,,27
+34,257,explicit,ocr-draft,hurmto257,,,27
+34,403,explicit,ocr-draft,turn to 403,,,27
+35,10,explicit,image-checked,Checked against PDF image,,,28
+36,9,explicit,ocr-draft,turn to q,,,28
+36,73,explicit,ocr-draft,Turn to73,,,28
+37,103,explicit,ocr-draft,Turnto1o3,,,28
+38,215,explicit,image-checked,Checked against PDF image,,,28
+39,317,explicit,image-checked,Checked against PDF image,,,29
+39,370,explicit,image-checked,Checked against PDF image,,,29
+40,21,explicit,ocr-draft,tum to zi,,,29
+40,31,explicit,ocr-draft,turn to3I,,,29
+41,246,explicit,ocr-draft,turn to 246,,,29
+41,331,explicit,ocr-draft,turn to331,,,29
+41,414,explicit,ocr-draft,turn to 414,,,29
+42,301,explicit,ocr-draft,Turnto3o1,,,29
+43,79,explicit,ocr-draft,tum to 79,,,30
+43,407,explicit,ocr-draft,turn to 4o7,,,30
+44,199,explicit,ocr-draft,turn to 1g9,,,31
+45,143,explicit,image-checked,Checked against PDF image,,,31
+46,220,explicit,image-checked,Checked against PDF image,,,31
+47,34,explicit,ocr-draft,Turn to34,,,31
+49,285,explicit,ocr-draft,Turn to285,,,32
+50,214,computed,formula-image-checked,street number + avenue number,,,32
+50,368,explicit,image-checked,Checked against PDF image,,,32
+51,35,explicit,ocr-draft,turn to 35,,,32
+51,285,explicit,ocr-draft,turn to285,,,32
+52,436,explicit,ocr-draft,Turn to436,,,32
+53,13,explicit,ocr-draft,tum to i3,,,33
+53,380,explicit,ocr-draft,turn to38o,,,33
+54,91,explicit,ocr-draft,turn togi,,,33
+54,405,explicit,ocr-draft,turn to 405,,,33
+55,294,explicit,ocr-draft,Tum to 294,,,33
+56,79,explicit,ocr-draft,Turnto79,,,33
+57,258,explicit,ocr-draft,tuun to z58,,,33
+57,400,explicit,ocr-draft,turn to4oo,,,33
+58,154,explicit,ocr-draft,turn to 154,,,34
+58,208,explicit,ocr-draft,turnto2o8,,,34
+60,72,explicit,ocr-draft,tum to 7z,,,35
+60,98,explicit,ocr-draft,turn to 98,,,35
+61,314,explicit,ocr-draft,turn to 314,,,35
+62,116,explicit,ocr-draft,turn toii6,,,35
+62,186,explicit,ocr-draft,tum to i86,,,35
+62,282,explicit,ocr-draft,turn to 282,,,35
+62,304,explicit,ocr-draft,tum to 304,,,35
+63,341,explicit,ocr-draft,Turn to341,,,35
+64,438,explicit,ocr-draft,turn to438,,,36
+65,138,explicit,ocr-draft,Turn to 138,,,36
+66,303,explicit,ocr-draft,Turn to303,,,36
+67,47,computed,rule-derived; trigger OCR checked,current rainy reference − 20,,,36
+67,111,explicit,ocr-draft,turning to 1ii,,,36
+68,351,explicit,ocr-draft,turn to351,,,37
+68,368,explicit,ocr-draft,tum to 368,,,37
+69,119,explicit,ocr-draft,Turn to i1g,,,37
+70,30,computed,formula-image-checked,avenue × 10,,,37
+70,50,computed,formula-image-checked,avenue × 10,,,37
+70,368,explicit,image-checked,Checked against PDF image,,,37
+71,126,explicit,ocr-draft,tum to 126,,,37
+71,393,explicit,ocr-draft,tum tu393,,,37
+72,55,explicit,ocr-draft,Turn to 55,,,38
+72,146,explicit,ocr-draft,Turn to146,,,38
+72,150,explicit,ocr-draft,TurntoISo,,,38
+72,299,explicit,ocr-draft,Turnto299,,,38
+73,181,explicit,ocr-draft,Tum to 181,,,39
+74,103,explicit,ocr-draft,turn to 103,,,39
+75,21,explicit,ocr-draft,turn to21,,,39
+75,114,explicit,ocr-draft,tumtoii4,,,39
+76,21,explicit,ocr-draft,turn to 21,,,39
+76,114,explicit,ocr-draft,tum to114,,,39
+77,97,explicit,ocr-draft,tumtog7,,,40
+77,129,explicit,ocr-draft,turningto 129,,,40
+78,226,explicit,ocr-draft,turn to226,,,40
+79,134,explicit,ocr-draft,turm to i34,,,40
+79,245,explicit,ocr-draft,turn to z45,,,40
+80,33,explicit,ocr-draft,Turn to33,,,40
+81,227,explicit,ocr-draft,Turn to zz7,,,40
+82,11,explicit,ocr-draft,lurn lo il,,,41
+82,31,explicit,ocr-draft,tum to3i,,,41
+82,193,explicit,ocr-draft,turnto193,,,41
+83,60,explicit,ocr-draft,turnto6o,,,41
+84,346,explicit,ocr-draft,turn to 346,,,41
+84,376,explicit,ocr-draft,turn to376,,,41
+85,332,explicit,ocr-draft,tum to332,,,42
+85,352,explicit,ocr-draft,turn to 35z,,,42
+85,373,explicit,ocr-draft,turnto373,,,42
+85,422,explicit,ocr-draft,turn lo 422,,,42
+86,15,explicit,ocr-draft,turnto15,,,43
+86,202,explicit,ocr-draft,turn to202,,,43
+87,136,explicit,ocr-draft,turn to 136,,,43
+87,411,explicit,ocr-draft,turn to4i1,,,43
+89,18,explicit,ocr-draft,Turnlo18,,,44
+90,74,explicit,ocr-draft,turn to 74,,,44
+91,73,explicit,ocr-draft,Tum tuo73,,,45
+92,433,explicit,ocr-draft,tumto433,,,45
+93,67,explicit,image-checked,Checked against PDF image,,,45
+94,160,explicit,ocr-draft,turn to 16o,,,45
+94,264,explicit,ocr-draft,turnto264,,,45
+94,313,explicit,ocr-draft,turn to 313,,,45
+95,9,explicit,ocr-draft,tum to g,,,46
+95,18,explicit,ocr-draft,Turn to18,,,46
+96,27,explicit,ocr-draft,turn to27,,,46
+96,164,explicit,ocr-draft,turn to 164,,,46
+97,77,computed,rule-derived; destination OCR checked,current reference − 20,,,46
+97,231,explicit,ocr-draft,turn tu 231,,,46
+97,307,explicit,ocr-draft,turn to3o7,,,46
+97,338,explicit,ocr-draft,turn to 338,,,46
+97,359,explicit,ocr-draft,turn to 3S9,,,46
+98,118,computed,formula-image-checked,street − avenue,,,46
+98,410,explicit,image-checked,Checked against PDF image,,,46
+99,63,explicit,image-checked,Checked against PDF image,,,47
+99,305,explicit,image-checked,Checked against PDF image,,,47
+100,157,explicit,ocr-draft,tum to157,,,48
+101,24,explicit,ocr-draft,Tum to 24,,,48
+102,23,explicit,ocr-draft,turn to z3,,,48
+103,43,explicit,ocr-draft,turn t043,,,48
+103,202,explicit,ocr-draft,turn to 2o2,,,48
+103,327,explicit,ocr-draft,turn to 327,,,48
+104,54,explicit,ocr-draft,turn to54,,,49
+104,211,explicit,ocr-draft,turn to zii,,,49
+104,318,explicit,image-checked,Checked against PDF image,,,49
+105,213,explicit,ocr-draft,turn to213,,,49
+105,401,explicit,ocr-draft,tuum to 4o1,,,49
+106,86,explicit,ocr-draft,Tum to 86,,,49
+107,97,explicit,ocr-draft,turn to 97,,,49
+107,342,explicit,ocr-draft,turn to 342,,,49
+109,2,explicit,ocr-draft,turn to 2,,,49
+110,199,explicit,ocr-draft,Turnto1gg,,,50
+111,30,explicit,ocr-draft,turnto3o,,,50
+111,429,explicit,ocr-draft,turn to 4z9,,,50
+112,259,explicit,ocr-draft,turntoz59,,,50
+112,323,explicit,ocr-draft,turn to323,,,50
+112,420,explicit,ocr-draft,turn to 4z0,,,50
+113,215,explicit,ocr-draft,turm to 215,,,50
+114,22,explicit,ocr-draft,tum to z2,,,51
+114,163,explicit,ocr-draft,turn to 163,,,51
+114,315,explicit,ocr-draft,turn to 315,,,51
+114,384,explicit,ocr-draft,tum to 384,,,51
+115,220,explicit,image-checked,Checked against PDF image,,,52
+116,75,explicit,ocr-draft,Iurn to75,,,52
+117,79,explicit,ocr-draft,Iurnto79,,,52
+118,309,explicit,ocr-draft,turn to30g,,,52
+118,437,explicit,ocr-draft,turn to 437,,,52
+119,319,explicit,ocr-draft,turm to 319,,,53
+120,350,explicit,ocr-draft,turn to 350,,,53
+121,57,explicit,ocr-draft,turn to 57,,,53
+121,177,explicit,ocr-draft,turn to 177,,,53
+121,194,explicit,ocr-draft,turn to 194,,,53
+121,236,explicit,ocr-draft,turm to 236,,,53
+122,21,explicit,ocr-draft,turn to zi,,,53
+122,425,explicit,ocr-draft,turn to425,,,53
+123,18,explicit,ocr-draft,Turn to 18,,,54
+124,67,explicit,ocr-draft,Turn nowto67,,,54
+125,1,explicit,ocr-draft,turn to l,,,54
+125,97,explicit,ocr-draft,tum to97,,,54
+125,412,explicit,ocr-draft,tum to 41z,,,54
+126,435,explicit,ocr-draft,Turn to435,,,55
+128,172,explicit,ocr-draft,tum to 17z,,,55
+128,210,explicit,ocr-draft,turm to zio,,,55
+128,243,explicit,ocr-draft,turn to243,,,55
+129,12,explicit,ocr-draft,tum to 12,,,56
+129,52,explicit,ocr-draft,tum to 52,,,56
+129,182,explicit,ocr-draft,turn to182,,,56
+129,436,explicit,ocr-draft,turn to 436,,,56
+130,298,explicit,ocr-draft,Turn to298,,,57
+131,40,explicit,ocr-draft,tum to40,,,57
+132,52,explicit,ocr-draft,Tum to Sz,,,57
+132,120,explicit,ocr-draft,tum to120,,,57
+133,380,explicit,ocr-draft,tum to 38o,,,57
+134,55,explicit,ocr-draft,turntoS5,,,58
+134,219,explicit,ocr-draft,hurn to z19,,,58
+135,240,explicit,ocr-draft,Turn to 240,,,58
+135,270,computed,rule-derived; destination image checked,double the current reference,,,58
+137,398,explicit,ocr-draft,Tum to398,,,58
+138,71,explicit,image-checked,Checked against PDF image,,,59
+138,238,computed,formula-image-checked,current reference + street number,,,59
+139,73,explicit,ocr-draft,turn to 73,,,59
+140,125,explicit,ocr-draft,Turn to 125,,,60
+141,51,computed,formula-image-checked,Sum the seven telephone digits,,,60
+142,226,explicit,ocr-draft,turnto226,,,60
+143,90,explicit,ocr-draft,tum togo,,,60
+143,212,explicit,ocr-draft,turm to212,,,60
+143,439,explicit,ocr-draft,turn to 439,,,60
+144,295,explicit,ocr-draft,turn to295,,,61
+144,339,explicit,ocr-draft,tumto339,,,61
+145,368,explicit,ocr-draft,Turm tu368,,,62
+146,294,explicit,ocr-draft,Ium to294,,,62
+147,14,explicit,ocr-draft,turn to 14,,,62
+147,68,explicit,ocr-draft,turn to 68,,,62
+147,188,explicit,ocr-draft,tumto 188,,,62
+148,38,explicit,ocr-draft,turn t038,,,62
+148,158,explicit,ocr-draft,tum to 158,,,62
+149,228,explicit,ocr-draft,turn to zz8,,,63
+149,341,explicit,ocr-draft,tum to 341,,,63
+150,227,explicit,ocr-draft,Turn to 227,,,63
+151,414,explicit,ocr-draft,turm to414,,,63
+151,428,explicit,ocr-draft,Tumto 4z8,,,63
+153,162,explicit,ocr-draft,Turn now to162,,,64
+154,311,explicit,image-checked,Checked against PDF image,,,64
+155,243,explicit,ocr-draft,Turn to243,,,64
+156,380,explicit,ocr-draft,Turn to38o,,,64
+157,311,explicit,ocr-draft,Turnto3i1,,,65
+158,135,explicit,ocr-draft,turnto135,,,66
+158,416,explicit,ocr-draft,turn to 416,,,66
+159,440,explicit,ocr-draft,Tum to44o,,,66
+160,424,explicit,ocr-draft,turn to 424,,,66
+161,148,explicit,ocr-draft,turn toL48,,,66
+161,408,explicit,ocr-draft,turn to 4o8,,,66
+162,15,explicit,ocr-draft,turn to 15,,,67
+162,225,explicit,ocr-draft,turn to225,,,67
+163,131,explicit,ocr-draft,tum to131,,,67
+163,353,explicit,ocr-draft,turn to 353,,,67
+164,368,explicit,ocr-draft,Turn to368,,,67
+165,36,explicit,ocr-draft,turn to 36,,,67
+165,54,explicit,ocr-draft,tum to 54,,,67
+165,181,explicit,ocr-draft,tumto181,,,67
+166,296,explicit,ocr-draft,tum to zg6,,,67
+167,398,explicit,ocr-draft,Turnnowto398,,,68
+168,124,explicit,ocr-draft,turn to124,,,68
+169,250,explicit,ocr-draft,Iumto250,,,68
+169,288,explicit,ocr-draft,Turn to288,,,68
+169,322,explicit,ocr-draft,Turn to32z,,,68
+170,314,explicit,ocr-draft,turn to 314,,,68
+170,431,explicit,ocr-draft,turnto431,,,68
+171,139,explicit,ocr-draft,turn to 139,,,69
+171,371,explicit,ocr-draft,turn to 371,,,69
+172,336,explicit,ocr-draft,Turn to 336,,,69
+174,143,explicit,ocr-draft,turn to 143,,,70
+174,248,explicit,ocr-draft,turn to248,,,70
+174,271,explicit,ocr-draft,turnto271,,,70
+175,125,explicit,ocr-draft,Turn to iz5,,,71
+176,49,explicit,ocr-draft,turn to49,,,71
+176,260,explicit,ocr-draft,turn t0260,,,71
+177,258,explicit,ocr-draft,turn to258,,,71
+178,133,explicit,ocr-draft,Iumto133,,,72
+179,44,explicit,ocr-draft,turnto44,,,72
+179,266,explicit,ocr-draft,tuun to 266,,,72
+180,123,explicit,ocr-draft,tum to Iz3,,,72
+180,255,explicit,ocr-draft,turn to255,,,72
+181,284,explicit,ocr-draft,turn to284,,,72
+181,410,explicit,ocr-draft,turnlo4io,,,72
+182,241,explicit,image-checked,Checked against PDF image,,,73
+183,60,explicit,ocr-draft,turnto 6o,,,73
+183,275,explicit,ocr-draft,turn to 275,,,73
+185,106,explicit,ocr-draft,tumto1o6,,,74
+185,166,explicit,ocr-draft,turn to 166,,,74
+186,75,explicit,ocr-draft,Turn to75,,,75
+187,224,explicit,ocr-draft,tumto224,,,75
+187,415,explicit,ocr-draft,turn to415,,,75
+188,298,explicit,ocr-draft,Turn to298,,,75
+189,327,explicit,ocr-draft,Turnto327,,,76
+190,134,explicit,ocr-draft,tum to 134,,,76
+190,395,explicit,ocr-draft,turn to395,,,76
+191,9,explicit,image-checked,Checked against PDF image,,,76
+191,149,explicit,image-checked,Checked against PDF image,,,76
+191,418,explicit,image-checked,Checked against PDF image,,,76
+192,262,explicit,ocr-draft,turn to262,,,76
+192,319,explicit,ocr-draft,turn to319,,,76
+193,120,explicit,ocr-draft,Turn to 1zo,,,76
+193,350,explicit,ocr-draft,turn to350,,,76
+194,258,explicit,ocr-draft,turn to 258,,,76
+195,73,explicit,ocr-draft,turn to73,,,77
+195,233,explicit,ocr-draft,turn lo 233,,,77
+195,348,explicit,ocr-draft,turn to348,,,77
+196,432,explicit,ocr-draft,tum to 432,,,77
+197,18,explicit,image-checked,Checked against PDF image,,,77
+198,333,explicit,ocr-draft,turn to 333,,,78
+199,368,explicit,ocr-draft,Turn to368,,,78
+200,301,explicit,ocr-draft,Tumto3o1,,,78
+201,272,explicit,ocr-draft,turn to 272,,,79
+201,326,explicit,image-checked,Checked against PDF image,,,79
+201,404,explicit,ocr-draft,turn to 404,,,79
+202,41,explicit,ocr-draft,turn lo 4i,,,80
+202,151,explicit,ocr-draft,turn to 151,,,80
+202,428,explicit,ocr-draft,tuurnto428,,,80
+203,153,explicit,ocr-draft,turm to153,,,80
+203,162,explicit,ocr-draft,tum to i62,,,80
+204,33,explicit,ocr-draft,turn tu 33,,,80
+204,125,explicit,ocr-draft,turn to 125,,,80
+205,398,explicit,ocr-draft,Iumto3g8,,,81
+206,130,explicit,ocr-draft,turnto130,,,81
+206,381,explicit,ocr-draft,tum to381,,,81
+207,92,explicit,ocr-draft,hurn tog2,,,81
+207,297,explicit,ocr-draft,turn to 297,,,81
+208,274,explicit,ocr-draft,turm to 274,,,81
+208,427,explicit,ocr-draft,tum to 427,,,81
+209,286,explicit,ocr-draft,Turn to286,,,81
+210,243,explicit,ocr-draft,turn to 243,,,81
+210,406,explicit,ocr-draft,tum to 406,,,81
+211,73,explicit,ocr-draft,turn to73,,,82
+211,195,explicit,ocr-draft,turn to 195,,,82
+211,233,explicit,ocr-draft,turm to 233,,,82
+212,103,explicit,ocr-draft,turn to 1o3,,,82
+212,187,explicit,ocr-draft,turn toi87,,,82
+213,31,explicit,ocr-draft,turn to31,,,82
+213,247,explicit,ocr-draft,tum to247,,,82
+214,147,explicit,ocr-draft,turn to147,,,82
+214,351,explicit,ocr-draft,turn to351,,,82
+215,175,computed,rule-derived; destination OCR checked,current reference − 40,,,83
+215,343,explicit,ocr-draft,turn to343,,,83
+215,377,explicit,ocr-draft,turnto377,,,83
+216,176,explicit,ocr-draft,turn lo176,,,84
+216,308,explicit,ocr-draft,turn to 3o8,,,84
+217,124,explicit,image-checked,Checked against PDF image,,,84
+218,43,explicit,ocr-draft,tum to43,,,84
+218,337,explicit,ocr-draft,tum to337,,,84
+219,230,explicit,ocr-draft,turn to z3o,,,85
+219,279,explicit,ocr-draft,tum to279,,,85
+220,292,explicit,ocr-draft,Tum to2g2,,,85
+221,368,explicit,ocr-draft,Turnto368,,,85
+223,408,explicit,ocr-draft,turn to4o8,,,86
+224,103,explicit,ocr-draft,Turn to 1o3,,,86
+225,201,explicit,image-checked,turn to 201,,,86
+226,122,explicit,ocr-draft,tumto122,,,86
+226,134,explicit,ocr-draft,turn to134,,,86
+227,107,explicit,ocr-draft,Turm to 107,,,86
+228,112,explicit,image-checked,Checked against PDF image,,,87
+228,386,explicit,image-checked,Checked against PDF image,,,87
+229,398,explicit,image-checked,Checked against PDF image,,,88
+231,347,explicit,ocr-draft,turn to347,,,88
+231,362,explicit,ocr-draft,turn to362,,,88
+232,316,explicit,ocr-draft,Turn to316,,,88
+233,73,explicit,ocr-draft,Turn to73,,,89
+234,103,explicit,ocr-draft,Turntolo3,,,89
+235,25,explicit,ocr-draft,Turn to25,,,89
+236,258,explicit,ocr-draft,turm to z58,,,89
+237,132,explicit,ocr-draft,turn to 132,,,89
+237,375,explicit,ocr-draft,turn to375,,,89
+238,71,explicit,image-checked,Checked against PDF image,,,90
+239,76,explicit,ocr-draft,Turn to 76,,,90
+240,276,explicit,ocr-draft,Turn to276,,,90
+241,362,explicit,ocr-draft,Iurn to 362,,,90
+242,192,explicit,ocr-draft,turm to1g2,,,91
+242,319,explicit,ocr-draft,turning to319,,,91
+242,363,explicit,ocr-draft,turn to363,,,91
+242,378,explicit,ocr-draft,turn to 378,,,91
+242,421,explicit,ocr-draft,turn to 421,,,91
+243,336,explicit,ocr-draft,turn to336,,,92
+244,398,explicit,ocr-draft,turn tu398,,,92
+245,94,explicit,ocr-draft,tum to g4,,,92
+245,134,explicit,ocr-draft,turnto134,,,92
+245,190,explicit,ocr-draft,turn to 1g0,,,92
+246,331,explicit,image-checked,Checked against PDF image,,,93
+246,428,explicit,image-checked,Checked against PDF image,,,93
+247,120,explicit,ocr-draft,Tum to 120,,,93
+248,143,explicit,image-checked,Checked against PDF image,,,93
+248,198,computed,formula-image-checked,current reference − 50,,,93
+249,292,explicit,ocr-draft,Turn to 292,,,93
+250,432,explicit,ocr-draft,turn to 432,,,94
+251,181,explicit,ocr-draft,Iurn to181,,,94
+252,6,explicit,ocr-draft,Tum to6,,,94
+252,59,explicit,ocr-draft,Turnto59,,,94
+252,145,explicit,ocr-draft,Turnto145,,,94
+252,390,explicit,ocr-draft,Iurnto390,,,94
+253,161,explicit,ocr-draft,turnlo161,,,95
+253,345,explicit,ocr-draft,turn to345,,,95
+254,25,explicit,ocr-draft,Turn to25,,,95
+255,294,explicit,ocr-draft,Tum to 294,,,95
+256,24,explicit,ocr-draft,tuirn to 24,,,96
+256,101,explicit,ocr-draft,tum to1oi,,,96
+257,303,explicit,ocr-draft,Turn to 303,,,97
+258,311,explicit,ocr-draft,Tum to3i1,,,97
+259,5,explicit,ocr-draft,turn to 5,,,97
+259,60,explicit,ocr-draft,tumto6o,,,97
+259,83,explicit,ocr-draft,tum to83,,,97
+260,10,explicit,ocr-draft,Turn to 1o,,,97
+261,53,explicit,ocr-draft,turn to53,,,98
+262,119,explicit,ocr-draft,tum to iig,,,98
+263,99,explicit,ocr-draft,hurn tog9,,,98
+263,191,explicit,ocr-draft,turm toigi,,,98
+264,226,explicit,ocr-draft,Turn tozz6,,,98
+265,138,explicit,ocr-draft,Turn to138,,,98
+266,206,explicit,ocr-draft,turn to2o6,,,99
+266,334,explicit,ocr-draft,turn t0334,,,99
+267,398,explicit,ocr-draft,Tum to398,,,99
+268,107,explicit,ocr-draft,Turn to 107,,,99
+269,18,explicit,ocr-draft,Tumto18,,,99
+270,61,explicit,image-checked,Checked against PDF image,,,100
+270,109,explicit,image-checked,Checked against PDF image,,,100
+270,170,explicit,image-checked,Checked against PDF image,,,100
+271,143,explicit,ocr-draft,Tum to 143,,,101
+272,65,explicit,ocr-draft,turn to 65,,,101
+273,34,explicit,ocr-draft,Turnto34,,,101
+275,60,explicit,ocr-draft,Tum to 60,,,102
+276,98,explicit,ocr-draft,turn tog8,,,102
+276,242,explicit,ocr-draft,turn to242,,,102
+278,124,explicit,ocr-draft,turn to1z4,,,102
+278,168,explicit,ocr-draft,turn toi68,,,102
+278,413,explicit,ocr-draft,turn to413,,,102
+279,76,explicit,ocr-draft,turn to 76,,,103
+281,86,explicit,ocr-draft,tum to86,,,103
+282,335,explicit,ocr-draft,turn to335,,,103
+283,200,explicit,ocr-draft,turn to200,,,103
+283,261,explicit,ocr-draft,turnto261,,,103
+284,105,explicit,ocr-draft,TurntoIo5,,,104
+284,237,explicit,ocr-draft,Turnto237,,,104
+284,306,explicit,ocr-draft,Tum to306,,,104
+284,328,explicit,ocr-draft,Turnlo328,,,104
+285,10,explicit,ocr-draft,Ium to10,,,105
+286,316,explicit,ocr-draft,Turn to 316,,,105
+287,162,explicit,ocr-draft,Tumtu162,,,105
+288,117,explicit,ocr-draft,turn to ii7,,,105
+288,322,explicit,ocr-draft,turn to32z,,,105
+289,104,explicit,image-checked,Checked against PDF image,,,105
+289,434,explicit,image-checked,Checked against PDF image,,,105
+290,39,computed,formula-image-checked,story date + meeting hour,,,105
+290,368,explicit,image-checked,Checked against PDF image,,,105
+291,365,explicit,ocr-draft,turn to365,,,106
+291,408,explicit,ocr-draft,turn to4o8,,,106
+293,273,computed,rule-derived; trigger OCR checked,current rainy reference − 20,,,106
+293,369,explicit,image-checked,Checked against PDF image,,,106
+294,95,explicit,ocr-draft,turm to 95,,,107
+294,197,explicit,ocr-draft,turnlo197,,,107
+295,18,explicit,ocr-draft,Turn to18,,,107
+296,20,explicit,ocr-draft,turn to 20,,,107
+296,281,explicit,ocr-draft,turn to281,,,107
+296,423,explicit,ocr-draft,tum to423,,,107
+297,433,explicit,ocr-draft,tum to433,,,107
+298,136,explicit,ocr-draft,tum to 136,,,108
+298,159,explicit,ocr-draft,turn to 159,,,108
+299,294,explicit,ocr-draft,Turn to294,,,109
+300,327,explicit,image-checked,Checked against PDF image,,,109
+301,15,explicit,ocr-draft,turn to 15,,,109
+301,218,explicit,ocr-draft,tumtozi8,,,109
+302,368,explicit,ocr-draft,Tum to368,,,110
+303,29,explicit,ocr-draft,Turn tozg,,,110
+304,75,explicit,ocr-draft,Turn to 75,,,110
+305,165,explicit,ocr-draft,turn toi65,,,110
+305,228,explicit,ocr-draft,hurn to 228,,,110
+305,341,explicit,ocr-draft,turn to341,,,110
+306,237,explicit,ocr-draft,Turn to 237,,,111
+307,362,explicit,ocr-draft,Turn to362,,,111
+308,10,explicit,ocr-draft,Tum to 10,,,111
+309,128,explicit,ocr-draft,turn to 128,,,112
+309,155,explicit,ocr-draft,tum to155,,,112
+310,45,explicit,ocr-draft,tum to45,,,112
+310,321,explicit,ocr-draft,tumto3z1,,,112
+310,360,computed,rule-derived; clue images checked,current lion-cage reference + 50,,,112
+310,383,explicit,ocr-draft,turn to 3B3,,,112
+311,70,explicit,ocr-draft,Turn to70,,,112
+311,290,explicit,ocr-draft,Turnto2go,,,112
+311,349,explicit,ocr-draft,Turn to349,,,112
+313,142,explicit,ocr-draft,turn to142,,,113
+313,173,explicit,ocr-draft,turn to 173,,,113
+313,325,explicit,ocr-draft,tum to 3z5,,,113
+314,276,explicit,ocr-draft,Tum to276,,,114
+315,131,explicit,ocr-draft,tum to 131,,,114
+316,64,explicit,ocr-draft,turn to 64,,,114
+316,438,explicit,ocr-draft,tum to 438,,,114
+317,96,explicit,ocr-draft,tum tog6,,,114
+317,252,explicit,ocr-draft,turn to 252,,,114
+318,73,explicit,ocr-draft,turm to73,,,115
+318,195,explicit,ocr-draft,turn to1g5,,,115
+318,233,explicit,ocr-draft,turn to233,,,115
+319,134,explicit,ocr-draft,turnto134,,,115
+319,245,explicit,ocr-draft,turn toz45,,,115
+320,25,explicit,ocr-draft,turm to 25,,,115
+320,150,explicit,ocr-draft,turn to 15o,,,115
+321,383,explicit,ocr-draft,tum to 383,,,115
+322,117,explicit,ocr-draft,turn to 117,,,115
+322,288,explicit,ocr-draft,tum to 288,,,115
+323,60,explicit,image-checked,Checked against PDF image,,,116
+324,75,explicit,ocr-draft,Turn to75,,,116
+325,78,explicit,ocr-draft,Turn to 78,,,116
+326,65,explicit,ocr-draft,turn to 65,,,116
+327,4,explicit,ocr-draft,Turn to4,,,117
+327,365,explicit,ocr-draft,Tum to 365,,,117
+327,408,explicit,ocr-draft,Turn to408,,,117
+328,237,explicit,image-checked,Checked against PDF image,,,118
+329,15,explicit,ocr-draft,turn lo 15,,,118
+329,202,explicit,ocr-draft,turn to z02,,,118
+330,249,explicit,ocr-draft,Tum to249,,,118
+331,391,computed,rule-derived; destination OCR checked,current reference + 60,,,119
+331,428,explicit,ocr-draft,Turm to428,,,119
+332,373,explicit,ocr-draft,Turn to 373,,,119
+333,103,explicit,image-checked,Checked against PDF image,,,119
+334,44,explicit,ocr-draft,turn to 44,,,119
+334,368,explicit,ocr-draft,turn to368,,,119
+336,372,explicit,ocr-draft,Turn now 1o372,,,120
+337,79,explicit,ocr-draft,turn to 79,,,120
+338,362,explicit,ocr-draft,turning to362,,,120
+339,59,explicit,ocr-draft,turn toSg,,,120
+339,269,explicit,ocr-draft,turn to26g,,,120
+339,426,explicit,ocr-draft,turn to426,,,120
+340,69,explicit,ocr-draft,turn to6g,,,120
+340,262,explicit,ocr-draft,turn to 262,,,120
+341,23,explicit,image-checked,Checked against PDF image,,,121
+341,102,explicit,image-checked,Checked against PDF image,,,121
+341,167,explicit,image-checked,Checked against PDF image,,,121
+342,58,explicit,ocr-draft,turn to58,,,122
+342,379,explicit,ocr-draft,turn to379,,,122
+343,2,explicit,ocr-draft,turn to z,,,122
+343,33,explicit,ocr-draft,turn to 33,,,122
+343,50,explicit,ocr-draft,turn to So,,,122
+343,419,explicit,ocr-draft,turn to 41g,,,122
+344,286,explicit,ocr-draft,Turn to286,,,122
+345,148,explicit,ocr-draft,turn to148,,,123
+345,408,explicit,image-checked,Checked against PDF image,,,123
+346,35,explicit,ocr-draft,Tum to 35,,,123
+347,362,explicit,image-checked,Checked against PDF image,,,123
+348,73,explicit,ocr-draft,Turn to 73,,,123
+349,46,explicit,ocr-draft,Turn to 46,,,123
+349,115,explicit,ocr-draft,Turnto115,,,123
+349,394,explicit,ocr-draft,Turn to394,,,123
+350,293,explicit,ocr-draft,turn to 2g3,,,124
+350,397,explicit,ocr-draft,turn to397,,,124
+351,302,explicit,ocr-draft,Tum to 3oz,,,124
+352,239,explicit,ocr-draft,Tum toz39,,,124
+352,373,explicit,ocr-draft,turnto373,,,124
+353,40,explicit,ocr-draft,hurn to 40,,,124
+354,336,explicit,ocr-draft,turn to336,,,124
+355,133,explicit,ocr-draft,hurn to I33,,,125
+355,156,explicit,ocr-draft,turn to156,,,125
+355,178,explicit,ocr-draft,tum to 178,,,125
+355,289,explicit,ocr-draft,turm to 28g,,,125
+356,75,explicit,ocr-draft,Turnto75,,,126
+357,388,explicit,image-checked,Checked against PDF image,,,126
+358,125,explicit,ocr-draft,tum to 125,,,126
+359,374,explicit,ocr-draft,turn to 374,,,126
+360,207,explicit,ocr-draft,turn to207,,,127
+361,107,explicit,ocr-draft,Tum to1o7,,,127
+362,114,explicit,ocr-draft,turn to I14,,,127
+362,342,explicit,ocr-draft,turn to 342,,,127
+363,48,explicit,ocr-draft,turn to48,,,128
+364,40,explicit,ocr-draft,Turn to40,,,128
+365,253,explicit,ocr-draft,turn to253,,,128
+365,345,explicit,ocr-draft,turm to 345,,,128
+366,137,explicit,ocr-draft,turn to 137,,,128
+366,205,explicit,ocr-draft,tum to zo5,,,128
+366,267,explicit,ocr-draft,turn to 267,,,128
+367,265,explicit,ocr-draft,turn to 265,,,128
+368,292,explicit,ocr-draft,Iurn to 292,,,128
+369,3,explicit,image-checked,Checked against PDF image,,,129
+369,278,explicit,image-checked,Checked against PDF image,,,129
+370,221,explicit,ocr-draft,turn to zz1,,,130
+371,173,explicit,ocr-draft,tum tu173,,,130
+372,72,explicit,ocr-draft,tum to 72,,,130
+372,410,explicit,ocr-draft,turn to4io,,,130
+373,239,explicit,ocr-draft,tum to 239,,,130
+374,311,explicit,ocr-draft,Tumto3i1,,,130
+375,120,explicit,ocr-draft,Tum to i20,,,131
+377,254,explicit,ocr-draft,turm to254,,,131
+377,343,explicit,ocr-draft,tuurn to343,,,131
+378,119,explicit,image-checked,Checked against PDF image,,,131
+379,32,explicit,ocr-draft,turn lo 32,,,132
+379,154,explicit,ocr-draft,turnto154,,,132
+380,301,explicit,ocr-draft,furn to3o1,,,132
+380,409,explicit,ocr-draft,turnto4og,,,132
+381,368,explicit,ocr-draft,Turn to368,,,132
+382,25,explicit,ocr-draft,turn to 25,,,133
+382,81,explicit,ocr-draft,tum to 8i,,,133
+382,235,explicit,ocr-draft,turn to 235,,,133
+382,320,explicit,ocr-draft,tum to 3zo,,,133
+383,148,explicit,ocr-draft,Turnnowto148,,,134
+385,276,explicit,ocr-draft,Turn to276,,,134
+386,112,explicit,image-checked,Checked against PDF image,,,134
+386,341,explicit,image-checked,Checked against PDF image,,,134
+387,324,explicit,ocr-draft,turn to 3z4,,,135
+387,356,explicit,ocr-draft,tum to356,,,135
+388,103,explicit,ocr-draft,Iurn to 1o3,,,135
+389,347,explicit,ocr-draft,tuming to 347,,,135
+389,362,explicit,ocr-draft,tuming to 362,,,135
+391,277,explicit,ocr-draft,turn to 277,,,135
+391,396,explicit,ocr-draft,turn to3g6,,,135
+393,435,explicit,ocr-draft,Iurnto435,,,136
+394,220,explicit,image-checked,Checked against PDF image,,,136
+394,430,computed,formula-image-checked,current reference + story date + meeting hour,,,136
+395,226,explicit,ocr-draft,turning to226,,,136
+396,16,explicit,ocr-draft,tum to 16,,,137
+397,256,explicit,ocr-draft,Turm to256,,,138
+398,144,explicit,ocr-draft,turn to 144,,,138
+398,256,explicit,ocr-draft,tum to 256,,,138
+399,223,explicit,ocr-draft,tum to2z3,,,138
+399,291,explicit,ocr-draft,tum to zg1,,,138
+400,311,explicit,ocr-draft,turn to 311,,,139
+401,247,explicit,ocr-draft,tum to 247,,,139
+402,286,explicit,ocr-draft,Iurn to286,,,139
+403,29,explicit,ocr-draft,Turn to 29,,,139
+404,65,explicit,ocr-draft,tuurn to 65,,,139
+405,17,explicit,image-checked,Checked against PDF image,,,140
+405,171,computed,formula-image-checked,building number + street number,,,140
+405,251,explicit,image-checked,Checked against PDF image,,,140
+406,372,explicit,ocr-draft,Turn to 372,,,140
+407,56,explicit,ocr-draft,tum to56,,,140
+407,196,explicit,ocr-draft,tum to 1g6,,,140
+408,26,explicit,ocr-draft,turn lo 26,,,140
+408,158,explicit,ocr-draft,turn to i58,,,140
+409,185,explicit,ocr-draft,turn to18s,,,140
+409,301,explicit,ocr-draft,turn to3o1,,,140
+410,54,explicit,ocr-draft,turn tu S4,,,141
+410,141,explicit,ocr-draft,tum to141,,,141
+410,176,explicit,ocr-draft,lurn lo 176,,,141
+410,216,explicit,ocr-draft,tum to 216,,,141
+411,19,explicit,ocr-draft,turn to 1g,,,142
+412,268,explicit,ocr-draft,tuum to 26B,,,142
+412,361,explicit,ocr-draft,tum to361,,,142
+413,217,explicit,image-checked,Checked against PDF image,,,142
+415,103,explicit,ocr-draft,Turnto 103,,,143
+416,240,explicit,ocr-draft,tuurnto240,,,143
+416,385,explicit,ocr-draft,turn to 385,,,143
+417,368,explicit,ocr-draft,Turnto368,,,143
+418,165,explicit,ocr-draft,turn to 165,,,143
+418,341,explicit,ocr-draft,tum to341,,,143
+419,33,explicit,ocr-draft,turn to33,,,144
+419,358,explicit,ocr-draft,turn to358,,,144
+420,83,explicit,ocr-draft,turnto 83,,,144
+420,259,explicit,ocr-draft,tum toz59,,,144
+420,323,explicit,ocr-draft,tuirn tu3z3,,,144
+421,262,explicit,ocr-draft,turn to262,,,145
+421,319,explicit,ocr-draft,tum to319,,,145
+421,340,explicit,ocr-draft,turn to34o,,,145
+422,373,explicit,ocr-draft,tum to373,,,145
+423,86,explicit,ocr-draft,turn to86,,,145
+423,329,explicit,ocr-draft,turn to32g,,,145
+424,226,explicit,ocr-draft,Turn tu z26,,,145
+425,62,explicit,ocr-draft,tum tu62,,,146
+425,387,explicit,ocr-draft,tum to 387,,,146
+426,89,explicit,ocr-draft,tum to 8g,,,147
+426,269,explicit,ocr-draft,tum tozbg,,,147
+427,311,explicit,image-checked,Checked against PDF image,,,147
+428,189,explicit,ocr-draft,turn toi8g,,,148
+428,300,explicit,image-checked,Checked against PDF image,,,148
+429,42,explicit,ocr-draft,turn to 42,,,148
+429,355,explicit,ocr-draft,tum to355,,,148
+430,87,explicit,ocr-draft,Turn to87,,,148
+430,249,explicit,ocr-draft,Iurnto249,,,148
+430,330,explicit,ocr-draft,Turn tu330,,,148
+431,276,explicit,ocr-draft,Turn to 276,,,148
+432,79,explicit,ocr-draft,tum to 79,,,149
+433,148,explicit,ocr-draft,tuirn to148,,,149
+434,181,explicit,ocr-draft,Turnto181,,,149
+435,15,explicit,ocr-draft,turn to 15,,,150
+435,202,explicit,ocr-draft,tum to 202,,,150
+436,241,explicit,ocr-draft,tum to241,,,150
+437,354,explicit,ocr-draft,turn to354,,,151
+438,201,explicit,ocr-draft,turn to zo1,,,151
+438,369,explicit,ocr-draft,turnto36g,,,151
+439,37,explicit,ocr-draft,Turn to37,,,151

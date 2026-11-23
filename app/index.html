@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a101a">
+  <title>Appointment with F.E.A.R.</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header class="hud">
+    <button class="brand" data-action="title" aria-label="Return to title"><span>★</span><b>APPOINTMENT <i>WITH</i> F.E.A.R.</b></button>
+    <div class="identity">SILVER CRUSADER · TECHNOLOGICAL SKILL</div>
+    <div class="vitals" id="vitals"></div>
+    <button class="case-button" id="case-button">CASEBOOK <span id="clue-count">0</span></button>
+  </header>
+  <main id="game" tabindex="-1"></main>
+  <div class="transition" id="transition" aria-hidden="true"><span>WHOOOSH!</span></div>
+  <aside class="casebook" id="casebook" aria-hidden="true" aria-label="Casebook">
+    <div class="case-head"><div><small>SILVER CRUSADER</small><h2>Casebook</h2></div><button id="close-case" aria-label="Close casebook">×</button></div>
+    <div id="case-content"></div>
+  </aside>
+  <div class="case-shade" id="case-shade"></div>
+  <div class="clue-flash" id="clue-flash" role="status"></div>
+  <script src="assets/js/game.js"></script>
+</body>
+</html>
