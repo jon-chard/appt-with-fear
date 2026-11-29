@@ -1107,7 +1107,7 @@
     },
     {
       "id": "energy-whirls-court",
-      "screen": "energy-whirls-court",
+      "screen": "exhibition-android-rampage",
       "state": {"power": "energy"},
       "sourcePassages": [425],
       "choices": [
@@ -1227,7 +1227,7 @@
     },
     {
       "id": "energy-creature-of-carnage",
-      "screen": "energy-football",
+      "screen": "football-creature",
       "state": {"power": "energy"},
       "sourcePassages": [114],
       "choices": [

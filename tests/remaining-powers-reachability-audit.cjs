@@ -104,7 +104,7 @@ function auditPower(power) {
 
   const queue = seeds.map(state => ({ state, depth: 0, path: ['decision'] }));
   const seen = new Set(), screens = new Map(), errors = [], firstPaths = {};
-  const MAX_STATES = 200000;
+  const MAX_STATES = 300000;
   while (queue.length && seen.size < MAX_STATES) {
     const { state, depth, path } = queue.shift();
     const stateKey = key(state);

@@ -2,8 +2,11 @@
 set -eu
 
 node --check app/assets/js/game.js
+node scripts/visual-coverage-audit.cjs --gate
 node tests/wisneyland-parity-test.cjs
 node tests/narrative-expansion-test.cjs
+node tests/narrative-major-gap-test.cjs
+node tests/layout-clue-art-test.cjs
 node tests/tech-book-contract-test.cjs
 node tests/tech-source-edge-test.cjs
 node tests/tech-source-edge-test.cjs strength
@@ -18,5 +21,6 @@ python3 tests/tech-parity-closure-test.py
 python3 tests/psi-parity-closure-test.py
 python3 tests/energy-parity-closure-test.py
 node tests/book-contract-coverage-test.cjs
+node tests/all-passages-reachable-test.cjs
 
 echo "PASS: complete four-power release gate."

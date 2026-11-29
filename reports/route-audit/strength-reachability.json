@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-22T23:14:29.215Z",
-  "exploredStates": 27207,
-  "reachedScreens": 227,
+  "generatedAt": "2026-11-29T17:29:42.697Z",
+  "exploredStates": 35655,
+  "reachedScreens": 250,
   "truncated": false,
   "uncontractedScreens": [],
   "crossPowerScreens": [],
@@ -45,7 +45,7 @@
         "attack"
       ],
       "answers": [],
-      "visits": 2365
+      "visits": 2568
     },
     {
       "screen": "decision",
@@ -70,7 +70,7 @@
         "strength-van"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "downtown-pizza",
@@ -80,7 +80,69 @@
         "downtown-disappearance"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
+    },
+    {
+      "screen": "exhibition-android-rampage",
+      "source": 425,
+      "contracted": true,
+      "actions": [
+        "strength-android",
+        "strength-utoshski-alley"
+      ],
+      "answers": [],
+      "visits": 224
+    },
+    {
+      "screen": "exhibition-tireless-butler",
+      "source": 425,
+      "contracted": true,
+      "actions": [
+        "exhibition-android-rampage"
+      ],
+      "answers": [],
+      "visits": 224
+    },
+    {
+      "screen": "football-collapse",
+      "source": 114,
+      "contracted": true,
+      "actions": [
+        "football-creature"
+      ],
+      "answers": [],
+      "visits": 448
+    },
+    {
+      "screen": "football-creature",
+      "source": 114,
+      "contracted": true,
+      "actions": [
+        "fight-strength-carnage"
+      ],
+      "answers": [],
+      "visits": 448
+    },
+    {
+      "screen": "library-devastator",
+      "source": 242,
+      "contracted": true,
+      "actions": [
+        "fight-strength-devastator",
+        "strength-after-devastator"
+      ],
+      "answers": [],
+      "visits": 168
+    },
+    {
+      "screen": "library-police-chief",
+      "source": 242,
+      "contracted": true,
+      "actions": [
+        "library-devastator"
+      ],
+      "answers": [],
+      "visits": 168
     },
     {
       "screen": "meeting-failure",
@@ -88,6 +150,79 @@
       "contracted": true,
       "actions": [
         "new"
+      ],
+      "answers": [],
+      "visits": 448
+    },
+    {
+      "screen": "murdock-briefing",
+      "source": 215,
+      "contracted": true,
+      "actions": [
+        "murdock-knox-threat"
+      ],
+      "answers": [],
+      "visits": 168
+    },
+    {
+      "screen": "murdock-knox-threat",
+      "source": 215,
+      "contracted": true,
+      "actions": [
+        "strength-murdock-reactor",
+        "strength-murdock-tests"
+      ],
+      "answers": [],
+      "visits": 168
+    },
+    {
+      "screen": "shared-submarine",
+      "source": 252,
+      "contracted": true,
+      "actions": [
+        "submarine-power"
+      ],
+      "answers": [],
+      "visits": 448
+    },
+    {
+      "screen": "shared-waterfront-choice",
+      "source": 39,
+      "contracted": true,
+      "actions": [
+        "shared-waterfront-dockyard",
+        "shared-waterfront-marina"
+      ],
+      "answers": [],
+      "visits": 448
+    },
+    {
+      "screen": "shared-waterfront-dockyard",
+      "source": 317,
+      "contracted": true,
+      "actions": [
+        "shared-submarine",
+        "shared-waterfront-wrong-vessel"
+      ],
+      "answers": [],
+      "visits": 448
+    },
+    {
+      "screen": "shared-waterfront-marina",
+      "source": 370,
+      "contracted": true,
+      "actions": [
+        "meeting-failure"
+      ],
+      "answers": [],
+      "visits": 448
+    },
+    {
+      "screen": "shared-waterfront-wrong-vessel",
+      "source": 417,
+      "contracted": true,
+      "actions": [
+        "meeting-failure"
       ],
       "answers": [],
       "visits": 448
@@ -101,7 +236,7 @@
         "strength-police-hq"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-after-football",
@@ -215,7 +350,7 @@
         "strength-army-helicopters"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
     },
     {
       "screen": "strength-army-helicopters",
@@ -226,7 +361,7 @@
         "strength-macro-death"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
     },
     {
       "screen": "strength-aunt",
@@ -260,7 +395,7 @@
         "strength-van-trap"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-bakery-outside",
@@ -271,7 +406,7 @@
         "strength-shopping"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-bank",
@@ -387,7 +522,7 @@
         "strength-big-dipper-save"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-big-dipper-save",
@@ -397,7 +532,7 @@
         "wisneyland-depart"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-boss-book",
@@ -481,7 +616,7 @@
         "strength-lion-cage"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-circus-animals",
@@ -492,7 +627,7 @@
         "strength-zoo"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-circus-caravan",
@@ -503,7 +638,7 @@
         "strength-zoo"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-circus-dwarf",
@@ -514,7 +649,7 @@
         "strength-circus-caravan"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-computer-shop",
@@ -545,7 +680,7 @@
         "strength-meetingday"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
     },
     {
       "screen": "strength-cowfield",
@@ -557,6 +692,58 @@
       ],
       "answers": [],
       "visits": 16
+    },
+    {
+      "screen": "strength-crayfish",
+      "source": 34,
+      "contracted": true,
+      "actions": [
+        "strength-crayfish-study",
+        "strength-crayfish-wait",
+        "strength-crayfish-wake"
+      ],
+      "answers": [],
+      "visits": 24
+    },
+    {
+      "screen": "strength-crayfish-discovery",
+      "source": 303,
+      "contracted": true,
+      "actions": [
+        "strength-smoke-cloud"
+      ],
+      "answers": [],
+      "visits": 24
+    },
+    {
+      "screen": "strength-crayfish-study",
+      "source": 403,
+      "contracted": true,
+      "actions": [
+        "strength-smoke-cloud"
+      ],
+      "answers": [],
+      "visits": 24
+    },
+    {
+      "screen": "strength-crayfish-wait",
+      "source": 257,
+      "contracted": true,
+      "actions": [
+        "strength-crayfish-discovery"
+      ],
+      "answers": [],
+      "visits": 24
+    },
+    {
+      "screen": "strength-crayfish-wake",
+      "source": 66,
+      "contracted": true,
+      "actions": [
+        "strength-crayfish-discovery"
+      ],
+      "answers": [],
+      "visits": 24
     },
     {
       "screen": "strength-crowd",
@@ -632,7 +819,7 @@
         "strength-after-devastator"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-dodgems",
@@ -642,7 +829,7 @@
         "test-strength-dodgems"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-dodgems-save",
@@ -652,7 +839,7 @@
         "wisneyland-depart"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-dogs-crowd",
@@ -662,7 +849,7 @@
         "strength-dogs-crowd-fight"
       ],
       "answers": [],
-      "visits": 2
+      "visits": 1
     },
     {
       "screen": "strength-dogs-crowd-fight",
@@ -672,7 +859,7 @@
         "fight-strength-dog"
       ],
       "answers": [],
-      "visits": 2
+      "visits": 1
     },
     {
       "screen": "strength-dogs-door",
@@ -695,16 +882,6 @@
       "visits": 1
     },
     {
-      "screen": "strength-dogs-return",
-      "source": 193,
-      "contracted": true,
-      "actions": [
-        "strength-dogs-enter-lab"
-      ],
-      "answers": [],
-      "visits": 1
-    },
-    {
       "screen": "strength-downtown",
       "source": 202,
       "contracted": true,
@@ -712,7 +889,7 @@
         "downtown-pizza"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-egypt-check",
@@ -723,7 +900,7 @@
         "strength-sarcophagus"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-egypt-or-grass",
@@ -734,7 +911,7 @@
         "strength-gerry"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-egypt-tour",
@@ -745,7 +922,7 @@
         "strength-sarcophagus"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-egyptian-museum",
@@ -756,7 +933,7 @@
         "strength-egypt-tour"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-figurehead",
@@ -766,7 +943,7 @@
         "strength-museum-depart"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-fire-fight",
@@ -804,7 +981,7 @@
       "source": 114,
       "contracted": true,
       "actions": [
-        "fight-strength-carnage"
+        "football-collapse"
       ],
       "answers": [],
       "visits": 448
@@ -818,7 +995,7 @@
         "strength-scarlet-search"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-games-confrontation",
@@ -848,7 +1025,7 @@
         "strength-murdock-day"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-home-evening",
@@ -871,7 +1048,7 @@
         "strength-zoo"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-home-spy",
@@ -881,7 +1058,7 @@
         "strength-murdock-day"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-hospital",
@@ -943,7 +1120,7 @@
         "strength-home-rest"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-key-return",
@@ -953,7 +1130,7 @@
         "wisneyland-depart"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-knox-car-lost",
@@ -963,7 +1140,7 @@
         "strength-post-knox"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-knox-win",
@@ -973,7 +1150,7 @@
         "strength-post-knox"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-lab-burned",
@@ -1033,11 +1210,10 @@
       "source": 242,
       "contracted": true,
       "actions": [
-        "fight-strength-devastator",
-        "strength-after-devastator"
+        "library-police-chief"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-lion-arrest",
@@ -1047,7 +1223,7 @@
         "strength-egypt-or-grass"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-lion-cage",
@@ -1059,7 +1235,7 @@
         "strength-ring-office"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-lion-evidence",
@@ -1069,7 +1245,7 @@
         "strength-egypt-or-grass"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-lunch",
@@ -1100,7 +1276,7 @@
         "new"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
     },
     {
       "screen": "strength-mall",
@@ -1123,7 +1299,7 @@
         "strength-zoo"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-mantrapper-death",
@@ -1133,7 +1309,7 @@
         "new"
       ],
       "answers": [],
-      "visits": 32
+      "visits": 56
     },
     {
       "screen": "strength-mantrapper-warehouse",
@@ -1144,7 +1320,7 @@
         "strength-mantrapper-death"
       ],
       "answers": [],
-      "visits": 32
+      "visits": 56
     },
     {
       "screen": "strength-mantrapper-win",
@@ -1154,7 +1330,7 @@
         "strength-shopping"
       ],
       "answers": [],
-      "visits": 32
+      "visits": 56
     },
     {
       "screen": "strength-map",
@@ -1212,7 +1388,7 @@
       "source": 290,
       "contracted": true,
       "actions": [
-        "meeting-failure"
+        "shared-waterfront-choice"
       ],
       "answers": [],
       "visits": 448
@@ -1238,7 +1414,7 @@
         "wisneyland-depart"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-morgue",
@@ -1275,11 +1451,10 @@
       "source": 215,
       "contracted": true,
       "actions": [
-        "strength-murdock-reactor",
-        "strength-murdock-tests"
+        "murdock-briefing"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-murdock-reactor",
@@ -1289,7 +1464,7 @@
         "fight-knox-strength"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-murdock-tests",
@@ -1300,7 +1475,7 @@
         "strength-murdock-reactor"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-museum",
@@ -1311,7 +1486,7 @@
         "strength-museum-mammals"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-museum-depart",
@@ -1322,7 +1497,7 @@
         "strength-library"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-museum-dinosaurs",
@@ -1333,7 +1508,7 @@
         "strength-zoo"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-museum-mammals",
@@ -1344,7 +1519,7 @@
         "strength-museum-dinosaurs"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-mustapha",
@@ -1604,7 +1779,7 @@
         "strength-poisoner-drugstore"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
     },
     {
       "screen": "strength-poisoner-dairy",
@@ -1615,7 +1790,7 @@
         "strength-stanley-pool"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
     },
     {
       "screen": "strength-poisoner-drugstore",
@@ -1626,7 +1801,7 @@
         "strength-stanley-pool"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
     },
     {
       "screen": "strength-police-hq",
@@ -1649,7 +1824,7 @@
         "strength-football"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
     },
     {
       "screen": "strength-post-knox",
@@ -1660,7 +1835,7 @@
         "strength-stanley-pool"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
     },
     {
       "screen": "strength-president-coffee",
@@ -1763,7 +1938,7 @@
         "fight-strength-fountain"
       ],
       "answers": [],
-      "visits": 8
+      "visits": 28
     },
     {
       "screen": "strength-radd-autographs",
@@ -1773,7 +1948,7 @@
         "strength-suspended"
       ],
       "answers": [],
-      "visits": 8
+      "visits": 28
     },
     {
       "screen": "strength-radd-informer",
@@ -1783,7 +1958,7 @@
         "strength-suspended"
       ],
       "answers": [],
-      "visits": 8
+      "visits": 28
     },
     {
       "screen": "strength-radd-win",
@@ -1794,13 +1969,14 @@
         "strength-radd-informer"
       ],
       "answers": [],
-      "visits": 8
+      "visits": 28
     },
     {
       "screen": "strength-rainy-return",
       "source": 67,
       "contracted": true,
       "actions": [
+        "strength-smoke-lead",
         "strength-work-road"
       ],
       "answers": [],
@@ -1814,7 +1990,7 @@
         "strength-home-rest"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-reincarnation-win",
@@ -1864,7 +2040,7 @@
         "strength-key-return"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-sarcophagus",
@@ -1874,7 +2050,7 @@
         "strength-museum-depart"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-scarlet-hideout",
@@ -1884,7 +2060,7 @@
         "fight-scarlet"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-scarlet-ordinary-win",
@@ -1894,7 +2070,7 @@
         "wisneyland-depart"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-scarlet-search",
@@ -1906,7 +2082,7 @@
         "strength-trampolines"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-scarlet-win",
@@ -1916,7 +2092,7 @@
         "wisneyland-depart"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-serpent",
@@ -1926,7 +2102,7 @@
         "fight-strength-serpent"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-serpent-win",
@@ -2020,7 +2196,38 @@
         "strength-record-shop"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
+    },
+    {
+      "screen": "strength-smoke-bus",
+      "source": 225,
+      "contracted": true,
+      "actions": [
+        "strength-radd",
+        "strength-suspended"
+      ],
+      "answers": [],
+      "visits": 24
+    },
+    {
+      "screen": "strength-smoke-captured",
+      "source": 11,
+      "contracted": true,
+      "actions": [
+        "strength-smoke-return"
+      ],
+      "answers": [],
+      "visits": 24
+    },
+    {
+      "screen": "strength-smoke-cloud",
+      "source": 29,
+      "contracted": true,
+      "actions": [
+        "strength-smoke-captured"
+      ],
+      "answers": [],
+      "visits": 24
     },
     {
       "screen": "strength-smoke-clue",
@@ -2033,6 +2240,27 @@
       "visits": 4
     },
     {
+      "screen": "strength-smoke-lead",
+      "source": 47,
+      "contracted": true,
+      "actions": [
+        "strength-crayfish"
+      ],
+      "answers": [],
+      "visits": 24
+    },
+    {
+      "screen": "strength-smoke-return",
+      "source": 162,
+      "contracted": true,
+      "actions": [
+        "strength-smoke-bus",
+        "strength-wisneyland"
+      ],
+      "answers": [],
+      "visits": 24
+    },
+    {
       "screen": "strength-stanley-pool",
       "source": 97,
       "contracted": true,
@@ -2040,7 +2268,17 @@
         "strength-pool-fail"
       ],
       "answers": [],
-      "visits": 256
+      "visits": 336
+    },
+    {
+      "screen": "strength-submarine-death",
+      "source": 390,
+      "contracted": true,
+      "actions": [
+        "new"
+      ],
+      "answers": [],
+      "visits": 448
     },
     {
       "screen": "strength-supermarket",
@@ -2082,7 +2320,7 @@
         "strength-wisneyland"
       ],
       "answers": [],
-      "visits": 48
+      "visits": 80
     },
     {
       "screen": "strength-suspended-home",
@@ -2105,7 +2343,7 @@
         "strength-theatre-outside"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-theatre-backstage",
@@ -2117,7 +2355,7 @@
         "strength-theatre-room-two"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-theatre-home",
@@ -2128,7 +2366,7 @@
         "strength-police-hq"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-theatre-outside",
@@ -2138,7 +2376,7 @@
         "strength-theatre-luck"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-theatre-room-one",
@@ -2149,7 +2387,7 @@
         "strength-theatre-room-two"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-theatre-room-three",
@@ -2159,7 +2397,7 @@
         "fight-strength-serpent"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-theatre-room-three-empty",
@@ -2169,7 +2407,7 @@
         "strength-after-quiet"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-theatre-room-two",
@@ -2180,7 +2418,7 @@
         "strength-theatre-room-three-empty"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-tiger",
@@ -2210,7 +2448,7 @@
         "fight-scarlet-ordinary"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-utoshski-alley",
@@ -2251,7 +2489,7 @@
         "strength-shopping"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-van-trap",
@@ -2261,7 +2499,7 @@
         "new"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-wayne-home",
@@ -2289,8 +2527,7 @@
       "source": 425,
       "contracted": true,
       "actions": [
-        "strength-android",
-        "strength-utoshski-alley"
+        "exhibition-tireless-butler"
       ],
       "answers": [],
       "visits": 224
@@ -2305,7 +2542,7 @@
         "strength-funhouse"
       ],
       "answers": [],
-      "visits": 64
+      "visits": 84
     },
     {
       "screen": "strength-work-road",
@@ -2368,7 +2605,7 @@
         "strength-zoo-director"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "strength-zoo-director",
@@ -2379,7 +2616,7 @@
         "strength-home-spy"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     },
     {
       "screen": "victory",
@@ -2401,7 +2638,7 @@
         "strength-theatre"
       ],
       "answers": [],
-      "visits": 128
+      "visits": 168
     }
   ]
 }

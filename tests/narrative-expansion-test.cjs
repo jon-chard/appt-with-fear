@@ -77,7 +77,7 @@ for (const [power, [entry, finalChoices]] of Object.entries(routes)) {
 
 const murdockRoutes = {
   tech: ['tech-murdock-day', ['tech-murdock-reactor', 'tech-murdock-tests']],
-  psi: ['psi-murdock-day', ['psi-knox-shortcut', 'psi-murdock-reactor', 'psi-murdock-tests']],
+  psi: ['psi-murdock-alert', ['psi-knox-shortcut', 'psi-murdock-reactor', 'psi-murdock-tests']],
   strength: ['strength-murdock-day', ['strength-murdock-reactor', 'strength-murdock-tests']],
   energy: ['energy-murdock-day', ['energy-knox-shortcut', 'energy-murdock-reactor', 'energy-murdock-labs']]
 };
@@ -118,4 +118,165 @@ for (const [power, screen] of Object.entries({ tech: 'shared-funhouse', psi: 'sh
   assert.match(els['#game'].innerHTML, /key was in the missing wallet/);
 }
 
-console.log('PASS: passages 435, 202, 215, 242 and 174 restore narrative context while preserving every power-specific choice.');
+const footballRoutes = {
+  tech: ['tech-football', ['tech-creature-choice']],
+  psi: ['psi-football-entry', ['psi-football']],
+  strength: ['strength-football', ['fight-strength-carnage']],
+  energy: ['energy-football', ['energy-karpov-blast']]
+};
+for (const [power, [entry, finalChoices]] of Object.entries(footballRoutes)) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(entry);
+  assert.deepStrictEqual(actions(), ['football-collapse'], `${power}: football match beat`);
+  assert.match(els['#game'].innerHTML, /Streak.*Gordon/);
+  click('football-collapse');
+  assert.match(els['#game'].innerHTML, /stand is collapsing/);
+  click('football-creature');
+  assert.deepStrictEqual(actions(), finalChoices, `${power}: passage 114 power choice`);
+  assert.match(els['#game'].innerHTML, /Many must die/);
+}
+
+for (const [power, screen] of Object.entries({ tech: 'tech-mantrapper-win', psi: 'mantrapper-win', strength: 'strength-mantrapper-win' })) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(screen);
+  assert.match(els['#game'].innerHTML, /bath whose open plug-hole swallows/);
+  assert.match(els['#game'].innerHTML, /handkerchief that expands/);
+  assert.match(els['#game'].innerHTML, /migratory birds/);
+  assert(debug.getState().clues.includes('knox'), `${power}: passage 16 records the Knox clue`);
+}
+
+const exhibitionRoutes = {
+  tech: ['tech-exhibition-choice', ['tech-exhibition-chase', 'tech-exhibition-android']],
+  psi: ['psi-exhibition', ['psi-exhibition-chase', 'psi-exhibition-android']],
+  strength: ['strength-whirls-court', ['strength-utoshski-alley', 'strength-android']],
+  energy: ['energy-whirls-court', ['energy-utoshski-escape', 'energy-android']]
+};
+for (const [power, [entry, finalChoices]] of Object.entries(exhibitionRoutes)) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(entry);
+  assert.deepStrictEqual(actions(), ['exhibition-tireless-butler'], `${power}: exhibition tour beat`);
+  assert.match(els['#game'].innerHTML, /Cocktail Composer/);
+  assert.match(els['#game'].innerHTML, /Perfect Opponent/);
+  click('exhibition-tireless-butler');
+  assert.match(els['#game'].innerHTML, /a wig/);
+  click('exhibition-android-rampage');
+  assert.deepStrictEqual(actions(), finalChoices, `${power}: passage 425 duty choice`);
+  assert.match(els['#game'].innerHTML, /Vladimir Utoshski/);
+}
+
+for (const [power, screen] of Object.entries({ tech: 'tech-reincarnation', psi: 'psi-cemetery', strength: 'strength-cemetery', energy: 'energy-cemetery' })) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(screen);
+  assert.match(els['#game'].innerHTML, /freshly dug grave/);
+  assert.match(els['#game'].innerHTML, /creature that cannot be killed/);
+  assert.match(els['#game'].innerHTML, /resume its path of destruction/);
+}
+
+const animalAttackRoutes = {
+  tech: ['tech-home-rest', ['tech-museum', 'tech-zoo', 'tech-circus']],
+  psi: ['psi-home-rest', ['psi-natural-museum', 'psi-zoo', 'psi-circus']],
+  strength: ['strength-home-rest', ['strength-museum', 'strength-zoo', 'strength-circus']],
+  energy: ['energy-home-rest', ['energy-natural-museum', 'energy-zoo', 'energy-circus']]
+};
+for (const [power, [screen, choices]] of Object.entries(animalAttackRoutes)) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(screen);
+  assert.deepStrictEqual(actions(), choices, `${power}: passage 327 investigation choices`);
+  assert.match(els['#game'].innerHTML, /Jonah Whyte/);
+  assert.match(els['#game'].innerHTML, /Audubon Park/);
+  assert.match(els['#game'].innerHTML, /chest crushed/);
+}
+
+for (const [power, [screen, choices]] of Object.entries({
+  tech: ['tech-knox-win', ['tech-jammer']],
+  strength: ['strength-knox-win', ['strength-post-knox']],
+  energy: ['energy-knox-aftermath', ['energy-post-murdock']]
+})) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(screen);
+  assert.deepStrictEqual(actions(), choices, `${power}: passage 140 onward choice`);
+  assert.match(els['#game'].innerHTML, /superheated steam/);
+  assert.match(els['#game'].innerHTML, /four people are killed/);
+  assert.match(els['#game'].innerHTML, /Circuit Jammer/);
+}
+
+for (const [power, [screen, choices]] of Object.entries({
+  tech: ['tech-macro-brain', ['tech-macro-office', 'tech-council']],
+  psi: ['psi-army-base', ['psi-council-false-alarm', 'psi-macrobrain-defeat']],
+  energy: ['energy-army-raid', ['energy-council-false-alarm', 'energy-macro-brain']]
+})) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(screen);
+  assert.deepStrictEqual(actions(), choices, `${power}: passage 58 crisis choices`);
+  assert.match(els['#game'].innerHTML, /twenty heavily armed helicopters/);
+  assert.match(els['#game'].innerHTML, /disciplined private army/);
+  assert.match(els['#game'].innerHTML, /Council Buildings/);
+}
+
+for (const [power, [screen, choices]] of Object.entries({
+  tech: ['tech-murdock-reactor', ['tech-confuser']],
+  psi: ['psi-murdock-reactor', ['fight-knox']],
+  strength: ['strength-murdock-reactor', ['fight-knox-strength']],
+  energy: ['energy-murdock-reactor', ['energy-knox-reflected']]
+})) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(screen);
+  assert.deepStrictEqual(actions(), choices, `${power}: passage 343 power response`);
+  assert.match(els['#game'].innerHTML, /half an hour/);
+  assert.match(els['#game'].innerHTML, /beginning to overload/);
+  assert.match(els['#game'].innerHTML, /every face turns towards you/);
+}
+
+for (const [power, [screen, choices]] of Object.entries({
+  tech: ['tech-army-base', ['tech-macro-brain']],
+  strength: ['strength-army-base', ['strength-army-helicopters']],
+  energy: ['energy-army-base', ['energy-army-raid']]
+})) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(screen);
+  assert.deepStrictEqual(actions(), choices, `${power}: passage 342 onward choice`);
+  assert.match(els['#game'].innerHTML, /top-level F\.E\.A\.R\. meeting/);
+  assert.match(els['#game'].innerHTML, /Vladimir Utoshski/);
+  assert.match(els['#game'].innerHTML, /unidentified helicopters/);
+}
+
+for (const [power, [screen, choices]] of Object.entries({
+  tech: ['tech-president-decoy-caught', ['meetingday']],
+  psi: ['psi-president-decoy-caught', ['psi-meetingday']],
+  strength: ['strength-president-decoy-caught', ['strength-meetingday']],
+  energy: ['energy-president-decoy-caught', ['energy-meetingday']]
+})) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(screen);
+  assert.deepStrictEqual(actions(), choices, `${power}: passage 374 home choice`);
+  assert.match(els['#game'].innerHTML, /high-powered rifle/);
+  assert.match(els['#game'].innerHTML, /downtown for questioning/);
+  assert.match(els['#game'].innerHTML, /true assassin escaped/);
+}
+
+for (const [power, [screen, choices]] of Object.entries({
+  psi: ['psi-knox-shortcut', ['psi-knox-shortcut-win']],
+  energy: ['energy-knox-shortcut', ['energy-knox-shortcut-finish']]
+})) {
+  debug.setState({ power, clues: ['knox'], gear: [] });
+  debug.jump(screen);
+  assert.deepStrictEqual(actions(), choices, `${power}: passage 175 reward route`);
+  assert.match(els['#game'].innerHTML, /observation tower/);
+  assert.match(els['#game'].innerHTML, /saved all of Titan City/);
+}
+
+for (const [power, [screen, choices]] of Object.entries({
+  tech: ['tech-peter-labs', ['tech-dogs-wand']],
+  psi: ['psi-peter-labs', ['psi-subdue-dogs']],
+  strength: ['strength-peter-labs', ['strength-dogs-door']],
+  energy: ['energy-peter-labs', ['energy-dogs-rule']]
+})) {
+  debug.setState({ power, clues: [], gear: [] });
+  debug.jump(screen);
+  assert.deepStrictEqual(actions(), choices, `${power}: passage 284 power response`);
+  assert.match(els['#game'].innerHTML, /nuclear-physics department/);
+  assert.match(els['#game'].innerHTML, /contaminated saliva/);
+  assert.match(els['#game'].innerHTML, /Every dog you capture/);
+}
+
+console.log('PASS: passages 435, 202, 215, 242, 174, 114, 16, 425, 85, 327, 140, 58, 343, 342, 374, 175 and 284 restore narrative context while preserving every power-specific choice.');
