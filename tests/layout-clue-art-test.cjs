@@ -4,9 +4,11 @@ const assert = require('assert');
 
 class ClassList { add() {} remove() {} toggle() {} contains() { return false; } }
 class El {
-  constructor(dataset = {}) { this.dataset = dataset; this.classList = new ClassList(); this.style = {}; this.html = ''; }
+  constructor(dataset = {}) { this.dataset = dataset; this.classList = new ClassList(); this.style = {}; this.html = ''; this._text = ''; this.textHistory = []; }
   set innerHTML(value) { this.html = value; }
   get innerHTML() { return this.html; }
+  set textContent(value) { this._text = value; this.textHistory.push(value); }
+  get textContent() { return this._text; }
   querySelector() { return new El(); }
   querySelectorAll() { return []; }
   setAttribute() {}
@@ -36,6 +38,7 @@ const state = () => debug.getState();
 debug.setState({ power: 'strength', clues: [], gear: [], stats: { luck: 10, maxLuck: 12 } });
 debug.jump('strength-peter-labs');
 assert.match(els['#game'].innerHTML, /class="stage scene-layout"/, 'story scenes should reserve a separate reading column');
+assert.match(els['#game'].innerHTML, /peter-laboratories-dogs\.png/, 'Peter Laboratories should have dedicated Radiation Dog art');
 
 debug.jump('strength-shop-aftermath');
 click('strength-shop-lecture');
@@ -61,9 +64,42 @@ for (const [power, screen, action] of [
   assert.equal(state().combat.art, 'serpent-theatre.png', `${power}: Serpent combat art`);
 }
 
+for (const screen of ['psi-tiger-police', 'tiger-tech-win', 'strength-tiger-win']) {
+  debug.jump(screen);
+  assert.match(els['#game'].innerHTML, /tiger-cat-evidence\.png/, `${screen}: police evidence art`);
+}
+
+debug.setState({ screen: 'title', power: 'strength', clues: [], gear: [], combat: null });
+debug.jump('strength-scarlet-hideout');
+click('fight-scarlet');
+assert.equal(state().combat.art, 'scarlet-prankster-fight.png', 'Scarlet Prankster combat should use dedicated art');
+
+debug.jump('shared-scarlet-fight');
+assert.match(els['#game'].innerHTML, /scarlet-prankster-fight\.png/, 'shared Scarlet encounter should use dedicated art');
+
+assert(fs.existsSync('app/assets/images/tiger-cat-evidence.png'));
+assert(fs.existsSync('app/assets/images/scarlet-prankster-fight.png'));
+assert(fs.existsSync('app/assets/images/peter-laboratories-dogs.png'));
+
+const notices = els['#clue-flash'].textHistory;
+debug.setState({ screen: 'title', power: 'energy', seen: [], stats: { hero: 5, luck: 10, maxLuck: 12, stamina: 20, maxStamina: 30 } });
+click('energy-office-rescue');
+assert(notices.some(text => /Hero \+1/.test(text)), 'Hero awards should be announced');
+click('energy-lion-release');
+assert(notices.some(text => /Hero -2/.test(text)), 'Hero penalties should be announced');
+click('strength-cassette-finish');
+assert(notices.some(text => /Luck \+1/.test(text)), 'Luck awards should be announced');
+debug.setState({ screen: 'title', power: 'strength', seen: [], stats: { hero: 0, luck: 10, maxLuck: 12, stamina: 20, maxStamina: 30 } });
+debug.jump('strength-home-rest');
+assert(notices.some(text => /Stamina restored · \+6/.test(text)), 'overnight Stamina recovery should be announced');
+debug.setState({ screen: 'title', power: 'strength', debugLuck: true, stats: { hero: 0, luck: 10, maxLuck: 12, stamina: 20, maxStamina: 30 } });
+debug.jump('strength-park-arrive');
+click('strength-park-search');
+assert(notices.some(text => /Luck test · Lucky · -1 Luck/.test(text)), 'Luck tests should announce their cost');
+
 const css = fs.readFileSync('app/assets/css/main.css', 'utf8');
 assert.match(css, /\.scene-layout\{display:grid/);
 assert.match(css, /\.scene-layout>\.stage-art\{position:relative/);
 assert.match(css, /@media\(max-width:1050px\)\{\.scene-layout\{display:block/);
 
-console.log('PASS: story text is separated from artwork, the shopkeeper clue is restored, and Bronski/Serpent use dedicated combat art.');
+console.log('PASS: layout, clue rewards, stat notices, and dedicated Tiger Cat, Scarlet Prankster, Peter Labs, Bronski and Serpent art.');

@@ -190,7 +190,10 @@ const sceneContracts = [
   ['egyptian-museum.png', (id, s) => /egypt|sarcophagus|figurehead|abdul aziz|museum security screens|museum gallery/i.test(`${s.chapter} ${s.title}`) && !/mummy|mustapha|museum vault/i.test(`${s.chapter} ${s.title}`)],
   ['stadium-carnage.png', (id, s) => /stadium|football|creature of carnage|ilya karpov/i.test(`${s.chapter} ${s.title}`) && !/president.*football|football.*president/i.test(`${s.chapter} ${s.title}`)],
   ['tireless-butler.png', (id, s) => /exhibition|tireless butler|whirl.s court|android/i.test(`${s.chapter} ${s.title}`)],
-  ['mantrapper-warehouse.png', (id, s) => /mantrapper|warehouse/i.test(`${s.chapter} ${s.title}`)],
+  ['mantrapper-warehouse.png', (id, s) => /warehouse|industrial district|mantrapper.?s workshop/i.test(`${s.chapter} ${s.title}`)],
+  ['tiger-cat-evidence.png', id => ['psi-tiger-police', 'tiger-tech-win', 'strength-tiger-win'].includes(id)],
+  ['scarlet-prankster-fight.png', id => id === 'shared-scarlet-fight'],
+  ['peter-laboratories-dogs.png', (id, s) => /Peter Laboratories/i.test(s.chapter || '')],
   ['schuter-mall-macabre.png', (id, s) => /schuter mall|macabre/i.test(`${s.chapter} ${s.title}`)],
   ['smoke-crayfish.png', (id, s) => /crayfish|the smoke|brown cloud|brown wisp/i.test(`${s.chapter} ${s.title}`)],
   ['macro-brain-army.png', (id, s) => /macro brain|army base|colonel saunders/i.test(`${s.chapter} ${s.title}`)]
