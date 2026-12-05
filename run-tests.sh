@@ -7,10 +7,12 @@ node tests/wisneyland-parity-test.cjs
 node tests/narrative-expansion-test.cjs
 node tests/narrative-major-gap-test.cjs
 node tests/layout-clue-art-test.cjs
+node tests/scarlet-prankster-parity-test.cjs
 node tests/tech-book-contract-test.cjs
 node tests/tech-source-edge-test.cjs
 node tests/tech-source-edge-test.cjs strength
 node tests/tech-special-mechanics-test.cjs
+node tests/tech-carnage-combat-test.cjs
 node tests/psi-full-plan-test.cjs
 node tests/strength-full-plan-test.cjs
 node tests/energy-full-plan-test.cjs

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T00:10:26.892Z",
-  "exploredStates": 35655,
-  "reachedScreens": 250,
+  "generatedAt": "2026-12-05T11:36:16.068Z",
+  "exploredStates": 35659,
+  "reachedScreens": 251,
   "truncated": false,
   "uncontractedScreens": [],
   "crossPowerScreens": [],
@@ -45,7 +45,7 @@
         "attack"
       ],
       "answers": [],
-      "visits": 2568
+      "visits": 2569
     },
     {
       "screen": "decision",
@@ -849,7 +849,7 @@
         "strength-dogs-crowd-fight"
       ],
       "answers": [],
-      "visits": 1
+      "visits": 2
     },
     {
       "screen": "strength-dogs-crowd-fight",
@@ -859,7 +859,7 @@
         "fight-strength-dog"
       ],
       "answers": [],
-      "visits": 1
+      "visits": 2
     },
     {
       "screen": "strength-dogs-door",
@@ -877,6 +877,16 @@
       "contracted": true,
       "actions": [
         "fight-strength-dog"
+      ],
+      "answers": [],
+      "visits": 1
+    },
+    {
+      "screen": "strength-dogs-return",
+      "source": 193,
+      "contracted": true,
+      "actions": [
+        "strength-dogs-enter-lab"
       ],
       "answers": [],
       "visits": 1

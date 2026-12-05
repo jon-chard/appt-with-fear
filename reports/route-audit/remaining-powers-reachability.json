@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T00:11:38.572Z",
+  "generatedAt": "2026-12-05T11:37:30.846Z",
   "results": {
     "tech": {
       "power": "tech",
-      "exploredStates": 149223,
+      "exploredStates": 150199,
       "reachedScreens": 292,
       "truncated": false,
       "uncontractedScreens": [],
@@ -195,7 +195,7 @@
             "attack"
           ],
           "answers": [],
-          "visits": 3391
+          "visits": 5679
         },
         {
           "screen": "cowfield-dairy",
@@ -702,7 +702,7 @@
           "source": 90,
           "contracted": true,
           "actions": [
-            "shared-scarlet-win"
+            "fight-scarlet-shared"
           ],
           "answers": [],
           "visits": 160
@@ -1242,7 +1242,7 @@
           "source": 163,
           "contracted": true,
           "actions": [
-            "tech-creature-win"
+            "fight-tech-carnage"
           ],
           "answers": [],
           "visits": 2128
@@ -1424,7 +1424,7 @@
             "fight-tech-dog"
           ],
           "answers": [],
-          "visits": 9
+          "visits": 8
         },
         {
           "screen": "tech-dogs-door",
@@ -1444,7 +1444,7 @@
             "fight-tech-dog"
           ],
           "answers": [],
-          "visits": 7
+          "visits": 8
         },
         {
           "screen": "tech-dogs-return",
@@ -1697,7 +1697,7 @@
             "tech-icequeen-laser"
           ],
           "answers": [],
-          "visits": 1312
+          "visits": 656
         },
         {
           "screen": "tech-icequeen-laser",
@@ -1707,7 +1707,7 @@
             "tech-icequeen-luck"
           ],
           "answers": [],
-          "visits": 1312
+          "visits": 656
         },
         {
           "screen": "tech-icequeen-win",
@@ -3090,7 +3090,7 @@
     },
     "psi": {
       "power": "psi",
-      "exploredStates": 160329,
+      "exploredStates": 160687,
       "reachedScreens": 263,
       "truncated": false,
       "uncontractedScreens": [],
@@ -3286,7 +3286,7 @@
             "break-knox"
           ],
           "answers": [],
-          "visits": 6875
+          "visits": 7233
         },
         {
           "screen": "cowfield-dairy",
@@ -5744,7 +5744,7 @@
           "source": 90,
           "contracted": true,
           "actions": [
-            "shared-scarlet-win"
+            "fight-scarlet-shared"
           ],
           "answers": [],
           "visits": 358
@@ -5879,8 +5879,8 @@
     },
     "energy": {
       "power": "energy",
-      "exploredStates": 173905,
-      "reachedScreens": 304,
+      "exploredStates": 172450,
+      "reachedScreens": 307,
       "truncated": false,
       "uncontractedScreens": [],
       "uncontractedPaths": {},
@@ -6074,7 +6074,7 @@
             "attack"
           ],
           "answers": [],
-          "visits": 9245
+          "visits": 8962
         },
         {
           "screen": "cowfield-dairy",
@@ -6740,6 +6740,26 @@
           "visits": 2
         },
         {
+          "screen": "energy-dogs-crowd",
+          "source": 132,
+          "contracted": true,
+          "actions": [
+            "energy-dogs-crowd-fight"
+          ],
+          "answers": [],
+          "visits": 2
+        },
+        {
+          "screen": "energy-dogs-crowd-fight",
+          "source": 82,
+          "contracted": true,
+          "actions": [
+            "fight-energy-dog"
+          ],
+          "answers": [],
+          "visits": 6
+        },
+        {
           "screen": "energy-dogs-door",
           "source": 237,
           "contracted": true,
@@ -6758,7 +6778,17 @@
             "fight-energy-dog"
           ],
           "answers": [],
-          "visits": 8
+          "visits": 2
+        },
+        {
+          "screen": "energy-dogs-return",
+          "source": 193,
+          "contracted": true,
+          "actions": [
+            "energy-dogs-enter-lab"
+          ],
+          "answers": [],
+          "visits": 2
         },
         {
           "screen": "energy-dogs-rule",
@@ -6978,7 +7008,7 @@
             "energy-icequeen-bolt"
           ],
           "answers": [],
-          "visits": 784
+          "visits": 392
         },
         {
           "screen": "energy-icequeen-bolt-fails",
@@ -6988,7 +7018,7 @@
             "energy-icequeen-fight"
           ],
           "answers": [],
-          "visits": 784
+          "visits": 392
         },
         {
           "screen": "energy-icequeen-fight",
@@ -6998,7 +7028,7 @@
             "fight-energy-icequeen"
           ],
           "answers": [],
-          "visits": 784
+          "visits": 392
         },
         {
           "screen": "energy-icequeen-win",
@@ -8992,7 +9022,7 @@
           "source": 90,
           "contracted": true,
           "actions": [
-            "shared-scarlet-win"
+            "fight-scarlet-shared"
           ],
           "answers": [],
           "visits": 109

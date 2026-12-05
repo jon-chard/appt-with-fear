@@ -69,6 +69,8 @@ const contracts = [
   ,['tech-dogs-crowd-fight', ['fight-tech-dog']]
   ,['tech-dogs-return', ['tech-dogs-enter-lab']]
   ,['tech-dogs-lab', ['fight-tech-dog']]
+  ,['tech-creature-choice', ['tech-creature-fight', 'tech-creature-help']]
+  ,['tech-creature-fight', ['fight-tech-carnage']]
   ,['tech-poisoner-reservoir', ['tech-poisoner-device']]
   ,['tech-poisoner-device', ['tech-poisoner-clerk']]
   ,['tech-president-roof', ['fight-tech-assassin']]
