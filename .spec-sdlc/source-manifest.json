@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "project": "appointment-with-fear-game",
+  "sources": [
+    {
+      "id": "SPEC-BOOK-PDF",
+      "path_or_uri": "/Users/jonatha/Downloads/vdoc.pub_appointment-with-fear.pdf",
+      "version": "sha256:4571250df110c2a4461dc87d3bcb3b89606567b49b8771a9c1c1c438e8c0fab1",
+      "authority": "authoritative",
+      "precedence": 1,
+      "readability": "verified",
+      "kind": "document",
+      "scope": "Combat rules and every numbered passage tagged combat in the extracted 1-440 passage inventory.",
+      "sections": [
+        {"ref": "rules-combat", "title": "Rules governing combat, luck, powers and passage transitions", "in_scope": true, "slice": "combat-contract", "extraction": "reviewed"},
+        {"ref": "passages-1-440", "title": "Numbered game passages 1-440", "in_scope": true, "slice": "combat-contract", "extraction": "reviewed"},
+        {"ref": "background-and-character-creation", "title": "Background, character creation and non-combat presentation", "in_scope": false, "decision": "DEC-0001"}
+      ]
+    },
+    {
+      "id": "SPEC-PASSAGE-EXTRACT",
+      "path_or_uri": "spec/passages.json",
+      "version": "sha256:4fb5c32567ac7e04f21488d8179be45ee7745623a6f50798e328eec90568a4ea",
+      "authority": "supplemental",
+      "precedence": 2,
+      "readability": "verified",
+      "kind": "document",
+      "scope": "Machine-readable OCR and feature inventory for passages 1-440; source locations resolve back to PDF page and side.",
+      "sections": [
+        {"ref": "combat-feature-inventory", "title": "All passages whose extracted features include combat", "in_scope": true, "slice": "combat-contract", "extraction": "reviewed"}
+      ]
+    },
+    {
+      "id": "SPEC-ROUTE-CONTRACT",
+      "path_or_uri": "spec/game-book-contract.json",
+      "version": "working-tree-2026-12-05",
+      "authority": "supplemental",
+      "precedence": 3,
+      "readability": "verified",
+      "kind": "document",
+      "scope": "Existing route and state contract used only to cross-check mappings; it cannot override the book.",
+      "sections": [
+        {"ref": "existing-route-contract", "title": "Existing route contract", "in_scope": true, "slice": "combat-contract", "extraction": "reviewed"}
+      ]
+    }
+  ]
+}

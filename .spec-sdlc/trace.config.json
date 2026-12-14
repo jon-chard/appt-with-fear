@@ -1,0 +1,7 @@
+{
+  "implementation_dirs": ["app", "scripts"],
+  "test_dirs": ["src", "test", "tests"],
+  "extensions": [".js", ".cjs", ".mjs"],
+  "test_file_pattern": "\\.(test|spec)\\.[cm]?[jt]sx?$|-[Tt]est\\.cjs$",
+  "test_results": [".spec-sdlc/test-results.json"]
+}

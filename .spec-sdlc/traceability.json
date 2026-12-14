@@ -1,0 +1,240 @@
+{
+  "schema_version": 2,
+  "generated_by": ".spec-sdlc/bin/trace.mts",
+  "contract_version": "0.3.0",
+  "entries": [
+    {
+      "requirement_id": "REQ-COMBAT-001",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1332,
+          "symbol": "ENCOUNTERS"
+        }
+      ],
+      "verification": [
+        {
+          "file": "tests/combat-contract-gate-test.cjs",
+          "line": 53,
+          "title": "REQ-COMBAT-001 #neg prevents ordinary actions bypassing the encounter registry",
+          "kinds": [
+            "neg"
+          ],
+          "status": "not-run"
+        }
+      ],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "1 test(s) not passing: not-run"
+      ]
+    },
+    {
+      "requirement_id": "REQ-COMBAT-002",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1381,
+          "symbol": "VICTORY_EFFECTS"
+        }
+      ],
+      "verification": [
+        {
+          "file": "tests/combat-contract-gate-test.cjs",
+          "line": 59,
+          "title": "REQ-COMBAT-002 #pos resolves every ordinary outcome through separate effect and destination declarations",
+          "kinds": [
+            "pos"
+          ],
+          "status": "not-run"
+        }
+      ],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "1 test(s) not passing: not-run",
+        "no #neg (forbidden-behaviour) test"
+      ]
+    },
+    {
+      "requirement_id": "REQ-COMBAT-003",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1332,
+          "symbol": "ENCOUNTERS"
+        }
+      ],
+      "verification": [
+        {
+          "file": "tests/combat-contract-gate-test.cjs",
+          "line": 67,
+          "title": "REQ-COMBAT-003 #neg allows power resolutions only where the passage contract names that power",
+          "kinds": [
+            "neg"
+          ],
+          "status": "not-run"
+        }
+      ],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "1 test(s) not passing: not-run"
+      ]
+    },
+    {
+      "requirement_id": "REQ-COMBAT-004",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1332,
+          "symbol": "ENCOUNTERS"
+        }
+      ],
+      "verification": [
+        {
+          "file": "tests/combat-contract-gate-test.cjs",
+          "line": 46,
+          "title": "REQ-COMBAT-004 #boundary accounts for every raw combat tag exactly once",
+          "kinds": [
+            "boundary"
+          ],
+          "status": "not-run"
+        },
+        {
+          "file": "tests/combat-contract-gate-test.cjs",
+          "line": 89,
+          "title": "REQ-COMBAT-004 #pos requires every reviewed combat passage to create combat or declare a power resolution",
+          "kinds": [
+            "pos"
+          ],
+          "status": "not-run"
+        }
+      ],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "2 test(s) not passing: not-run",
+        "no #neg (forbidden-behaviour) test"
+      ]
+    },
+    {
+      "requirement_id": "REQ-SPECIAL-001",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1276,
+          "symbol": "recoverTemporaryCombatEffects"
+        },
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1518
+        }
+      ],
+      "verification": [],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "no tests reference this requirement",
+        "no #neg (forbidden-behaviour) test"
+      ]
+    },
+    {
+      "requirement_id": "REQ-SPECIAL-002",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1189,
+          "symbol": "migrateSavedState"
+        },
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1518
+        }
+      ],
+      "verification": [],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "no tests reference this requirement",
+        "no #neg (forbidden-behaviour) test"
+      ]
+    },
+    {
+      "requirement_id": "REQ-SPECIAL-003",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1518
+        }
+      ],
+      "verification": [],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "no tests reference this requirement",
+        "no #neg (forbidden-behaviour) test"
+      ]
+    },
+    {
+      "requirement_id": "REQ-SPECIAL-004",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1518
+        }
+      ],
+      "verification": [],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "no tests reference this requirement",
+        "no #neg (forbidden-behaviour) test"
+      ]
+    },
+    {
+      "requirement_id": "REQ-VISUAL-001",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1160,
+          "symbol": "VISUAL_SCENE_RULES"
+        }
+      ],
+      "verification": [],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "no tests reference this requirement",
+        "no #neg (forbidden-behaviour) test"
+      ]
+    },
+    {
+      "requirement_id": "REQ-SEQUENCE-001",
+      "implementation": [
+        {
+          "file": "app/assets/js/game.js",
+          "line": 1704,
+          "symbol": "if"
+        }
+      ],
+      "verification": [],
+      "deviations": [],
+      "attestations": [],
+      "evidence_level": "implemented",
+      "gaps": [
+        "no tests reference this requirement",
+        "no #neg (forbidden-behaviour) test"
+      ]
+    }
+  ]
+}

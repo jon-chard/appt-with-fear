@@ -1,0 +1,37 @@
+{
+  "workflow_version": 1,
+  "handoff_id": "HANDOFF-0010",
+  "from_stage": "verification",
+  "to_stage": "acceptance-release",
+  "status": "needs-human",
+  "contract_version": "0.3.0",
+  "source_versions": {
+    "SPEC-BOOK-PDF": "sha256:4571250df110c2a4461dc87d3bcb3b89606567b49b8771a9c1c1c438e8c0fab1",
+    "SPEC-PASSAGE-EXTRACT": "sha256:4fb5c32567ac7e04f21488d8179be45ee7745623a6f50798e328eec90568a4ea"
+  },
+  "scope": {
+    "requirement_ids": ["REQ-COMBAT-001", "REQ-COMBAT-002", "REQ-COMBAT-003", "REQ-COMBAT-004", "REQ-SPECIAL-001", "REQ-SPECIAL-002", "REQ-SPECIAL-003", "REQ-SPECIAL-004", "REQ-VISUAL-001", "REQ-SEQUENCE-001"]
+  },
+  "inputs": [".spec-sdlc/requirements.json", ".spec-sdlc/traceability.json", ".spec-sdlc/reports/special-combat-rules-audit.md"],
+  "outputs": [".spec-sdlc/reports/verification-special-combat.md", ".spec-sdlc/reports/verification-temporal-parity.md"],
+  "accepted_items": [
+    "Focused special-combat test passes",
+    "Complete four-power release gate passes",
+    "All exhaustive route explorations finish with zero errors",
+    "All 440 passages retain an implementation or reviewed disposition",
+    "Passages 114, 182, 241, 268 and 362 now preserve narrative and visual event order",
+    "Pre-reveal art contracts and both Ice Queen Luck outcomes pass"
+  ],
+  "rejected_items": [],
+  "unresolved_items": [
+    "Formal accepted evidence requires a named human",
+    "Independent-review evidence requires a fresh context",
+    "Mechanical automated evidence requires supported Jest/Vitest JSON results"
+  ],
+  "findings": [],
+  "next_action": "Jonathan may accept the 0.3.0 combat and temporal-parity slice; a fresh reviewer is required only if independent spec-SDLC evidence is desired.",
+  "loop_counts": {
+    "implementation_to_verification": 1,
+    "temporal_parity_implementation_to_verification": 1
+  }
+}
