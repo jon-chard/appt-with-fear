@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T11:36:16.068Z",
-  "exploredStates": 35659,
-  "reachedScreens": 251,
+  "generatedAt": "2026-12-06T02:29:02.499Z",
+  "exploredStates": 35658,
+  "reachedScreens": 252,
   "truncated": false,
   "uncontractedScreens": [],
   "crossPowerScreens": [],
@@ -46,6 +46,16 @@
       ],
       "answers": [],
       "visits": 2569
+    },
+    {
+      "screen": "cyborg-overpowered",
+      "source": 136,
+      "contracted": true,
+      "actions": [
+        "new"
+      ],
+      "answers": [],
+      "visits": 16
     },
     {
       "screen": "decision",
@@ -849,7 +859,7 @@
         "strength-dogs-crowd-fight"
       ],
       "answers": [],
-      "visits": 2
+      "visits": 1
     },
     {
       "screen": "strength-dogs-crowd-fight",
@@ -859,7 +869,7 @@
         "fight-strength-dog"
       ],
       "answers": [],
-      "visits": 2
+      "visits": 1
     },
     {
       "screen": "strength-dogs-door",
@@ -879,7 +889,7 @@
         "fight-strength-dog"
       ],
       "answers": [],
-      "visits": 1
+      "visits": 2
     },
     {
       "screen": "strength-dogs-return",
@@ -2636,7 +2646,7 @@
         "new"
       ],
       "answers": [],
-      "visits": 32
+      "visits": 16
     },
     {
       "screen": "wisneyland-depart",

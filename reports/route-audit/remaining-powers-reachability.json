@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T11:37:30.846Z",
+  "generatedAt": "2026-12-06T02:30:15.090Z",
   "results": {
     "tech": {
       "power": "tech",
-      "exploredStates": 150199,
-      "reachedScreens": 292,
+      "exploredStates": 149417,
+      "reachedScreens": 294,
       "truncated": false,
       "uncontractedScreens": [],
       "uncontractedPaths": {},
@@ -91,6 +91,16 @@
           "contracted": true,
           "actions": [
             "mission-crossroads"
+          ],
+          "answers": [],
+          "visits": 4
+        },
+        {
+          "screen": "alchemist-followers",
+          "source": 354,
+          "contracted": true,
+          "actions": [
+            "fight-alchemist-second-tech"
           ],
           "answers": [],
           "visits": 4
@@ -195,7 +205,7 @@
             "attack"
           ],
           "answers": [],
-          "visits": 5679
+          "visits": 6367
         },
         {
           "screen": "cowfield-dairy",
@@ -217,6 +227,16 @@
           ],
           "answers": [],
           "visits": 22
+        },
+        {
+          "screen": "cyborg-overpowered",
+          "source": 136,
+          "contracted": true,
+          "actions": [
+            "new"
+          ],
+          "answers": [],
+          "visits": 312
         },
         {
           "screen": "decision",
@@ -1414,7 +1434,7 @@
             "tech-dogs-crowd-fight"
           ],
           "answers": [],
-          "visits": 3
+          "visits": 2
         },
         {
           "screen": "tech-dogs-crowd-fight",
@@ -1424,7 +1444,7 @@
             "fight-tech-dog"
           ],
           "answers": [],
-          "visits": 8
+          "visits": 5
         },
         {
           "screen": "tech-dogs-door",
@@ -1444,7 +1464,7 @@
             "fight-tech-dog"
           ],
           "answers": [],
-          "visits": 8
+          "visits": 11
         },
         {
           "screen": "tech-dogs-return",
@@ -1454,7 +1474,7 @@
             "tech-dogs-enter-lab"
           ],
           "answers": [],
-          "visits": 3
+          "visits": 2
         },
         {
           "screen": "tech-dogs-safe",
@@ -1705,6 +1725,16 @@
           "contracted": true,
           "actions": [
             "tech-icequeen-luck"
+          ],
+          "answers": [],
+          "visits": 656
+        },
+        {
+          "screen": "tech-icequeen-lucky",
+          "source": 182,
+          "contracted": true,
+          "actions": [
+            "tech-icequeen-heat"
           ],
           "answers": [],
           "visits": 656
@@ -2486,16 +2516,6 @@
           "source": 7,
           "contracted": true,
           "actions": [
-            "tech-president-decoy"
-          ],
-          "answers": [],
-          "visits": 2128
-        },
-        {
-          "screen": "tech-president-decoy",
-          "source": 359,
-          "contracted": true,
-          "actions": [
             "fight-tech-decoy"
           ],
           "answers": [],
@@ -2598,7 +2618,7 @@
           "source": 373,
           "contracted": true,
           "actions": [
-            "tech-reincarnation-win"
+            "fight-tech-reincarnation"
           ],
           "answers": [],
           "visits": 540
@@ -2658,7 +2678,7 @@
           "source": 360,
           "contracted": true,
           "actions": [
-            "tech-ring-lions"
+            "fight-tech-ringmaster"
           ],
           "answers": [],
           "visits": 144
@@ -3072,7 +3092,7 @@
             "new"
           ],
           "answers": [],
-          "visits": 624
+          "visits": 312
         },
         {
           "screen": "wisneyland-depart",
@@ -3091,7 +3111,7 @@
     "psi": {
       "power": "psi",
       "exploredStates": 160687,
-      "reachedScreens": 263,
+      "reachedScreens": 265,
       "truncated": false,
       "uncontractedScreens": [],
       "uncontractedPaths": {},
@@ -3308,6 +3328,16 @@
           ],
           "answers": [],
           "visits": 63
+        },
+        {
+          "screen": "cyborg-overpowered",
+          "source": 136,
+          "contracted": true,
+          "actions": [
+            "new"
+          ],
+          "answers": [],
+          "visits": 306
         },
         {
           "screen": "daddy-rich",
@@ -3746,6 +3776,16 @@
           ],
           "answers": [],
           "visits": 2726
+        },
+        {
+          "screen": "psi-android-death",
+          "source": 335,
+          "contracted": true,
+          "actions": [
+            "new"
+          ],
+          "answers": [],
+          "visits": 622
         },
         {
           "screen": "psi-army-base",
@@ -5839,7 +5879,7 @@
             "new"
           ],
           "answers": [],
-          "visits": 1234
+          "visits": 306
         },
         {
           "screen": "wisneyland-depart",
@@ -5879,8 +5919,8 @@
     },
     "energy": {
       "power": "energy",
-      "exploredStates": 172450,
-      "reachedScreens": 307,
+      "exploredStates": 172448,
+      "reachedScreens": 308,
       "truncated": false,
       "uncontractedScreens": [],
       "uncontractedPaths": {},
@@ -6096,6 +6136,16 @@
           ],
           "answers": [],
           "visits": 11
+        },
+        {
+          "screen": "cyborg-overpowered",
+          "source": 136,
+          "contracted": true,
+          "actions": [
+            "new"
+          ],
+          "answers": [],
+          "visits": 1612
         },
         {
           "screen": "decision",
@@ -6747,7 +6797,7 @@
             "energy-dogs-crowd-fight"
           ],
           "answers": [],
-          "visits": 2
+          "visits": 1
         },
         {
           "screen": "energy-dogs-crowd-fight",
@@ -6757,7 +6807,7 @@
             "fight-energy-dog"
           ],
           "answers": [],
-          "visits": 6
+          "visits": 3
         },
         {
           "screen": "energy-dogs-door",
@@ -6778,7 +6828,7 @@
             "fight-energy-dog"
           ],
           "answers": [],
-          "visits": 2
+          "visits": 5
         },
         {
           "screen": "energy-dogs-return",
@@ -6788,7 +6838,7 @@
             "energy-dogs-enter-lab"
           ],
           "answers": [],
-          "visits": 2
+          "visits": 1
         },
         {
           "screen": "energy-dogs-rule",
@@ -9085,7 +9135,7 @@
             "new"
           ],
           "answers": [],
-          "visits": 3224
+          "visits": 1612
         },
         {
           "screen": "wisneyland-depart",

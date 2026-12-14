@@ -286,7 +286,7 @@ click('fight-cyborg-full');
 click('attack');
 click('attack');
 click('attack');
-expectScreen('defeated');
+expectScreen('cyborg-overpowered');
 
 debug.setState({ screen: 'energy-submarine', power: 'energy', stats: { stamina: 1, maxStamina: 20 } });
 debug.jump('energy-submarine');

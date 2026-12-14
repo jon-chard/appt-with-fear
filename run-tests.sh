@@ -2,6 +2,7 @@
 set -eu
 
 node --check app/assets/js/game.js
+node tests/combat-contract-gate-test.cjs
 node scripts/visual-coverage-audit.cjs --gate
 node tests/wisneyland-parity-test.cjs
 node tests/narrative-expansion-test.cjs
@@ -12,6 +13,8 @@ node tests/tech-book-contract-test.cjs
 node tests/tech-source-edge-test.cjs
 node tests/tech-source-edge-test.cjs strength
 node tests/tech-special-mechanics-test.cjs
+node tests/special-combat-rules-test.cjs
+node tests/save-migration-test.cjs
 node tests/tech-carnage-combat-test.cjs
 node tests/psi-full-plan-test.cjs
 node tests/strength-full-plan-test.cjs

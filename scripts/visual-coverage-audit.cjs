@@ -35,27 +35,29 @@ function loadAuditData(source) {
   vm.createContext(context);
   const instrumented = source.replace(
     /render\(\);\n\}\)\(\);\s*$/,
-    'window.__VISUAL_AUDIT_SCENES=SCENES;window.__VISUAL_AUDIT_COMBAT_ART=COMBAT_ART;render();\n})();'
+    'window.__VISUAL_AUDIT_SCENES=SCENES;window.__VISUAL_AUDIT_COMBAT_ART=COMBAT_ART;window.__VISUAL_AUDIT_ENCOUNTERS=ENCOUNTERS;render();\n})();'
   );
   vm.runInContext(instrumented, context);
   if (!context.window.__VISUAL_AUDIT_SCENES) throw new Error('Could not inspect SCENES');
-  return { scenes: context.window.__VISUAL_AUDIT_SCENES, combatArt: context.window.__VISUAL_AUDIT_COMBAT_ART };
+  return { scenes: context.window.__VISUAL_AUDIT_SCENES, combatArt: context.window.__VISUAL_AUDIT_COMBAT_ART, encounters: context.window.__VISUAL_AUDIT_ENCOUNTERS };
 }
 
-function loadFightArt(source) {
+function loadFightArt(source, encounters) {
   const fights = new Map();
-  const pattern = /if\(id==='([^']+)'\)\{?startFight\('([^']+)'[^;]*?'([^']+\.png)'/g;
+  const pattern = /if\(id==='([^']+)'\)\{[^}]*?startEncounter\('([^']+)'/g;
   let match;
   while ((match = pattern.exec(source))) {
+    const encounter = encounters[match[2]];
+    if (!encounter) continue;
     // Later action wrappers intercept earlier ones, so the last definition is effective.
-    fights.set(match[1], { action: match[1], opponent: match[2], art: match[3] });
+    fights.set(match[1], { action: match[1], opponent: encounter.name, art: encounter.art });
   }
   return [...fights.values()];
 }
 
 const source = fs.readFileSync(gamePath, 'utf8');
-const { scenes, combatArt } = loadAuditData(source);
-const fights = loadFightArt(source);
+const { scenes, combatArt, encounters } = loadAuditData(source);
+const fights = loadFightArt(source, encounters);
 for (const fight of fights) fight.art = combatArt[fight.opponent] || fight.art;
 const assets = new Set(fs.readdirSync(imageDir).filter(file => file.endsWith('.png')));
 const artUsage = new Map();
@@ -98,7 +100,7 @@ const groups = [
   },
   {
     priority: 2, name: 'Titan Stadium and the Creature of Carnage', desired: 'Collapsing football stand and creature beneath the girders',
-    scene: s => /stadium|football|creature of carnage/i.test(`${s.chapter} ${s.title}`) && ['clark-street-opening.png', 'radd-square.png'].includes(s.art),
+    scene: s => /creature of carnage|ilya karpov|beneath titan stadium/i.test(`${s.chapter} ${s.title}`) && ['clark-street-opening.png', 'radd-square.png'].includes(s.art),
     fight: f => /carnage|karpov/i.test(`${f.action} ${f.opponent}`),
     note: 'The Radd Square fountain image is a closer action substitute, but it is still the wrong location.'
   },
@@ -116,7 +118,7 @@ const groups = [
   },
   {
     priority: 2, name: 'Schuter Mall and Dr Macabre', desired: 'Department-store drugstore with Macabre and his creatures',
-    scene: s => /schuter mall|macabre/i.test(`${s.chapter} ${s.title}`) && s.art === 'clark-street-opening.png',
+    scene: s => /macabre|four-armed|tiger man|three monsters|altered henchmen/i.test(`${s.chapter} ${s.title} ${s.text}`) && s.art === 'clark-street-opening.png',
     fight: f => /macabre/i.test(`${f.action} ${f.opponent}`),
     note: 'This recurring branch has no mall or monster artwork.'
   },
@@ -188,13 +190,13 @@ const sceneContracts = [
   ['mummy-vault.png', (id, s) => /mummy|mustapha|museum vault/i.test(`${s.chapter} ${s.title}`)],
   ['natural-history-museum.png', (id, s) => /natural history museum|dinosaurs|mammals|stuffed animals/i.test(`${s.chapter} ${s.title}`)],
   ['egyptian-museum.png', (id, s) => /egypt|sarcophagus|figurehead|abdul aziz|museum security screens|museum gallery/i.test(`${s.chapter} ${s.title}`) && !/mummy|mustapha|museum vault/i.test(`${s.chapter} ${s.title}`)],
-  ['stadium-carnage.png', (id, s) => /stadium|football|creature of carnage|ilya karpov/i.test(`${s.chapter} ${s.title}`) && !/president.*football|football.*president/i.test(`${s.chapter} ${s.title}`)],
+  ['stadium-carnage.png', (id, s) => /creature of carnage|ilya karpov|beneath titan stadium/i.test(`${s.chapter} ${s.title}`)],
   ['tireless-butler.png', (id, s) => /exhibition|tireless butler|whirl.s court|android/i.test(`${s.chapter} ${s.title}`)],
   ['mantrapper-warehouse.png', (id, s) => /warehouse|industrial district|mantrapper.?s workshop/i.test(`${s.chapter} ${s.title}`)],
   ['tiger-cat-evidence.png', id => ['psi-tiger-police', 'tiger-tech-win', 'strength-tiger-win'].includes(id)],
   ['scarlet-prankster-fight.png', id => id === 'shared-scarlet-fight'],
   ['peter-laboratories-dogs.png', (id, s) => /Peter Laboratories/i.test(s.chapter || '')],
-  ['schuter-mall-macabre.png', (id, s) => /schuter mall|macabre/i.test(`${s.chapter} ${s.title}`)],
+  ['schuter-mall-macabre.png', (id, s) => /macabre|four-armed|tiger man|three monsters|altered henchmen/i.test(`${s.chapter} ${s.title} ${s.text}`)],
   ['smoke-crayfish.png', (id, s) => /crayfish|the smoke|brown cloud|brown wisp/i.test(`${s.chapter} ${s.title}`)],
   ['macro-brain-army.png', (id, s) => /macro brain|army base|colonel saunders/i.test(`${s.chapter} ${s.title}`)]
 ];
@@ -202,6 +204,27 @@ for (const [expected, matches] of sceneContracts) {
   for (const [id, scene] of Object.entries(scenes)) {
     if (matches(id, scene) && scene.art !== expected) contractErrors.push(`${id} should use ${expected}, found ${scene.art}`);
   }
+}
+
+const phaseContracts = {
+  'schuter-drugstore-search.png': ['psi-poisoner-drugstore', 'strength-poisoner-drugstore', 'tech-poisoner-drugstore', 'energy-poisoner-drugstore'],
+  'schuter-mall-establishing.png': ['strength-mall', 'tech-mall', 'energy-mall', 'psi-mall'],
+  'titan-city-evening-crossroads.png': ['psi-after-pool', 'strength-pool-fail', 'tech-after-pool', 'energy-after-pool'],
+  'titan-stadium-game.png': ['strength-football', 'tech-football', 'energy-football', 'psi-football-entry'],
+  'titan-stadium-collapse.png': ['football-collapse'],
+  'stadium-carnage.png': ['football-creature']
+};
+for (const [expected, ids] of Object.entries(phaseContracts)) {
+  for (const id of ids) {
+    const actual = scenes[id]?.art;
+    if (actual !== expected) contractErrors.push(`${id} should use ${expected}, found ${actual || 'no scene'}`);
+  }
+}
+for (const id of [...phaseContracts['titan-city-evening-crossroads.png'], ...phaseContracts['titan-stadium-game.png'], ...phaseContracts['titan-stadium-collapse.png']]) {
+  if (scenes[id]?.art === 'stadium-carnage.png') contractErrors.push(`${id} reveals the Creature of Carnage before its narrative beat`);
+}
+for (const id of [...phaseContracts['schuter-drugstore-search.png'], ...phaseContracts['schuter-mall-establishing.png']]) {
+  if (scenes[id]?.art === 'schuter-mall-macabre.png') contractErrors.push(`${id} reveals Dr Macabre before his narrative beat`);
 }
 
 const sortedUsage = [...artUsage.entries()]

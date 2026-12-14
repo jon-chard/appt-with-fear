@@ -41,7 +41,7 @@ COVERED = {
     329:"decoding computer", 92:"Ringmaster password", 38:"Sidney Knox lead",
     175:"Murdock observation tower", 182:"Ice Queen avenue", 311:"meeting day",
     70:"avenue puzzle", 30:"address puzzle", 179:"meeting building", 266:"laundry",
-    206:"password test", 130:"trapdoor", 298:"F.E.A.R. chamber", 159:"Circuit Jammer",
+    206:"password test", 130:"trapdoor", 207:"Ringmaster escapes into the lions' cage after one combat round", 298:"F.E.A.R. chamber", 159:"Circuit Jammer",
     77:"Ice Queen clue merged into the pool aftermath", 95:"fourth shark wound loss",
     440:"victory"
 }
@@ -120,11 +120,11 @@ for number in range(1, 441):
         "tech_applicability": applicability,
         "status": status,
         "game_scene": scene,
-        "source_preview": text[:240]
+        "source_preview": text[:240].rstrip()
     })
 
 with (OUT / "tech-parity.csv").open("w", newline="") as f:
-    writer = csv.DictWriter(f, fieldnames=rows[0].keys())
+    writer = csv.DictWriter(f, fieldnames=rows[0].keys(), lineterminator="\n")
     writer.writeheader(); writer.writerows(rows)
 
 counts = {s: sum(r["status"] == s for r in rows) for s in {r["status"] for r in rows}}

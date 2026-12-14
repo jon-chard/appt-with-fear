@@ -128,7 +128,7 @@ click('fight-cyborg-full');
 click('attack');
 click('attack');
 click('attack');
-expectScreen('defeated');
+expectScreen('cyborg-overpowered');
 
 debug.setState({ screen: 'psi-murdock-reactor', power: 'psi', stats: { stamina: 20, skill: 11 } });
 click('fight-knox');

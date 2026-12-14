@@ -81,6 +81,46 @@ assert(fs.existsSync('app/assets/images/tiger-cat-evidence.png'));
 assert(fs.existsSync('app/assets/images/scarlet-prankster-fight.png'));
 assert(fs.existsSync('app/assets/images/peter-laboratories-dogs.png'));
 
+for (const screen of [
+  'tech-work-suspended-shopping', 'tech-work-suspended-home', 'tech-work-suspended-downtown',
+  'work-suspended', 'work-suspended-shopping', 'strength-suspended-home', 'strength-suspended',
+  'energy-suspended', 'energy-work-suspended-downtown'
+]) {
+  debug.jump(screen);
+  assert.match(els['#game'].innerHTML, /whyte-office-suspension\.png/, `${screen}: office suspension art`);
+  assert.doesNotMatch(els['#game'].innerHTML, /limousine-fire\.png/, `${screen}: must not reuse the burning-limousine rescue art`);
+}
+assert(fs.existsSync('app/assets/images/whyte-office-suspension.png'));
+
+for (const screen of ['psi-poisoner-drugstore', 'strength-poisoner-drugstore', 'tech-poisoner-drugstore', 'energy-poisoner-drugstore']) {
+  debug.jump(screen);
+  assert.match(els['#game'].innerHTML, /schuter-drugstore-search\.png/, `${screen}: quiet drugstore search art`);
+  assert.doesNotMatch(els['#game'].innerHTML, /schuter-mall-macabre\.png/, `${screen}: must not reveal Dr Macabre's creatures`);
+}
+for (const screen of ['strength-mall', 'tech-mall', 'energy-mall', 'psi-mall']) {
+  debug.jump(screen);
+  assert.match(els['#game'].innerHTML, /schuter-mall-establishing\.png/, `${screen}: ordinary mall establishing art`);
+}
+for (const screen of ['psi-after-pool', 'strength-pool-fail', 'tech-after-pool', 'energy-after-pool']) {
+  debug.jump(screen);
+  assert.match(els['#game'].innerHTML, /titan-city-evening-crossroads\.png/, `${screen}: destination-choice art`);
+  assert.doesNotMatch(els['#game'].innerHTML, /stadium-carnage\.png/, `${screen}: must not reveal the stadium monster`);
+}
+for (const screen of ['strength-football', 'tech-football', 'energy-football', 'psi-football-entry']) {
+  debug.jump(screen);
+  assert.match(els['#game'].innerHTML, /titan-stadium-game\.png/, `${screen}: ordinary football game art`);
+  assert.doesNotMatch(els['#game'].innerHTML, /stadium-carnage\.png/, `${screen}: must not reveal the Creature of Carnage`);
+}
+debug.jump('football-collapse');
+assert.match(els['#game'].innerHTML, /titan-stadium-collapse\.png/, 'collapse beat should conceal its cause');
+assert.doesNotMatch(els['#game'].innerHTML, /stadium-carnage\.png/, 'collapse beat must not reveal the monster');
+debug.jump('football-creature');
+assert.match(els['#game'].innerHTML, /stadium-carnage\.png/, 'monster art should begin at the reveal');
+
+for (const asset of ['schuter-drugstore-search.png', 'schuter-mall-establishing.png', 'titan-city-evening-crossroads.png', 'titan-stadium-game.png', 'titan-stadium-collapse.png']) {
+  assert(fs.existsSync(`app/assets/images/${asset}`), `${asset}: generated asset exists`);
+}
+
 const notices = els['#clue-flash'].textHistory;
 debug.setState({ screen: 'title', power: 'energy', seen: [], stats: { hero: 5, luck: 10, maxLuck: 12, stamina: 20, maxStamina: 30 } });
 click('energy-office-rescue');
@@ -102,4 +142,4 @@ assert.match(css, /\.scene-layout\{display:grid/);
 assert.match(css, /\.scene-layout>\.stage-art\{position:relative/);
 assert.match(css, /@media\(max-width:1050px\)\{\.scene-layout\{display:block/);
 
-console.log('PASS: layout, clue rewards, stat notices, and dedicated Tiger Cat, Scarlet Prankster, Peter Labs, Bronski and Serpent art.');
+console.log('PASS: layout, clue rewards, stat notices, and dedicated encounter and Whyte office art.');

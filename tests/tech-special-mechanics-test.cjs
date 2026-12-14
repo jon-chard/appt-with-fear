@@ -95,18 +95,39 @@ assert.match(els['#game'].innerHTML, /already secured 2 of four/);
 click('fight-tech-dog');
 assert.strictEqual(debug.getState().combat.name, 'Third Radiation Dog · 3 of 4');
 
-// Passage 241 returns to 362, but the captured Ice Queen must not remain selectable.
+// Passage 182 resolves Luck before the Heat Laser victory; passage 241 then returns to 362.
 debug.setState({
-  screen: 'tech-icequeen-laser', power: 'tech', clues: ['icequeenFile'], done: [], debugLuck: true,
+  screen: 'tech-icequeen-laser', power: 'tech', clues: ['icequeenFile'], done: [], seen: [], debugLuck: true,
   stats: { stamina: 20, maxStamina: 20, luck: 12, maxLuck: 12, skill: 11, hero: 0 }, combat: null
 });
+debug.jump('tech-icequeen-laser');
+assert.doesNotMatch(els['#game'].innerHTML, /surrenders|3rd Avenue/, 'pre-Luck prose must not reveal the victory');
 click('tech-icequeen-luck');
+assert.strictEqual(debug.getState().screen, 'tech-icequeen-lucky');
+assert.strictEqual(debug.getState().stats.luck, 11);
+assert.strictEqual(debug.getState().stats.hero, 0);
+assert(!debug.getState().done.includes('icequeen'));
+assert(!debug.getState().clues.includes('avenue'));
+click('tech-icequeen-heat');
 assert.strictEqual(debug.getState().screen, 'tech-icequeen-win');
 assert(debug.getState().done.includes('icequeen'));
 assert(debug.getState().clues.includes('avenue'));
 assert.strictEqual(debug.getState().stats.hero, 4);
 click('tech-after-pool');
 assert.deepStrictEqual(actions(), ['tech-football', 'tech-army-base']);
+
+debug.setState({
+  screen: 'tech-icequeen-laser', power: 'tech', clues: ['icequeenFile'], done: [], seen: [], debugLuck: false,
+  stats: { stamina: 20, maxStamina: 20, luck: 12, maxLuck: 12, skill: 11, hero: 0 }, combat: null
+});
+click('tech-icequeen-luck');
+assert.strictEqual(debug.getState().screen, 'tech-icequeen-unlucky');
+assert.strictEqual(debug.getState().stats.stamina, 18);
+assert.strictEqual(debug.getState().stats.hero, 0);
+assert(!debug.getState().done.includes('icequeen'));
+click('tech-icequeen-heat');
+assert.strictEqual(debug.getState().screen, 'tech-icequeen-win');
+assert.strictEqual(debug.getState().stats.hero, 4);
 
 for (const [power, screen, forbidden] of [
   ['tech', 'tech-after-pool', 'tech-icequeen'],
@@ -118,4 +139,4 @@ for (const [power, screen, forbidden] of [
   assert(!actions().includes(forbidden), `${power}: an existing 3rd Avenue clue must close the Ice Queen lead`);
 }
 
-console.log('PASS: Tech shark wound limit and Radiation Dog counts match the book.');
+console.log('PASS: Tech shark wounds, Radiation Dog counts and Ice Queen Luck sequence match the book.');
